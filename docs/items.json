@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:08+09:00",
+ "updated": "2026-11-29T09:59+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -34,12 +34,12 @@
   {
    "name": "구글 뉴스: \"교수학습센터\"",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
@@ -69,12 +69,12 @@
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
    "ok": true,
-   "count": 60
+   "count": 32
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
    "ok": true,
-   "count": 47
+   "count": 44
   },
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
@@ -84,27 +84,27 @@
   {
    "name": "구글 뉴스: 한국대학교육협의회",
    "ok": true,
-   "count": 62
+   "count": 45
   },
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
    "ok": true,
-   "count": 27
+   "count": 29
   },
   {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 11
+   "count": 29
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
@@ -114,12 +114,12 @@
   {
    "name": "구글 뉴스: \"원격강좌\"",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "구글 뉴스: 대학 원격수업",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "name": "구글 뉴스: K-MOOC",
@@ -129,7 +129,7 @@
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
    "ok": true,
-   "count": 10
+   "count": 17
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
@@ -138,6 +138,100 @@
   }
  ],
  "items": [
+  {
+   "id": "59aa45b7faf4",
+   "title": "강원대, 글로컬대학사업 성과 공유…통합대학 혁신방안 논의",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HV1I5TU9VdDlMMGxmd2s2MGVFMGFiSFl3UzZjcExVOWVsRTdIdHVERl83YnFualIwN1l1TTMyZldoalRydXpLNzZEc21XR1YtTVNtcHdqMWNCLWxva1g1Ti04NFNBYndhTjJ1UmFR?oc=5",
+   "source": "전국매일신문",
+   "published": "2026-11-29T09:34+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 원격수업",
+    "구글 뉴스 · 공유대학 온라인 강좌"
+   ],
+   "direct": false,
+   "tags": [
+    "RISE·재정사업"
+   ],
+   "univs": [
+    "강원대",
+    "통합대"
+   ],
+   "group": "59aa45b7faf4"
+  },
+  {
+   "id": "ad18faeabb7f",
+   "title": "호산대 나이팅게일 선서식 ‘예비 간호사 새 출발’",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzeG85QUFZTERtdUFFM3dyTmxlWHpiakhFZ2hpN1J5RVdsTHM1MDBqNTI2eDF1M19VSkg1TXNiRk0xSjZTaTI3Q3ZpZEVuOUZsTTEzNHd3cENkMFJER1VVc0tIZFBOa2NhSmNOVmRxZGU?oc=5",
+   "source": "세명일보",
+   "published": "2026-11-29T09:05+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "호산대"
+   ],
+   "group": "ad18faeabb7f"
+  },
+  {
+   "id": "4beb82f8b411",
+   "title": "K-MOOC 종강 강의도 청강 가능…‘종료(청강)’ 표시 확인",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkUjVNRzJ6MnNmQWtpMjhCNk0wV2lWeXVUYXF4VXdTbXNqLU5ablZuMF9HRnp2d2hhRGVYLUQ2N2VPN0dGN1hnVHFxOTlVZERhME00cm5hTTB4eFJyY1FBYmhIbU10dw?oc=5",
+   "source": "비건뉴스",
+   "published": "2026-11-29T08:40+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · K-MOOC"
+   ],
+   "direct": false,
+   "tags": [
+    "원격교육"
+   ],
+   "univs": [],
+   "group": "4beb82f8b411"
+  },
+  {
+   "id": "d86af778d289",
+   "title": "[Who Is ?] 이성근 성신여자대학교 총장",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNC1Jc0NFUkNfNTlUNF9TbWtjVVRKM0g1MlpQbEFKWG9POGxRNnBiQ3BIWVhvSlNRdzFsZHdDeHo1Q0tzcmd6TVg2YlYyVnpEUVJVVWpuN2lDS2c5SU0zaXZHV1FhWVhDYUFSWVBRYnpvVGs?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-11-29T07:00+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "성신여자대"
+   ],
+   "group": "d86af778d289"
+  },
+  {
+   "id": "73c59fa5ab2d",
+   "title": "\"입학부터 취업·정주까지\"…경북도, 12개 전문대 특성화 역량 결집",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KOXAyRnZZaTEzQUhYbXZEc3VlcDhINWRSbk0tWnRvWmdBa0lYOXhIVFRGU1ZPOUJ1enl0V1hxMy0xc2ZOZWhlX052V2tNTU4yRUNtbUljSFd1QVVDM1BuZWxKNlUyVU9wckpWSklR?oc=5",
+   "source": "국제뉴스",
+   "published": "2026-11-28T23:04+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "전문대학"
+   ],
+   "univs": [],
+   "group": "8f484e9906e0"
+  },
   {
    "id": "0a0b9826836c",
    "title": "강릉영동대-충북도립대-경인여대-인하공전, 지역문제 해결 해커톤",
@@ -725,7 +819,8 @@
    "first_seen": "2026-11-27T21:55+09:00",
    "summary": "[한국대학신문 임연서 기자] 호원대학교(총장 강희성)가 교육부 대학혁신지원사업을 발판으로 학생의 전공 선택권을 넓히고 있다. 입학 후 여러 분야의 수업을 들어 보고 전공을 고를 수 있도록 자유전공을 확대했고, 전공을 정한 뒤에도 진로에 따라 학과를 옮길 수 있도록 전과 시기·인원·횟수…",
    "via": [
-    "한국대학신문 RSS"
+    "한국대학신문 RSS",
+    "구글 뉴스 · 전공자율선택 대학"
    ],
    "direct": true,
    "tags": [
@@ -1591,6 +1686,27 @@
    "group": "41385950aaa0"
   },
   {
+   "id": "10db053a374c",
+   "title": "[2027편입] 한국항공대 일반 87명.. 단과대학 모집 전환, 자유전공 두 유형",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJeDJRcVdTck5xZWdkWm80NnpHRDhpQTF0R2thT1dpYy10OFp0QjNVcGJrQTZCOGFlVEI5WlYxeTd1QnlPNGh5LUs1NUJNdTBvSFNfdXRIb2ZNaWxRbXFvcjllVkNucXZZS0E?oc=5",
+   "source": "한입신문",
+   "published": "2026-11-27T12:09+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "교육과정"
+   ],
+   "univs": [
+    "한국항공대",
+    "단과대"
+   ],
+   "group": "10db053a374c"
+  },
+  {
    "id": "18886954823e",
    "title": "국가미래직업교육포럼, '제4회 지혜나눔스쿨' 개최…미래 직업교육 방향 모색",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZd3RzWmNseWxoaGZQVlNYb1JDQ05tdktmR3A3VTFPa0JFVzhTUHVINm9aaV9xUFdUMnhucER5RnhGS0gxbWVnTFNoQ0JuZw?oc=5",
@@ -2237,6 +2353,24 @@
     "강원대"
    ],
    "group": "f61418b4b2ae"
+  },
+  {
+   "id": "422abee3b556",
+   "title": "세종대, 4S대학 공동 성과포럼 개최...'천문학자의 눈으로 SF를 보다' 강연 시리즈 진행",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03WHVGekstRHR1ZjNPcHNBaXFHNFdXM2xCNUVzSWlVRGNHdGtacWt4bjRuTXVzM0gyU2V1RHRmckIyb01oM2xiZFBKSXVrdHN6V2ZwNjdTR1V1Z1RHRjBBQV9yOGhLUQ?oc=5",
+   "source": "여성소비자신문",
+   "published": "2026-11-27T08:07+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "세종대"
+   ],
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "2eccdae075ea",
@@ -3255,6 +3389,26 @@
    "group": "0b86fa6a1b12"
   },
   {
+   "id": "4f01768f9f0a",
+   "title": "세종대 대학혁신지원사업단, 4개 대학과 ‘2026학년도 4S대학 대학혁신지원사업 공동 성과포럼’ 개최",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBseW5oR0F5WmItTDMxWnBsQ1Zja1dSWXhzZy10MFJIc1U3V21SMjNuS3kxWFQtY2RveUVYckctZjgyVEgwQjh6NHNxSzZKS3lUMGw1enhHSlhPMUY2bmZ0UktacGxXb0pGNEow?oc=5",
+   "source": "퍼블릭뉴스통신",
+   "published": "2026-11-26T14:07+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "RISE·재정사업"
+   ],
+   "univs": [
+    "세종대"
+   ],
+   "group": "d1fda60fd9c5"
+  },
+  {
    "id": "f1f5fb72678f",
    "title": "한양여대 대학일자리플러스센터, '진로마인드 빌드업'으로 재학생 진로 설계…20개 학과 재학생 931명 참여",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGN2ljWkEyd2dMem1jR1pxRTJQTHhzLXNEcnlkejZhNWdYbDdxbnJnazc2SHd3aHdkb3hCX21XMHIzX2dyQ1JKQWpjcTNvUQ?oc=5",
@@ -3381,7 +3535,7 @@
    "univs": [
     "세종대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "1261307bcf27",
@@ -3615,7 +3769,7 @@
     "숙명여대",
     "숭실대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "3baf79343361",
@@ -3812,7 +3966,7 @@
     "숙명여대",
     "숭실대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "d215cf021429",
@@ -3833,6 +3987,27 @@
     "안양대"
    ],
    "group": "d215cf021429"
+  },
+  {
+   "id": "1ccfb91cb212",
+   "title": "세종대·서강대·숙명여대·숭실대, 대학혁신 성과 공유",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IMVBDSlZXYmY1UzhGRUNlbVg4NHNXOUFvdFFwdDFTOUVhSFFoeVBfMDI0Zi1YQU1sQUs3SGtiNDdEc0JkQ0RFU3hjTnpNSXlzb0gwd2xIQlZRNXh2VVNBUmFEXzNwU2RLMFZvOFdDSXF2NU3SAXdBVV95cUxOQnFWODVSWHlTbkFxVDhHRUszNWwtc0w3UVppOHNvVHpkZ21RZmhScUJFdFZvaFJ3SXRYUjJBTXJCcXo3TUdzYVVva2NEby1ZY0MtWV9KeEw0SXZvZGdfRkJ6Si1BOFI2ZUNsM1luX0cybHRsOWllVQ?oc=5",
+   "source": "핀포인트뉴스",
+   "published": "2026-11-26T10:45+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "세종대",
+    "서강대",
+    "숙명여대",
+    "숭실대"
+   ],
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "2acd5ed341d7",
@@ -4137,6 +4312,27 @@
     "국립한국해양대"
    ],
    "group": "e1074d67e579"
+  },
+  {
+   "id": "f1a30466e416",
+   "title": "세종대·서강대·숙명여대·숭실대, 교육혁신 성과 공유...대학 간 협력 확대",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tbElFb0hWNDh6RXdZbGgwekZNb0o1Q2pmSHYyWmQxeERLeWVMNVFoc0M3M3VoLWxPdzBnemFTbkJOaDBXTjhZb3BmMDVKVmM4MWR6b1VGVjUtRnA2S1pVNTR5ZnUzcjBtejhHd0NYVjBDQQ?oc=5",
+   "source": "중앙이코노미뉴스",
+   "published": "2026-11-26T09:38+09:00",
+   "first_seen": "2026-11-29T09:59+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "세종대",
+    "서강대",
+    "숙명여대",
+    "숭실대"
+   ],
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "5bc27ebff1b5",
@@ -5929,7 +6125,8 @@
    "first_seen": "2026-11-25T12:17+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · K-MOOC"
+    "구글 뉴스 · K-MOOC",
+    "구글 뉴스 · 공유대학 온라인 강좌"
    ],
    "direct": false,
    "tags": [
@@ -5958,7 +6155,7 @@
    "univs": [
     "세종대"
    ],
-   "group": "a2f5e0d4d06a"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "ec52fe971bed",
@@ -6159,7 +6356,7 @@
    "univs": [
     "세종대"
    ],
-   "group": "a2f5e0d4d06a"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "3f52d7689204",
@@ -6808,7 +7005,7 @@
     "숙명여대",
     "세종대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "5c25a41f5cb4",
@@ -6868,7 +7065,7 @@
    "univs": [
     "세종대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "784b41cafaa7",
@@ -7795,7 +7992,7 @@
    "univs": [
     "세종대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "a9bdf95788d3",
@@ -7835,7 +8032,7 @@
     "숭실대",
     "세종대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "68306c4c2b48",
@@ -7855,7 +8052,7 @@
    "univs": [
     "숭실대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "6317e49195c1",
@@ -8012,7 +8209,7 @@
     "숙명여대",
     "세종대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "d06349f830f8",
@@ -8031,7 +8228,7 @@
    "univs": [
     "숭실대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "ef623a319a1b",
@@ -8181,7 +8378,8 @@
    "summary": "",
    "via": [
     "구글 뉴스 · 전공자율선택 대학",
-    "구글 뉴스 · 대학 교육과정 개편"
+    "구글 뉴스 · 대학 교육과정 개편",
+    "구글 뉴스 · \"교수학습개발센터\""
    ],
    "direct": false,
    "tags": [
@@ -8190,7 +8388,7 @@
    "univs": [
     "숭실대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "79fdf6a5b10c",
@@ -8271,7 +8469,7 @@
     "숙명여대",
     "세종대"
    ],
-   "group": "4ac9776f114c"
+   "group": "d1fda60fd9c5"
   },
   {
    "id": "d69e79ff2110",
