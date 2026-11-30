@@ -1,15 +1,16 @@
 {
- "updated": "2026-11-30T10:45+09:00",
+ "updated": "2026-11-30T23:11+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
-   "ok": false,
-   "error": "<urlopen error [Errno -2] Name or service not known>"
+   "ok": true,
+   "count": 13,
+   "total": 50
   },
   {
    "name": "교수신문 RSS",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "total": 50
   },
   {
@@ -21,7 +22,7 @@
   {
    "name": "베리타스알파 RSS",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "total": 50
   },
   {
@@ -33,17 +34,17 @@
   {
    "name": "구글 뉴스: \"교수학습센터\"",
    "ok": true,
-   "count": 4
+   "count": 6
   },
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "구글 뉴스: \"교수학습개발센터\"",
@@ -58,27 +59,27 @@
   {
    "name": "구글 뉴스: 대학 교수법 워크숍",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "name": "구글 뉴스: RISE 전문대학",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
    "ok": true,
-   "count": 32
+   "count": 60
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
    "ok": true,
-   "count": 39
+   "count": 22
   },
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
    "ok": true,
-   "count": 24
+   "count": 11
   },
   {
    "name": "구글 뉴스: 한국대학교육협의회",
@@ -88,22 +89,22 @@
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
    "ok": true,
-   "count": 68
+   "count": 33
   },
   {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 67
+   "count": 52
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 17
+   "count": 20
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
@@ -113,12 +114,12 @@
   {
    "name": "구글 뉴스: \"원격강좌\"",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "구글 뉴스: 대학 원격수업",
    "ok": true,
-   "count": 21
+   "count": 26
   },
   {
    "name": "구글 뉴스: K-MOOC",
@@ -128,7 +129,7 @@
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
    "ok": true,
-   "count": 21
+   "count": 13
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
@@ -137,6 +138,1041 @@
   }
  ],
  "items": [
+  {
+   "id": "1c25863e840c",
+   "title": "경북전문대, AI 메이커톤 수상작 선정…전공 학습도구·학과 소개 웹앱 제작",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEc2RmZlo3VlBwUWFmajhvWmNTQ2pCRFItOFpCN2l5Q2pTTkRUcUlxRTg1N1UwTUQ2bENuTWZiTUVjODJFSVdxVXJYb0k5MlQ3RzcwQzQ2WW4wcFBOaUhiUE9sUnhJd2luNWxseml3?oc=5",
+   "source": "국제뉴스",
+   "published": "2026-11-30T22:10+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "전문대학"
+   ],
+   "univs": [
+    "경북전문대"
+   ],
+   "group": "49b4fcb98e93"
+  },
+  {
+   "id": "b9a164593f68",
+   "title": "“청년이 ‘오몽’하는 제주”… ‘2026 글로벌 고등교육 혁신 포럼’ 개막[현장]",
+   "link": "https://news.unn.net/news/articleView.html?idxno=601744",
+   "source": "한국대학신문",
+   "published": "2026-11-30T19:58+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[제주=한국대학신문 김영식 기자] 청년이 제주에서 배우고 도전하고 일하며 미래산업을 주도하자는 취지의 국제 포럼이 30일 제주에서 개막했다. 제주특별자치도(지사 위성곤)는 이날부터 12월 1일까지 이틀 일정으로 쉐라톤 제주 호텔 쉐라톤볼룸에서 ‘2026 글로벌 고등교육 혁신 포럼’을 연…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [],
+   "univs": [],
+   "group": "b9a164593f68"
+  },
+  {
+   "id": "8722eaa34905",
+   "title": "전남광주교육청·대학·유관기관, 호남 반도체 클러스터 대비 공동실습센터 구축 착수 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yMXFrLVloX2FBTWw0V2xSXy1NQXNVU0RoLWZzaEdrNmd3TTVPenpWX2dtMnFubFZkZmt4Yzc0dUY5cFFVZU4xR1E3RQ?oc=5",
+   "source": "더코리아",
+   "published": "2026-11-30T19:40+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "abf899ce7f01"
+  },
+  {
+   "id": "133a17db147e",
+   "title": "과기원·반도체 계약학과도 ‘탈수능’…인재 선발 공식 바뀐다",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03ZEs2c0ZVYjlYcS01ZkF3NnhFa1hkdmd3bEM5RzFMbUJWeGxOcV9nQUlxX0RqRUxvTjd5aHdYQTlJSnRGRDF4RVpJZ2VoSUZWVFHSAVNBVV95cUxPU0JQaE0tdFNMSFVYYlhSU1ZOMF8wVUFmSDlNM3BoLWNBMmtZVWZxYXh5ODB3eDhSamhabzdKal9ELU1hQWIwaWp1VnV6MENjS3N4Yw?oc=5",
+   "source": "서울경제",
+   "published": "2026-11-30T18:14+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "133a17db147e"
+  },
+  {
+   "id": "6bbbf0864232",
+   "title": "건사본, 12월 11일 ‘대학생 자살 위기’ 국회 정책토론회",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yRVJSTUJnNlRIWkJPZ21SRG1NS290SjFHYm5IM2NnZGU0LXdxVUV6bzliZ0RsNW9jQV8wUEVwWXltQVlESEdRc1RVekFVV1N5Ymdna0tFNEEwMlVXenFEbTlON2EtVW55?oc=5",
+   "source": "덴탈이슈",
+   "published": "2026-11-30T18:10+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "6bbbf0864232"
+  },
+  {
+   "id": "5f382fd41f24",
+   "title": "KCIMI 온라인 MBA 마오타이 과정 2기",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43STJQZm1KT19fZVd4emgxS2FhS0VESWhtMUJwdThUcWJ4bGVvVEFvSTdzR0lYb3ZsZlg0dmZMT1VkMVR2MTRWMFF2eWtyYVpKcEs5dEF0NEduT1NLMzBmOW5CUGlPLXQ2RFE?oc=5",
+   "source": "https://www.ohnews.co.kr/",
+   "published": "2026-11-30T18:10+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 공유대학 온라인 강좌"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "5f382fd41f24"
+  },
+  {
+   "id": "99efcf14da2b",
+   "title": "전남광주교육청, 4개 대학과 '반도체 공동실습센터' 구축",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EYngwdDRKa3dnTzdhZkxobEgtRDA0QTUwX0o1XzZ3aDhqNF92ZzR4S3U3WkstR3FYWWRhUGxRVFVXNU1yU256eUJfdENyTnRGeHJ3MXJRQUwwV3lTSk5PbtIBYEFVX3lxTE5EYngwdDRKa3dnTzdhZkxobEgtRDA0QTUwX0o1XzZ3aDhqNF92ZzR4S3U3WkstR3FYWWRhUGxRVFVXNU1yU256eUJfdENyTnRGeHJ3MXJRQUwwV3lTSk5Pbg?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-11-30T17:55+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "abf899ce7f01"
+  },
+  {
+   "id": "e348e2b17ef2",
+   "title": "전국진로진학상담교사협의회-동국대 교육학과 교육 연구/교사 전문성 강화 협력.. '공동 연구/교육 프로그램 개발 추진'",
+   "link": "https://www.veritas-a.com/news/articleView.html?idxno=640218",
+   "source": "베리타스알파",
+   "published": "2026-11-30T17:52+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[베리타스알파=정다빈 기자] 전국진로진학상담교사협의회(이하 전국진교협)는 27일 동국대 교육학과와 교육 발전과 교사 전문성 강화를 위한 업무협약을 체결했다고 밝혔다. 협약은 양 기관이 보유한 교육 전문성과 학교 현장의 경험을 연계해 공동 연구와 교육 콘텐츠 개발, 교사 지원 프로그램 등…",
+   "via": [
+    "베리타스알파 RSS"
+   ],
+   "direct": true,
+   "tags": [],
+   "univs": [
+    "동국대"
+   ],
+   "group": "e348e2b17ef2"
+  },
+  {
+   "id": "607dcdea284a",
+   "title": "거제대 사회복지과, 여수 장애인복지시설 현장견학",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92SVRtd3lTSDlmS19wTHhkVWRVbmh5Nkp3aFR1WUF2SjlmRUFuejRNRFFEMy1ZdExfMVVGQ0VWcl9fZnFkbzJJeXhvaU54YVYtTkQ2V0Z5dXFQRTBrMFlkcEUwc2tMbXY3SUcw?oc=5",
+   "source": "새거제신문",
+   "published": "2026-11-30T17:52+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "거제대"
+   ],
+   "group": "607dcdea284a"
+  },
+  {
+   "id": "3929d765acf0",
+   "title": "성신여대 창의융합학부, 안랩 기업탐방 '커넥트 로드' 진행",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0TExtYUxmalFrTTFXb19OR3hLVW1ISjh0cGk3ZjhZclozZmdKeDBKMHg1WUVyR2sxSExGNVpYdktSa21tRFd6RDZITUZ3WERIeGNBZWY1Vkl3ajQ2R3BpddIBeEFVX3lxTE14NUczN3d0V3UwdmpUajR2WVp2NDUxajU3bjgwcEJKUVlJNm9oZTZoRUVLbXhuUURfMllvUnJqMW02dTNsazRZNmlUMjAwZUZONlFCbmp4M2YteE5QdEhuOE9mTmhUWG1VdFhSVU96RWRCTEJMcW1WdQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-11-30T17:27+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "성신여대"
+   ],
+   "group": "555ae9b37e46"
+  },
+  {
+   "id": "2617b833b8d3",
+   "title": "호남 반도체 클러스터 인재 양성…공동실습센터 구축 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yT05nRTV3aUl1cE9VSUo3b012a0FwcFBXUGZueHkxLTgtWWpUWm1jb05sWDFDSW5STHVDUk01VmJjN3JtZFZuVURwRmlJZ2ZaQWRxeVZHQXpTNEljODdZcnd0cw?oc=5",
+   "source": "전남투데이",
+   "published": "2026-11-30T17:24+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "abf899ce7f01"
+  },
+  {
+   "id": "3f44552eb844",
+   "title": "인제대 시뮬레이션센터 일본 IPE 전문가 초청 워크숍 개최.. 18개 대학 교수자 교육과정 설계",
+   "link": "https://www.veritas-a.com/news/articleView.html?idxno=640211",
+   "source": "베리타스알파",
+   "published": "2026-11-30T17:21+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[베리타스알파=김하연 기자] 인제대/백병원 시뮬레이션센터가 일본 전문가들을 불러 보건의료 교수자를 위한 국제 워크숍을 27일과 28일 이틀간 열었다. 정식 명칭은 '2026년 전문직간 협력 교수개발 국제 워크숍'으로, 18개 대학에서 보건의료계열 교수자와 전문직간 협력교육(IPE) 관계…",
+   "via": [
+    "베리타스알파 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "교수학습",
+    "교육과정"
+   ],
+   "univs": [
+    "인제대"
+   ],
+   "group": "3f44552eb844"
+  },
+  {
+   "id": "1c248a62c210",
+   "title": "수능 부정행위 제재 최대 10년으로 확대 추진",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WThZMDkzQW5VYUhwMnkybl9YcUJwNGJIbHg1d0Vybkw1dDJkOTg3WjNXMlJWZk1xYlhER0RuRmEwSkcxSEFjblRlOEhnaDJBTGY0?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "published": "2026-11-30T17:11+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "1c248a62c210"
+  },
+  {
+   "id": "ee238c9e6f92",
+   "title": "공안부, 2027년 국제 외국어 자격증 심사 폐지",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMl85b2hSTU9SanFQVjFqWDBTMEtQT01KYi1nekZxSG5GSERhYnRFdEZ5YzhkZG91R096WU0xdy16MmtJWEpjUEEyUDhXUlU5ZDYzbFNFNWNNd2pkUDQ5Vmc1RXVNa2lRdFBneUltMHJPVnhjLW1lTm9pQjEzSERYRkdpd1A2Q1BTUXRVZzJwNS15aDhyMF96MVVnc1lkVUlEb3hpMGRFakNMVnlW?oc=5",
+   "source": "Laodong.vn",
+   "published": "2026-11-30T17:11+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "ee238c9e6f92"
+  },
+  {
+   "id": "5fdeeca07e90",
+   "title": "숭실대 ‘뜨냥’ 팀, 인형 사진 기반 코바늘 도안 플랫폼으로 산업통상부장관상 수상",
+   "link": "https://news.unn.net/news/articleView.html?idxno=601716",
+   "source": "한국대학신문",
+   "published": "2026-11-30T17:06+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[한국대학신문 박인규 기자] 숭실대학교(총장 이윤재)는 ‘뜨냥’ 팀이 ‘2026 창의적 종합설계 경진대회’에서 최우수상(산업통상부장관상)을 받았다고 밝혔다. 지난 19일 서울 세텍(SETEC)에서 열린 ‘청년 뉴턴(NEW:TURN) 2026’에서 시상식이 진행됐다.이번 경진대회는 산업통…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [],
+   "univs": [
+    "숭실대"
+   ],
+   "group": "e145de8e3d2e"
+  },
+  {
+   "id": "25f205bccf40",
+   "title": "동의과학대, 예비유아교사 대상 일본 유아교육기관·오타니대학 방문 프로그램 운영",
+   "link": "https://news.unn.net/news/articleView.html?idxno=601714",
+   "source": "한국대학신문",
+   "published": "2026-11-30T16:59+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[한국대학신문 박인규 기자] 동의과학대학교(총장 김영도) 유아교육과는 지난 17일부터 19일까지 2박 3일간 일본 오사카의 유아교육기관과 대학에서 ‘해외 우수대학과 함께하는 글로벌 역량강화’ 프로그램을 운영했다고 30일 밝혔다.이번 프로그램은 ‘2026년 전문대학 혁신지원사업’의 일환으…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "RISE·재정사업",
+    "전문대학"
+   ],
+   "univs": [
+    "동의과학대",
+    "오타니대"
+   ],
+   "group": "56078bb8f70c"
+  },
+  {
+   "id": "8cb15cd10f01",
+   "title": "동의과학대학교 유아교육과, 일본 유아교육 현장 찾아 글로벌 역량 강화",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOekI1QmM5LVhxTUJKZVpGNGpVX0JINkFlZDE2WnRLRUVZMmVoZUxkbXVxR1hCR0dGNWFZZmxvYko5VE5mRGRMc0VrMlUwUVBQV1d5eGtBRVlwZDdOeEttQmVKdm1KNGpsZ3JTME1heWxtMWg4X3FCejBLR2hWUmlnNldTMHBmWk13TGdYVi13?oc=5",
+   "source": "국제신문",
+   "published": "2026-11-30T16:54+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업",
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "동의과학대"
+   ],
+   "group": "56078bb8f70c"
+  },
+  {
+   "id": "d85a412fc2f7",
+   "title": "생성형 AI로 전공 학습도구 만든 대학생들…아이디어 ‘톡톡’",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6QU9ZY1RiaG5EUG00djY5Q3huQUNLNVNjSFdZQzEtV3NscnhUc2hxX085RXYtdWoySU1aMl8tRE1DbW1UX085ZmRZYkRXNnVsZlNndU1pNVE2NFJ3cEQ3SGRxbkFpemdU?oc=5",
+   "source": "영주시민신문",
+   "published": "2026-11-30T16:54+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "d85a412fc2f7"
+  },
+  {
+   "id": "38dd275f3ba0",
+   "title": "전남광주교육청, 호남 반도체 공동실습센터 구축 인재양성 추진",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XWDBFMXd5YkFrazJwNllCdmx0RVFCLWoxb0xyNUpKV1pRZHgySmxoSkFEamgybWk0UURxUmNOMzdKSWt3LWZVQjJ2bnA0amFXUzByZ0xBSm8tVFVlQVpseW01MkxXS3ZNNmc?oc=5",
+   "source": "서울파이낸스",
+   "published": "2026-11-30T16:52+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "abf899ce7f01"
+  },
+  {
+   "id": "25c91f5bac8f",
+   "title": "울산과학대, 학생 4개 팀 디지텍 캡스톤디자인 경진대회 모두 입상",
+   "link": "https://news.unn.net/news/articleView.html?idxno=601691",
+   "source": "한국대학신문",
+   "published": "2026-11-30T16:48+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[한국대학신문 박인규 기자] 울산과학대학교(총장 조홍래) 학생들이 지난 26일부터 27일까지 1박 2일간 경기도 안양시 연성대학교에서 열린 ‘2026년 디지텍 캡스톤디자인 경진대회’에서 참가한 4개 팀 모두 수상했다. 디지텍(DigiTech)고등직업교육협의회가 개최한 이번 대회에서 울산…",
+   "via": [
+    "한국대학신문 RSS",
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": true,
+   "tags": [
+    "전문대학"
+   ],
+   "univs": [
+    "울산과학대"
+   ],
+   "group": "25c91f5bac8f"
+  },
+  {
+   "id": "49b4fcb98e93",
+   "title": "경북전문대, 생성형 AI 활용 메이커톤 개최",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtekszYlZGU2s2aTF5ZEdRUnJHOTd5cVZrWkRtNG81ODlzaHBSbHJWZlljZ2JIaHBrNGx5Z2RXUC1pWlMtN0lrYXBrOVhNLTEyQXpyUWc4V3pEdFhla3NUZTNwbW5oOXFoNUtvWg?oc=5",
+   "source": "중도일보",
+   "published": "2026-11-30T16:46+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "전문대학"
+   ],
+   "univs": [
+    "경북전문대"
+   ],
+   "group": "49b4fcb98e93"
+  },
+  {
+   "id": "abf899ce7f01",
+   "title": "전남광주교육청·전남대·GIST·KENTECH·한국폴리텍대·테크노파크 호남 반도체 클러스터 대비 ‘반도체 공동실습센터’ 구축 나선다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6dnVyLXByemJHdm9RSVZPUEVaMHRVU1NCSHFZVW5faEZOZ0hoeEtKYmwxUWZGUkVvT3Fwb2N1c0IwbElKS1JzQUhmRkR4dUpHTHhxLVdVak9OTG1vSG1sQzE2YzZVT3hZRENj?oc=5",
+   "source": "일간투데이",
+   "published": "2026-11-30T16:44+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "전남대",
+    "한국폴리텍대"
+   ],
+   "group": "abf899ce7f01"
+  },
+  {
+   "id": "45cf3e76fe9c",
+   "title": "경상국립대 '2026 스페이스 해커톤' 개최..역대 최다 238팀 참가",
+   "link": "https://www.veritas-a.com/news/articleView.html?idxno=640193",
+   "source": "베리타스알파",
+   "published": "2026-11-30T16:43+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[베리타스알파=김하연 기자] 경상국립대가 우주항공청/한국항공우주연구원/진주시와 함께 '2026 스페이스 해커톤 경진대회'를 열었다. 예선 참가팀은 238개로 역대 최다를 기록했으며, 지난해 114개 팀과 비교하면 두 배 넘게 늘었다.대회는 25일과 26일 이틀 동안 칠암캠 100주년 기…",
+   "via": [
+    "베리타스알파 RSS"
+   ],
+   "direct": true,
+   "tags": [],
+   "univs": [
+    "경상국립대"
+   ],
+   "group": "45cf3e76fe9c"
+  },
+  {
+   "id": "1fe778a6da0b",
+   "title": "충북대 실험동물연구지원센터 지역 바이오 인재 214명 배출.. '고교 진로 체험부터 자격증 취득까지'",
+   "link": "https://www.veritas-a.com/news/articleView.html?idxno=640180",
+   "source": "베리타스알파",
+   "published": "2026-11-30T16:39+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[베리타스알파=김하연 기자] 충북대 실험동물연구지원센터가 올해 바이오 인재 양성 교육 프로그램을 마치고 지역 바이오헬스 산업을 이끌 실무형 인재 214명을 배출했다.센터는 28일부터 29일까지 이틀간 학내 동물실험 수행자 11명을 대상으로 'Hands-on 실험동물 실습 프로그램(심화…",
+   "via": [
+    "베리타스알파 RSS"
+   ],
+   "direct": true,
+   "tags": [],
+   "univs": [
+    "충북대"
+   ],
+   "group": "1fe778a6da0b"
+  },
+  {
+   "id": "084ad5a49ecc",
+   "title": "숭실대 신요안 교수, UAV 군집 측위 연구로 J-KICS 최우수 논문상 수상",
+   "link": "https://news.unn.net/news/articleView.html?idxno=601687",
+   "source": "한국대학신문",
+   "published": "2026-11-30T16:32+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[한국대학신문 박인규 기자] 숭실대학교(총장 이윤재) 전자정보공학부 IT융합전공 신요안 교수가 ‘2026년도 한국통신학회 제53차 정기총회’에서 ‘J-KICS 최우수 논문상’을 받았다고 숭실대가 밝혔다.이번 최우수 논문상은 2025년 7월부터 2026년 6월까지 게재된 220여 편의 논…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "교육과정"
+   ],
+   "univs": [
+    "숭실대"
+   ],
+   "group": "084ad5a49ecc"
+  },
+  {
+   "id": "65967f3c28cf",
+   "title": "프리윌린 풀리캠퍼스, 에듀테크 우수 실증 공모전서 교육부 장관상 수상",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DRTF1SEl1NmIwdXZxUkpGUkc5b1pkOUh1eTNyWFc1WlVzNzlwRUxfWlp6VVFGTkZCaVo3YllrUzZWSXRPbGtwZ25UMHdORWo0Q3ZoVW1IMDgwX01QZ3BsajZYeVY4OWh1eUJPbNIBbEFVX3lxTE5DRTF1SEl1NmIwdXZxUkpGUkc5b1pkOUh1eTNyWFc1WlVzNzlwRUxfWlp6VVFGTkZCaVo3YllrUzZWSXRPbGtwZ25UMHdORWo0Q3ZoVW1IMDgwX01QZ3BsajZYeVY4OWh1eUJPbA?oc=5",
+   "source": "스타트업엔(StartupN)",
+   "published": "2026-11-30T16:30+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "01c0ea664836"
+  },
+  {
+   "id": "8e988b9cf25d",
+   "title": "성신여대, 전공자율선택제 신입생 대상 ‘CONNECT Road’ 기업탐방 진행",
+   "link": "https://news.unn.net/news/articleView.html?idxno=601659",
+   "source": "한국대학신문",
+   "published": "2026-11-30T16:29+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[한국대학신문 박인규 기자] 성신여자대학교(총장 이성근) 창의융합학부는 지난 17일 경기도 성남시 판교에 있는 AI-네이티브 보안 플랫폼 기업 안랩 본사에서 ‘창의융합학부 커넥트 로드(CONNECT Road)’ 기업탐방 프로그램을 운영했다고 30일 밝혔다.이번 프로그램은 관심 분야에 따…",
+   "via": [
+    "한국대학신문 RSS",
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": true,
+   "tags": [
+    "교육과정",
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "성신여대"
+   ],
+   "group": "555ae9b37e46"
+  },
+  {
+   "id": "494227709840",
+   "title": "대학혁신과공유센터, 제28차 대학교육혁신 워크숍 성료",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fX3Z6Ri13YUZ6azJjS0NNSEtfX0loNFJhSkh6SlQ4a2xMZVpJLUNUY0kyUVZTdERIeFJhRHhzbnJpNkFnR0p4MUZGbkZoNmVlSmt5STFhZkphUjdSWUVoWXRlUGhjZVJLM3VCOUpn?oc=5",
+   "source": "www.spressnews.com",
+   "published": "2026-11-30T16:16+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습개발센터\""
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "494227709840"
+  },
+  {
+   "id": "04946108a350",
+   "title": "교육훈련부, 외국어 센터 교사 자격증에 대한 건의에 답변",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUU9iNmpPR19IQzUwVTJuVkd3SU1GaUlZeE0wLWFTM1NLNzlPSDIyd1NwcXMxUGMtektydkxFVGsyWDZST09oRFh5dm5TakxySlVOalNIRmVfRkJJU194NTZtRTBVcUFCbUxZOTY4emk2aVVCYzFVV3VDdHJVMXBBa3dISGFsa1NNcjZ4RkdOQ1lfVmkzdWtVdjVCaUp1aXkwZmZMRUx3d25fd0laeVJn?oc=5",
+   "source": "Laodong.vn",
+   "published": "2026-11-30T15:57+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "04946108a350"
+  },
+  {
+   "id": "8826c43e2473",
+   "title": "춘해보건대 간호학과 학생 대상 소방공무원 진로교육 운영.. '소방직 공무원 과정' 15시간 진행",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2dkc0ckNFTkkzQVBZWk5jZG1MMWVGaENXYzZnSE9HOGYzd1ZwWmZMS245TW9YNlVWUEp1dEp5eUxJVkJrZGtTUkl3dnFtWE5GX3g3QmJkMml6bWNHZjFBalFyc0stcU1lWC1ENg?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-11-30T15:45+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업",
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "춘해보건대"
+   ],
+   "group": "ded6e713b0c7"
+  },
+  {
+   "id": "a519908b7eb6",
+   "title": "경북전문대, ‘영주로봇챌린지’ 개최…학생들 로봇·공학 역량 겨뤘다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zN0ptTEdJdUlSSmdkVHhwSjREbWhJdTVuaGR1X3Jkb2RyZkNPNDBzVmpISEFqclpxeGliSjBRUlVnV3RHZkhxVl9vNmtma1J2b0piMw?oc=5",
+   "source": "이투데이",
+   "published": "2026-11-30T15:42+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "전문대학"
+   ],
+   "univs": [
+    "경북전문대"
+   ],
+   "group": "a519908b7eb6"
+  },
+  {
+   "id": "ded6e713b0c7",
+   "title": "춘해보건대, 간호학과 학생 대상 소방공무원 진로교육 운영",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0teVJQSnRPeXFuUkJubmRVMFEzeFdxYTRRNkRuVExxQU5INVI4MXVJdkpDUE5DVUh5V2VxYXF5YW5rYjgwdGE1VTc5OUZGS2txTHpYYkxzbE1meTJOTWJaRzlCTkVzMWo5QVRmVTFWTWNObzRJ?oc=5",
+   "source": "부산일보",
+   "published": "2026-11-30T15:20+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업",
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "춘해보건대"
+   ],
+   "group": "ded6e713b0c7"
+  },
+  {
+   "id": "1055ab9cbc7e",
+   "title": "로지브라더스, ‘코드모스’로 제7회 AES 글로벌 어워드 금상 수상",
+   "link": "https://www.kyosu.net/news/articleView.html?idxno=212978",
+   "source": "교수신문",
+   "published": "2026-11-30T15:00+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "에듀테크 기업 로지브라더스(대표 노상민)는 11월 27일 일본 도쿄 오차노미즈 솔라시티에서 열린 ‘제7회 AES 글로벌 어워드(AES Global Award)’에서 초·중등 소프트웨어(SW)·인공지능(AI) 교육 솔루션 ‘코드모스’로 금상(GOLD)을 수상했다고 밝혔다.AES 글로벌 어…",
+   "via": [
+    "교수신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "1055ab9cbc7e"
+  },
+  {
+   "id": "440e44297e99",
+   "title": "순천향대, 충남 초·중·고생 260명에 AI 활용 창업 교육",
+   "link": "https://news.unn.net/news/articleView.html?idxno=601720",
+   "source": "한국대학신문",
+   "published": "2026-11-30T14:58+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[한국대학신문 김연주 기자] 순천향대학교(총장 송병국)는 지난 10월 12일부터 11월 23일까지 충남 지역 초·중·고교 4곳에서 학생 260명을 대상으로 ‘Business Kids 육성 프로그램’을 운영했다고 밝혔다.학생들은 인공지능(AI)을 활용해 창업 아이디어를 발굴하고 모의 투자…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "순천향대"
+   ],
+   "group": "440e44297e99"
+  },
+  {
+   "id": "7164362c9af7",
+   "title": "수능 스마트기기 활용 부정행위 5명→6명... 교육부 \"부정행위 추가 확인\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92ZG9xSHhvaTNLeGVPNUFwUVR6YXVHLVJEVVJja1YyRC1FdWlaNk16SE05X3FwMUVlY1B5eEVLVWdfdzloRGdLU0sxMXBOcTF2dEtQbjlBSkdsUQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-11-30T14:40+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "7164362c9af7"
+  },
+  {
+   "id": "e145de8e3d2e",
+   "title": "숭실대 ‘뜨냥’팀, ‘창의적 종합설계 경진대회’서 산업통상부장관상",
+   "link": "http://www.dhnews.co.kr/news/view/1065590624167023",
+   "source": "대학저널",
+   "published": "2026-11-30T14:25+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[대학저널 이선용 기자] 숭실대학교 ‘뜨냥’ 팀이 ‘2026 창의적 종합설계 경진대회’에서 최우수상(산업통상부장관상)을 수상했다.산업통상부가 주최하고 한국산업기술진흥원과 공학교육혁신협의회가 주관한 이번 경진대회에는 전국 73개 대학이 참여했으며, 본선 진출팀은 컨소시엄 예선을 거쳐 선정…",
+   "via": [
+    "대학저널 RSS"
+   ],
+   "direct": true,
+   "tags": [],
+   "univs": [
+    "숭실대"
+   ],
+   "group": "e145de8e3d2e"
+  },
+  {
+   "id": "b2ac58958c2d",
+   "title": "춘해보건대, ‘KOICA 국제개발협력 이해증진사업’ 9년 연속 선정",
+   "link": "https://news.unn.net/news/articleView.html?idxno=601704",
+   "source": "한국대학신문",
+   "published": "2026-11-30T14:20+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[한국대학신문 김윤미 기자] 춘해보건대학교(총장 김희진)가 한국국제협력단(KOICA) 주관 ‘2027년도 대학교 국제개발협력 이해증진사업’ 수행기관으로 9년 연속 선정됐다.이번 사업에는 전국 일반대학과 전문대학을 통틀어 총 18개 대학이 선정됐다. 춘해보건대는 그간 쌓아온 국제개발협력…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "전문대학"
+   ],
+   "univs": [
+    "춘해보건대"
+   ],
+   "group": "b2ac58958c2d"
+  },
+  {
+   "id": "ebfc1a59cda9",
+   "title": "㈜우리는슈퍼플레이스다 고희준 대표, 슈퍼플레이스 AI 학원 관리 프로그램 ‘에듀크루’ 개발 완성 단계",
+   "link": "http://www.dhnews.co.kr/news/view/1065590018642532",
+   "source": "대학저널",
+   "published": "2026-11-30T14:19+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[대학저널 임춘성 기자] ㈜우리는슈퍼플레이스다(대표 고희준)가 AI 기반 차세대 학원 관리 프로그램 ‘에듀크루(EDUCREW)’의 개발 완성 단계에 접어들며 국내 에듀테크 시장에 본격적으로 진출한다. 정식 론칭은 2027년 1월 중·하순으로 예정돼 있다.에듀크루는 기존 학원 관리 프로그…",
+   "via": [
+    "대학저널 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "ebfc1a59cda9"
+  },
+  {
+   "id": "56078bb8f70c",
+   "title": "동의과학대 유아교육과 일본 오사카 유아교육기관/대학 방문.. '예비유아교사 글로벌 역량강화 프로그램'",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PV29YbUlqVXBZZVlQY2d1c2VwX09Ud21ZR2llSW84dElUR3FvNWJFNTdueUhXSVR0TXRpRzlKWlNVUkZXeGkxSmhqZV9oY3B0T25QNjhiNkY4bzZON0dfaVVMUkRIcV9DUGdMZw?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-11-30T14:09+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업",
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "동의과학대"
+   ],
+   "group": "56078bb8f70c"
+  },
+  {
+   "id": "171c5253f5fd",
+   "title": "청암대 '2026 가족회사 네트워크 워크숍' 개최.. 17개 가족회사 감사패/졸업생 창업기업 6곳 현판 수여",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFVW9GeXV4aHhNd3pZWE5fYmIzeE1aUVlKVXlydFdyelM3MWFNZEdDWEk1bDQ4TE5hamVPN214QlZPLUwwWmRNZHlwbkx4VWR2MGNsZ0doMmRjUG13T3R2QzZMb2c1alk4NlpMMg?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-11-30T14:06+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "청암대"
+   ],
+   "group": "467dbe0594f2"
+  },
+  {
+   "id": "f29176e41dff",
+   "title": "크래프톤, 인도 IIT 마드라스 협력 산학 프로그램 본격 가동",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZSGEzN1ZzUVJUZVVEQ051aVFyTUtpNjJORjl0eUQzV2M5YkZMWXBicFotQ2pYS0hQWnFqajItOXlPMzVYYzk1NDh4bktOREx2RDZyUjMxRE5rTlBwTDN3b3psdw?oc=5",
+   "source": "더구루",
+   "published": "2026-11-30T14:01+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "f29176e41dff"
+  },
+  {
+   "id": "a895f33b8f2e",
+   "title": "한국법학교수회 제18대 회장에 임지봉 서강대 교수",
+   "link": "https://www.kyosu.net/news/articleView.html?idxno=212977",
+   "source": "교수신문",
+   "published": "2026-11-30T13:56+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "임지봉 서강대 교수(법학전문대학원)가 한국법학교수회 제18대 회장으로 지난 27일 열린 선거에서 당선됐다. 임기는 2027년 1월부터 2028년 12월 31일까지 2년이다. 사단법인 한국법학교수회는 1964년 법학교육을 통한 대한민국의 법치주의의 구현을 목표로 하여 설립되었으며, 전국…",
+   "via": [
+    "교수신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "전문대학"
+   ],
+   "univs": [
+    "서강대"
+   ],
+   "group": "b00645bebad8"
+  },
+  {
+   "id": "5da29966d9a4",
+   "title": "85세 부영 이중근, 대학 이사장 직접 등판···세대교체 멈추나",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiNE9uRUpOaHdyaUllTEFTWnhwQVkxeVR1Y2Q2UFF3amN4blpTZHpHOEhYZ1VIVm5ycTYxLWFBSkJBZmE3Qlg1VmJLVC1leVVhVEoyTnlFLWZZdkhXTnFmbWNCczNRbkVVdnZLdVVaSURlNjjSAXdBVV95cUxQREt3eFZ5NUswU1ppdlBNZTQ5enNYY3h2QlhBcGFXOHR1M2xlRFAyVkZQQ2JqaEhmOVNraWtScWZldE44LVo2aHVYOVNPWHhiTGVYeGRZVEpHSmlLNU9WdDhLX2dSUWFIY1lzbjJkMTZLSElOdE5iNA?oc=5",
+   "source": "뉴스프리존",
+   "published": "2026-11-30T13:53+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "5da29966d9a4"
+  },
+  {
+   "id": "467dbe0594f2",
+   "title": "청암대학교, ‘2026 가족회사 네트워크 워크숍’ 성료",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWXlicFFDcXlwMkxHUFBncjZ0dGJsU0pzaWh1eXpfUTByd1YwVnVRTV9VNEZTQTc0aVAwMFZXTW1DYV9BN2E0S3FfS2h3M2RmNU4wbVlMNmNhUks0bDU4anR4TC16eC1yRHM4Y1Zn0gFuQVVfeXFMT2RZeWJwUUNxeXAyTEdQUGdyNnR0YmxTSnNpaHV5el9RMHJ3VjBWdVFNX1U0RlNBNzRpUDAwVldNbUNhX0E3YTRLcV9LaHczZGY1TjBtWUw2Y2FSSzRsNThqdHhMLXp4LXJEczhjVmc?oc=5",
+   "source": "순천광장신문",
+   "published": "2026-11-30T13:49+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "청암대"
+   ],
+   "group": "467dbe0594f2"
+  },
+  {
+   "id": "4d72ebef3dc9",
+   "title": "프리윌린 '풀리캠퍼스', 에듀테크 소프트랩 공모전서 교육부 장관상·KERIS 원장상 수상",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WV1dZczhjYlRlQ1IwN3pnQkY1UmJvdEFJZ0NPMTc1ZEg1Z1RDcXNLdnlaTFctRkdfVGxmR0JtcWlDb1N4NjBGeWR0U3luV1J6WjBzRTN2b19wT1VVMUF3OGtwa2o?oc=5",
+   "source": "베타뉴스",
+   "published": "2026-11-30T13:27+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "01c0ea664836"
+  },
+  {
+   "id": "08871492b0ba",
+   "title": "서울교육청, 수능 뒤 고3 교육공백 줄인다…20교 선도학교 운영",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uTWY1WnJlMmFya0FIdWx4ZlJuNmlaZ2lTdjh4S2xOTXRrZ2ptVXR2cXhwZnBwUV81LTNTRjZDSGNiVXVYWUJBYW9xakFyQUZiMUpwMkNOdFRSWTZvLU9HZGZMRjFGaWxvQzVF?oc=5",
+   "source": "한국사회복지저널",
+   "published": "2026-11-30T13:18+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · K-MOOC"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "08871492b0ba"
+  },
+  {
+   "id": "ede78ea9855c",
+   "title": "[이슈플러스 경남] 교실이 꼭 대학 안에? 김해시가 '캠퍼스' 된다",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nUjFWelZhMlpmSkJVNFBtZUw0QmhzWEN3REV2aFhBaDhSMlJCbUZCMUtWNTl4YW9oQTdqOFQ1SS00TmR3OG5ROEhUVGpQVHl3OFVObFhBYVlGbVZYZFplRUVGU1EtSkQ5WGtCWV93UDBNNWtrcnfSAXZBVV95cUxOZ1IxVnpWYTJaZkpCVTRQbWVMNEJoc1hDd0RFdmhYQWg4UjJSQm1GQjFLVjU5eGFvaEE3ajhUNUktNE5kdzhuUThIVFRqUFR5dzhVTmxYQWFZRm1WWGRaZUVFRlNRLUpEOVhrQllfd1AwTTVra3J3?oc=5",
+   "source": "LG헬로비전",
+   "published": "2026-11-30T12:59+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "ede78ea9855c"
+  },
+  {
+   "id": "a15f2a44c301",
+   "title": "사이버한국외대, 12월 1일~1월 14일 2027학년도 신·편입생 모집",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GcFhfZGpmTkxHZWRzaXlpM1dtSl8xMTRnY2JJNnNtdjdhQzNMSFZzc0lJNjlUUkw4UDYtb2dJZ1FzUFZ6ZUM0ck5BYnVZRDFwTmoxdGNoVVA1ZkhxTlVqcmF0ZWNwQ2U0SVR0S0UzZHpTQWs?oc=5",
+   "source": "스페셜타임스",
+   "published": "2026-11-30T12:07+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "사이버한국외대"
+   ],
+   "group": "a15f2a44c301"
+  },
+  {
+   "id": "d2e38cc44335",
+   "title": "서울대 농업생명과학대학, 베트남 호치민국립대학교와 공동학술대회 실시",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JM2lTZExfSllzZHZDYXNHXzh1VFZQQVFPd1BqSmZhbV9wT3l1bUY5a2pxN0N1Z0VsbVZWdkhKQU9XSFVXWkNDRllJMHBvY0FxYURhc011WHFsdjFpVDVPbERNd282SkQ0SWRiak1EZmcya1dl?oc=5",
+   "source": "글로벌뉴스통신GNA",
+   "published": "2026-11-30T11:43+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "서울대",
+    "농업생명과학대",
+    "호치민국립대"
+   ],
+   "group": "160944ca7eca"
+  },
+  {
+   "id": "3f914973213a",
+   "title": "성신여대 창의융합학부, AI 보안 플랫폼 기업 안랩 탐방",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53VWRLT2lDeUFoZkRiTHUtdlJyNDNnYzhpVHhXaDFPVTVQMkxOa19TYm9tV0FaYVpUb09GNVRESk1xR2JHc2RIX0l0MExVNXo5dWxHb0pFWlRtcU1RaFE2OXVmWGM5clZ5a3c?oc=5",
+   "source": "천지일보",
+   "published": "2026-11-30T11:41+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "성신여대"
+   ],
+   "group": "555ae9b37e46"
+  },
+  {
+   "id": "b00645bebad8",
+   "title": "임지봉 서강대 교수, 제18대 한국법학교수회 회장 선출",
+   "link": "http://www.dhnews.co.kr/news/view/1065580481085584",
+   "source": "대학저널",
+   "published": "2026-11-30T11:39+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[대학저널 이선용 기자] 제18대 한국법학교수회를 이끌어갈 수장에 서강대학교 법학전문대학원 임지봉 교수가 선출됐다.임지봉 신임 회장의 임기는 2027년 1월 1일부터 2028년 12월 31일까지 2년이다.사단법인 한국법학교수회는 1964년 법학교육을 통한 대한민국의 법치주의의 구현을 목…",
+   "via": [
+    "대학저널 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "전문대학"
+   ],
+   "univs": [
+    "서강대"
+   ],
+   "group": "b00645bebad8"
+  },
+  {
+   "id": "92edf401e926",
+   "title": "동물대체시험 전문인력 양성, 정부·공공기관·대학 함께 나선다",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YMzhKMVpoaEE5QWFBeG9IWlExUVU3TEd5OUhtRnRyX3NqREkxWjRfWVlobnFoVnA1Yk8xTW1qTHZtUUJ3ZVU3WTVpMXY?oc=5",
+   "source": "에너지프로슈머",
+   "published": "2026-11-30T11:25+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "92edf401e926"
+  },
+  {
+   "id": "652b0ed39158",
+   "title": "청주대, 산학교육 경진대회 개최…31개 팀 성과 공유",
+   "link": "https://news.unn.net/news/articleView.html?idxno=601681",
+   "source": "한국대학신문",
+   "published": "2026-11-30T11:24+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "[한국대학신문 김윤미 기자] 청주대학교(총장 김윤배)는 학내 중앙도서관에서 ‘2026 산학교육 프로그램 경진대회’를 개최했다고 30일 밝혔다.청주대 대학혁신지원사업단이 주최하고 현장실습지원센터가 주관한 이번 대회에는 총 31개 팀이 참가해 기업 및 지역사회와 협력해 추진한 다양한 프로젝…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "RISE·재정사업"
+   ],
+   "univs": [
+    "청주대"
+   ],
+   "group": "652b0ed39158"
+  },
+  {
+   "id": "ccae16119079",
+   "title": "‘C 학점도 지워야 산다’ 학점포기제 씁쓸한 이면",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kRjE4MDVQUWpEN05XUHRySlU4WGZkYlFndGZTSHpfOW9jM2kzVHBMWHZFbUNmblM0NnFnSzFoeW5BRHo0WVhpY2tJc3otQTg3ME9oRnA5WHU5OHZOWHJyVm5QM2txdVU?oc=5",
+   "source": "일요시사",
+   "published": "2026-11-30T11:24+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "ccae16119079"
+  },
+  {
+   "id": "a36ad2d1dcd7",
+   "title": "“판교 보안 사옥서 찍은 진로 나침반”… 성신여대, 안랩 현장 뚫었다",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aRndWdHVKLTExRTd4ZXBRakNXV3g3bmVKcjhkMHY2RFh5SzFPb044QS1FTHNfQk92S3RWYjg5UFUwaWdnd1BULU9SbWJGdWt3NloxNHBGUFkxcDFwSWNhUXpZaGdIcHo5OEpDZ3lLMHM?oc=5",
+   "source": "스마트경제",
+   "published": "2026-11-30T11:15+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "성신여대"
+   ],
+   "group": "a36ad2d1dcd7"
+  },
+  {
+   "id": "65b54a692a14",
+   "title": "2027년 1학기 청년창업농 대학장학금 신청하세요!",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcWRCeDl0WHo1c0RsWjRPNWpGakN6ZXZhY0V6RWpmbkxKRTdocHZuaDFFTXJuaXNtY2Z4UTF4NWdJNHc4S1RmYnMtb3lKdTl0dWFkM3ZnYmlWaURUN2pLRlpoSHY0enppelZkQ0MwbmpBSFBYbUFySG1GYkF6NGNOVjhJZk9WV3BTOFRldEdqVXRSRTRfZGt2QWJZM1cxcHl3LXVxMXhRdkhRd01zZjZOY00wdExMMktuTkNvbHdGSG8tWUE1NWg0MVdXNEdsZmFxXzEtRU90OGlPUmVQR2RVZXlSTlBOVVdIYlloUm9BSQ?oc=5",
+   "source": "대한민국 정책브리핑",
+   "published": "2026-11-30T11:00+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · site:korea.kr 교육부 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "65b54a692a14"
+  },
+  {
+   "id": "2cac58726067",
+   "title": "호남대, 12월 2일 ‘트렌드 코리아’ 김난도 교수 초청 특강",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zck1JeEZUMFBVM05vdmdvdFU5ZENQV0RzUFhTa0poX3d6cEtUbDc3Mk14ZEVBelMyX1FEV3JSS0pPV09UbFplbk9QdUNmcnp5Zy1YaS1R?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-11-30T10:48+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습개발센터\""
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "호남대"
+   ],
+   "group": "dec17ade183f"
+  },
   {
    "id": "565d9acab9a0",
    "title": "[AX 인재 키우는 대학]인하공전, 반도체 공정에 AI 접목…'지능형 테크니션' 양성",
@@ -154,6 +1190,44 @@
    ],
    "univs": [],
    "group": "565d9acab9a0"
+  },
+  {
+   "id": "160944ca7eca",
+   "title": "서울대 농생대 베트남 호치민국립대와 공동학술대회 개최.. '한/베 농업혁신 공동 플랫폼' 논의",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Tb0I1X0FzQ3N0Q0tHemZtT01ualE3SkpreWhpTnBxLTA5ZTB1cFlENEdSbGlwYkF0T2JxVnRMOWdUWl9ueDkwb3FBUlZTc2hZVUhwN0gwTmJqeTRUUnNXdUE0eUk3OU5HSEFyQg?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-11-30T10:36+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "서울대",
+    "농생대",
+    "호치민국립대"
+   ],
+   "group": "160944ca7eca"
+  },
+  {
+   "id": "01c0ea664836",
+   "title": "프리윌린 ‘풀리캠퍼스’ 활용 대학 수업 2건, 교육부 장관상·KERIS 원장상 수상",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuMW1LU1A3eHhfdFphM0sxRmRQVDN6N2tTc1JZam1ZQ05RRS15aWJRbDg3OFlLTHpTSXpDZjhxRzFtc2NhVE0wdk9xWHV0aDRrODFST0lR?oc=5",
+   "source": "피앤피뉴스",
+   "published": "2026-11-30T10:31+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "01c0ea664836"
   },
   {
    "id": "be98368e03cb",
@@ -386,6 +1460,24 @@
    "group": "dc1108b85d9b"
   },
   {
+   "id": "8520e468b5a0",
+   "title": "[2026 혁신 대학을 가다/호남대학교] 16개 학부·68개 트랙으로 학사 개편… 학생 중심 전공 선택 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15RF8teF95bl9fOGtpSmRyWFZ4aE4xMkVoUkZQaFBPRmNjSkRmNzhla3JJMzg0eXQyZ0J4R2IxZFF4NUQ2U2lKZE1JOGViYXB0N2xscG1haENnQmJ6Tmp6aTlQeURwQQ?oc=5",
+   "source": "한국대학신문",
+   "published": "2026-11-30T09:40+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "호남대"
+   ],
+   "group": "8520e468b5a0"
+  },
+  {
    "id": "2c8f4de4eb4d",
    "title": "영진전문대 미래라이프융합과, '졸업성과발표회' 성료..\"성료성인학습자들의 도전과 열정 빛나\"",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qdFI3WVpIR0V0WGtycnQ1RURxQmZrbllEVmg3Uzh4ZTRWSUpZLXpkZE1xWkdLMDJpOFBRc1RNZXVQbWtER0F6SXM2anJ6WVdyanpGb3drZ1QtLTRZZEFEMzYtSUhOaWFBZDdFcWp3a0JrZXc?oc=5",
@@ -483,6 +1575,24 @@
    "group": "ddfec22ded42"
   },
   {
+   "id": "b0b1d4afdf0e",
+   "title": "충북보건과학대학교 학생 대표자 60여명 리더십 캠프 개최.. '문제해결/소통 역량 강화'",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52bmdTSDZKb3lORWxUYlBiTmZNRGpJQWxUNFpDZ08xSmxPRHNuMkpheHoxOHR0clVfcTh0UjVLZmlhc1lsbkt0RG9wRUVhT3o5X3FObW52MXdqTXMyeUI4TmdEblBiZ0U2Zjd2ag?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-11-30T08:50+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "충북보건과학대"
+   ],
+   "group": "b0b1d4afdf0e"
+  },
+  {
    "id": "3014934af246",
    "title": "누가 대학의 시간표를 짜는가…이익단체 칸막이에 막히는 대학교육",
    "link": "https://www.kyosu.net/news/articleView.html?idxno=212962",
@@ -577,7 +1687,8 @@
    "first_seen": "2026-11-30T10:45+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 대학 교육과정 개편"
+    "구글 뉴스 · 대학 교육과정 개편",
+    "구글 뉴스 · 한국대학교육협의회"
    ],
    "direct": false,
    "tags": [
@@ -656,6 +1767,24 @@
    "tags": [],
    "univs": [],
    "group": "cf85706ceb48"
+  },
+  {
+   "id": "75b8dad6f099",
+   "title": "대구과학대, 우즈베키스탄 ‘1+2 국제공동교육’ 본격 운영",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pMVZPMjJ5eUsyNU5taUZHdThuLU03TjJmZGMwYlp5dTBwS0stTldQR045OWtDNkVXanI3dUpxRzB5eFNFaWZ0bmotT2w0UUo0MERDM25LcHZEVnhNanZrOTVITQ?oc=5",
+   "source": "쿠키뉴스",
+   "published": "2026-11-29T23:05+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "대구과학대"
+   ],
+   "group": "75b8dad6f099"
   },
   {
    "id": "dec17ade183f",
@@ -1014,7 +2143,8 @@
    "first_seen": "2026-11-29T21:21+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 전문대학 교육과정"
+    "구글 뉴스 · 전문대학 교육과정",
+    "구글 뉴스 · 전문대학 혁신지원사업"
    ],
    "direct": false,
    "tags": [],
@@ -1146,7 +2276,8 @@
    "summary": "",
    "via": [
     "구글 뉴스 · 전공자율선택 대학",
-    "구글 뉴스 · 전문대학 교육과정"
+    "구글 뉴스 · 전문대학 교육과정",
+    "구글 뉴스 · 한국대학교육협의회"
    ],
    "direct": false,
    "tags": [],
@@ -1246,6 +2377,22 @@
    "group": "b8f89af38896"
   },
   {
+   "id": "17b453ab613e",
+   "title": "출근땐 강의 듣고 퇴근 후 실습… 사이버대에서 ‘인생 2막’ 설계",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WTXhGTXc5a2tybExyVmlpS3h5elBka01DUERZVGVxOFNfTmRfMkktZXVtVi11d1BaS1ZlaDRKUTRYMFNyRU9uMjF4c05LWV9PTlNCN2xMZm42ZmRPQThIUFluOHVONmFhV3lfemZRcUljU1ZnVEHSAWZBVV95cUxNdVZoSlE1WVo2eEdmcTR5UGdzdzJCZFR1dnhZRjM0NVhjdzBRSUFNVUR6LWcwSHpoVFhaWU5yZGJXWXBjYy1VT2ZIMlFYakV5UG4yRklLYk1Mb1dYeDV2alJaLWg4V2c?oc=5",
+   "source": "동아일보",
+   "published": "2026-11-28T17:00+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 원격수업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "17b453ab613e"
+  },
+  {
    "id": "ec34e825ab99",
    "title": "[미래 직업 칼럼] 학과웹툰작가",
    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE95ZldDbUZfRjVFUDFvbWNQQTRPdVJNVkRDdG5NUlMzbjNMWGhfZ0xoYm5yaW54SGlzRFF4VThB?oc=5",
@@ -1317,6 +2464,24 @@
    "group": "bf71cff74459"
   },
   {
+   "id": "a3373e461b17",
+   "title": "전북과학대학교, 실무중심 교육과 지역 상생으로 미래인재 키운다!!",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53bTM1aFVISlhaaVdRMUJLQ3Y0Sy1XbmstQ1A3WUR1M2xJN0w1YWJWcWdUbm4zVHV6WThMckU1aDQtVlVnMjJBY3RPbU54dW1jampLYW1GelUySVoxU09Sa21DZXRWZ9IBakFVX3lxTE8xZTVvdWktaHJCWU9xOWY5VTVvMU5fdEZ6NklrQVAtZ3ZUQnYxOTlkcFl2U2ozb2lRVjk2SW95azNkcHZOSHJhUmM3dUhHTWRqWmNIQU15dUhNc2R3MTNaclluZXJ1ZDczcGc?oc=5",
+   "source": "정읍신문",
+   "published": "2026-11-28T13:15+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "전북과학대"
+   ],
+   "group": "a3373e461b17"
+  },
+  {
    "id": "b7e1020fe009",
    "title": "[미래 직업 칼럼] 씨앗펜요리학과 교수",
    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE4xZVhjU2dfZTVrZjR0REQ3Qll1aFhxTVZCYmZHaWZtOGMyaWZrOW9meU5hWS1NWm9DSEhnakN3?oc=5",
@@ -1351,6 +2516,40 @@
     "대구보건대"
    ],
    "group": "30539ba9e4f6"
+  },
+  {
+   "id": "9efb99c56a13",
+   "title": "벽시계도 없는데 시계 금지... 대학 논술 고사장마다 혼란",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0welpodGRuMENXdU41d0F3anFOQVdkME9SWm1FNUVSNGVCMzUwTmU1aUZrNEZvYlEta1dvTjl6VTRHMDd2MkEzVmdwa1hmVGRJdGVFd0JfUVFlUzZrYXVOckdhc1dFRERIb2VKWkhvR20yOVhoNlBqalZB?oc=5",
+   "source": "조선일보",
+   "published": "2026-11-28T11:54+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "9efb99c56a13"
+  },
+  {
+   "id": "266dfdacca0e",
+   "title": "대구보건대학교, 글로벌 프로그램 성과공유회...해외 경험 소개",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxVE9nUGtSa3JhY2JRcGxJc21FdGRqRGVlc3IxanhhU0JwSTJneXhfSTRET192QTVyY0staUxPTkdvMmdzWEJwZWxUakxHR3RDaTd6c3h5cmtPSUxya09sUnhTajVKN2hIQnM3YjRR?oc=5",
+   "source": "국제뉴스",
+   "published": "2026-11-28T11:28+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "대구보건대"
+   ],
+   "group": "683da7c81247"
   },
   {
    "id": "2a7cfe40b857",
@@ -1483,6 +2682,24 @@
    "group": "b8f89af38896"
   },
   {
+   "id": "f155d913acd6",
+   "title": "[현장영상] 수능 부정행위 474건, 1년 새 195건 늘어… 교육부 \"응시 제한 10년으로 상향\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fdVV6VG40RTJQZHhoZFppWU12Vm90UHZxd0t2QUp4cmFhVW5WeGYycXFyMHc2RUVTX2Jmc0hqcVh1VUNfZzVMSDN1N2dWa2RFUHpQX2hSY3RkeldBYjN3SA?oc=5",
+   "source": "전북미래교육신문",
+   "published": "2026-11-27T22:28+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "f155d913acd6"
+  },
+  {
    "id": "c17603f8eadc",
    "title": "대학(원)생이 설계한 반도체, 실제 칩으로 선보여 - 과기정통부, 「제2회 내 칩 경진대회」 개최 -",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ3ZEcFRrZWlseHpCR1o5dVpQQm41SmxGM0Q3eS12bW0wQk4yNHZyMEtUcjh3QmxHOUN3bDc1MUs4WGR0RW9Fb1lreFNFWnRvQ2JKclJ3c1ZfVmJKcXFLdUdrNDVHRzR0YVZyMGZUMktNbE92azhaR1BmemdvdmxKYnlLVld2eXk4ZGRzOHBlY05IQQ?oc=5",
@@ -1553,6 +2770,22 @@
     "창신대"
    ],
    "group": "252b28f3b02f"
+  },
+  {
+   "id": "5e3d30f9564a",
+   "title": "한문·중국어·일본어 교사들 ‘미래교육’을 내다보다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BR2RjWE52bHpweXFScjJscFJ2RkRZcmU1YmY3OS1vUEZsbWxYNllvZm5QRzlVU3JjN2UxODI2Q3k2dTlwcDhDT1NxbDlSUEl0V1JRdUEyNVloSlJtOG1mUEtMRkdZVkNIM05DTQ?oc=5",
+   "source": "썬뉴스",
+   "published": "2026-11-27T18:07+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "5e3d30f9564a"
   },
   {
    "id": "87ab7618b70c",
@@ -1631,6 +2864,24 @@
    "group": "f61314ec130d"
   },
   {
+   "id": "c00358ab9495",
+   "title": "포항대, 의료·요양 통합돌봄 사업 이해 특강 실시",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJeGEyMFJpc0p4dVhOYTNabkd3am1iSnR2Zm5Ga2FINTNNMDFnM3pwQ0JZYkNtaHU0QmVveXBsWTJNTTRHZ0k3MnUzei1oZ1doNUdIcUl6NmVUSDIxanhIdA?oc=5",
+   "source": "NSP통신",
+   "published": "2026-11-27T17:23+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습지원센터\""
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "포항대"
+   ],
+   "group": "c00358ab9495"
+  },
+  {
    "id": "541c9296de6e",
    "title": "호남대학교 창업교육센터 '트렌드 코리아' 김난도 교수 초청 특강 개최..'2027년 소비 트렌드와 창업 기회 모색'",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uYzIxZW1IUXJUdmNCX3JwdUxRSDNYajJyVk1zUUdYeUxJYjFkeTdqTC1ibl9oVklVbWk2a1J5dHZsSGVxbUIyTWt5d0hoTmpPYm5sdmRZSnFRY3VSU3NVSTBCOXdmSWdtWkxMNA?oc=5",
@@ -1666,6 +2917,22 @@
     "교양대"
    ],
    "group": "3d502190c2c0"
+  },
+  {
+   "id": "5692a5a032b0",
+   "title": "‘현 고1’ 2029수능 2028년 11월16일.. ‘통합형 수능 2년차’ 국수탐 선택과목 폐지, 탐구 영향력 주목",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10ZXdlbnJuamd2SWYwa201c1RodHdVR2NwRHBMUjBFcTU5SjJKTWdnRmlOd2ZDNkVyam16eDZzSjhRaDF6aXZzSTN1QkFrNVhtY2x1R2hJeXRTZWFYN2t2Z25CeDhSQ2gzS1NiRw?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-11-27T17:17+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "5692a5a032b0"
   },
   {
    "id": "fc2427663f23",
@@ -2081,6 +3348,25 @@
    "group": "9f6dd6d4aee5"
   },
   {
+   "id": "e20b316063b2",
+   "title": "교수학습센터, AI 시대 프레젠테이션 지도 전략 공유",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zSXBnYjVUQU5tRWpHdXNwYzFUWEtBOENpSnNmWGFIdzl2ZDVzaDZ2aFlqNThIQkNGU3BFeXNaQ1gwcVk3ZEdzc1ZhNk5xeU5KSTNLSDVXU25CSFRaUFR6eW0tQVJxcjZDRkNYQ0dSTQ?oc=5",
+   "source": "경남대학교 대표",
+   "published": "2026-11-27T16:16+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습센터\""
+   ],
+   "direct": false,
+   "tags": [
+    "교수학습",
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "e20b316063b2"
+  },
+  {
    "id": "36922a9f979b",
    "title": "대구보건대, AI 교수법 특강 '에이전틱 교육 시대 준비하기' 개최",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BVU5xVzlfUUVTcmNhN3RNaXN2cWphYnJydHBIS0IyR3NfNW92M0xGMXFWQUdRS0ZnR29CWHlkdUloeDQ4Z0JWTmUzUGpBa296YVUzVVBkRWpITjgxSGdHQnRsUjlqR1E?oc=5",
@@ -2459,7 +3745,7 @@
    "univs": [
     "대구보건대"
    ],
-   "group": "55f0f2bf456e"
+   "group": "683da7c81247"
   },
   {
    "id": "60a46a5a7f8e",
@@ -2736,6 +4022,24 @@
    "group": "3abdc76d4af9"
   },
   {
+   "id": "683da7c81247",
+   "title": "대구보건대학교 국제교류처 'DHC 글로벌 프로그램 성과공유회' 개최.. 해외 연수 경험 나눠",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZXozRWFBZzVGekdWU3U1UHpOMGRnMU1KRENUWHRSY3lCdWhqNXgxbkVvWFVKZHZMd0xUZU80RDNoVlJUR2hPcTZ5OUY0MU9xZ1B5ZUI0dTVvMVA1QTBfUDZWZzUtQWIzQW5JUw?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-11-27T14:11+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "대구보건대"
+   ],
+   "group": "683da7c81247"
+  },
+  {
    "id": "c5a6a811a4fa",
    "title": "강동대학교 2026학년도 산학협력의 날 개최.. '가족회사와 맞춤형 인재 양성 협력 강화'",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wQU1kdXdtU2g2V09PY1hwMm90ODc1M3ZWUTBsUzhJYVdVMk50NXRsbGNCQnlqeWVoLWJRdUZTTU9wR3pLWklDb1NLcko2bW9jcDNBUUVvYVZrU21Ed1A4SWxsN2dOQUd0djBTMg?oc=5",
@@ -2953,7 +4257,8 @@
    "first_seen": "2026-11-27T21:55+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 한국전문대학교육협의회"
+    "구글 뉴스 · 한국전문대학교육협의회",
+    "구글 뉴스 · 한국대학교육협의회"
    ],
    "direct": false,
    "tags": [],
@@ -3141,6 +4446,22 @@
    "tags": [],
    "univs": [],
    "group": "bb0aa36327f7"
+  },
+  {
+   "id": "e37a63af0e52",
+   "title": "올해 수능 부정행위 70% 증가…스마트기기 적발 3.6배↑",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORWoyMHY1TWhIMWZrYkZuS19QNUtoS3FtQWU2WlZkMVhrNzZtUC05enI1ZTZaOVpfU3NkMk5TUXFHMmVhSnVRVzZHSlJVOWlKcmdVNGhqSDNrRHFuVE1NTHJ3T3pNbjc5UGJZYmd5Nzc2NFFyWXJtX1QyNW5idGp6Tw?oc=5",
+   "source": "이데일리",
+   "published": "2026-11-27T10:50+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "e37a63af0e52"
   },
   {
    "id": "6e469ba15b0b",
@@ -3412,7 +4733,8 @@
    "via": [
     "베리타스알파 RSS",
     "구글 뉴스 · \"교수학습지원센터\"",
-    "구글 뉴스 · 전문대학 교수법"
+    "구글 뉴스 · 전문대학 교수법",
+    "구글 뉴스 · 전문대학 혁신지원사업"
    ],
    "direct": true,
    "tags": [
@@ -3806,6 +5128,24 @@
    ],
    "univs": [],
    "group": "df5904f214e5"
+  },
+  {
+   "id": "79b19ccfb65a",
+   "title": "수성대 방사선과, 임상 전문가 초청 영상평가 실무 교육",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vU25SSERyd2RrOUI3RGo0a0daVUdCaGFvcXhZYjU0c0JtNXZvSHhKNml3MXpzeDYtOGpoVmNURlVKTmhUQVhzLXJvMjlnNTNqa1hudDBFYzdGdnlQQ2h6cjNfTE9DTkZrY2FSUWY2UUhnRWozMDFLUjNR0gF_QVVfeXFMTVF1LVg1QXBkUGhrWE9Uc1Q4QkJncVBDLVN3d2M3U1V1Q3NkajBNXzVSNDdCaE9SUm1faXl4SDN6WGRkdGpxTEhNdi1rSGJCX3Y0YjRXUk0yb2tNUExaSVpadExPQ1NxanAwN1JsVTBfdGhaR0lJalNKNTg3UzIwQQ?oc=5",
+   "source": "뉴데일리 대구경북",
+   "published": "2026-11-26T23:58+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "수성대"
+   ],
+   "group": "103c848400a9"
   },
   {
    "id": "0e72b8f366f4",
@@ -5261,6 +6601,24 @@
    "group": "8f191851c759"
   },
   {
+   "id": "56f30722b06e",
+   "title": "대학생 10명 중 8명 AI 자주 쓰는데…활용 교육은 4명도 못 받아",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85T200ZkhoUDM2X2VMbmsxUTZKazlLdi14SVYya3hUYllzY3VHMGJyRXBqdTZ2VzBkeko0cVhnY1JBMTF4WVJkY3BFN21LdlR3a2FZUGJ5VTJfZw?oc=5",
+   "source": "뉴스1",
+   "published": "2026-11-26T11:06+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "56f30722b06e"
+  },
+  {
    "id": "75f70990af0c",
    "title": "한양대, “AI가 답하는 시대, 인간은 무엇을 질문할 것인가”",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04V3NFd043dGNIYW5sSmtXaEFueTR3WVhLZFRtdHQ0U2xRYlVHd0FrS192amdCU0pteHEtSjd3U3lNOTUyV1Z4Ymx0WU12ZGlRR21SamNWaTd2Nk1iSm5zY1draUhFNE1fSXRZ?oc=5",
@@ -6200,6 +7558,24 @@
    "group": "4f67c430b758"
   },
   {
+   "id": "812f73bad9e2",
+   "title": "대학 홍보, ‘AI의 선택’ 받으려면… “GEO전략, 모르면 뒤처진다”",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEdVhBMmU5eUpxRXV4RUp4VklQYlhoSTR0d3JjMnkyYmtnMTl4VHhXOHB3UWY2VnR4YkVud2NhU0MxVi1zNURwbVdNSFhWNHVXYkhnYTQ5TjNCS1hGdWlDNjFVdXNwV00?oc=5",
+   "source": "교수신문",
+   "published": "2026-11-25T19:11+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "812f73bad9e2"
+  },
+  {
    "id": "69c7f3a237ce",
    "title": "전국 대학 홍보담당자 한자리에… 한국대학홍보협의회, ‘2026 추계세미나’ 개최",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4Z091S19GOTBjVi1SS19aZXV5N25SeThHYjZQdDc3VXVnT0NIRUpZSVFpNFBFem1mQzRQdElPRkFsV192M3JSbS1OZ0MxcllnU3JtWFlpc1ZIcUIzSjZIZ2oyaEs0UQ?oc=5",
@@ -6480,6 +7856,24 @@
    ],
    "univs": [],
    "group": "38d1fda4261c"
+  },
+  {
+   "id": "80e904edbab4",
+   "title": "한국폴리텍대, 반도체공학과 ‘공학사 과정’ 신설",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlR1lCZHZJbnJWSE5RdERvYkZURWJNQTJCV1Rvd25TaXNaaXNnLVVOR2F1YkF6TGRwd0VDd2tCNV9RclhSd20telEtcW4yS1pmMGZscnhYSVBEOWp5alctc1pLVXp2blRTYS02dl9rUU4?oc=5",
+   "source": "데일리경기신문",
+   "published": "2026-11-25T17:00+09:00",
+   "first_seen": "2026-11-30T23:11+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "한국폴리텍대"
+   ],
+   "group": "80e904edbab4"
   },
   {
    "id": "6c518f65fba1",
@@ -35203,7 +36597,8 @@
    "summary": "",
    "via": [
     "구글 뉴스 · 한국전문대학교육협의회",
-    "구글 뉴스 · 대학 원격수업"
+    "구글 뉴스 · 대학 원격수업",
+    "구글 뉴스 · 전문대학 혁신지원사업"
    ],
    "direct": false,
    "tags": [],
