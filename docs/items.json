@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:24+09:00",
+ "updated": "2026-12-06T21:21+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -34,22 +34,22 @@
   {
    "name": "구글 뉴스: \"교수학습센터\"",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
    "ok": true,
-   "count": 6
+   "count": 8
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "구글 뉴스: \"교수학습개발센터\"",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "name": "구글 뉴스: 전문대학 교수법",
@@ -69,57 +69,57 @@
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
    "ok": true,
-   "count": 55
+   "count": 53
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
    "ok": true,
-   "count": 37
+   "count": 46
   },
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
    "ok": true,
-   "count": 23
+   "count": 28
   },
   {
    "name": "구글 뉴스: 한국대학교육협의회",
    "ok": true,
-   "count": 55
+   "count": 51
   },
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
    "ok": true,
-   "count": 48
+   "count": 53
   },
   {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 59
+   "count": 55
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 24
+   "count": 22
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "name": "구글 뉴스: \"원격강좌\"",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "구글 뉴스: 대학 원격수업",
    "ok": true,
-   "count": 24
+   "count": 22
   },
   {
    "name": "구글 뉴스: K-MOOC",
@@ -129,7 +129,7 @@
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
@@ -138,6 +138,528 @@
   }
  ],
  "items": [
+  {
+   "id": "55c4fec1adcc",
+   "title": "고산지대 학생들, STEM 체험과 직업 탐구에 열광",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenREc19XLXBValBjdXlxUTNzdVNlQVJ3VjR3Y210YVdrUjQ2RFMtQTFpY3IyUWJOS2gxUlNCU2ZCR0VHMEtKclRkNERQZnRHck0wTVMta2x5M043Y0pqSWRoQkd4Q09QRlY2a1ZjanBaX2dmWDliUFVLNkwwY0JsakJsZDdyQngtNEgtQU1ndW1mZDBsdXhacF9mVUdwZjZUaXA3bGlOZ2xwRFU?oc=5",
+   "source": "Laodong.vn",
+   "published": "2026-12-06T20:50+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "고산지대"
+   ],
+   "group": "55c4fec1adcc"
+  },
+  {
+   "id": "6b7f8f71360c",
+   "title": "대학생 AI 구독료, 정부·대학이 내준다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iYjVTMmxYcngyRWtfZnIwc2xtNm9CbFZReUUwUUozaFo4Umx3LUhIdUtCeUxTLS1wVmNKVk5MQkZ3WVp4UUdObWhkQW9kUmhySXZqYklJMF85QdIBX0FVX3lxTE5XdDMxbWM4UGRnWEJMUFFnbC1aMTZYYUwtbWJENkpBS1kxWWV6Zmp5UllBU1IwNHNMaTFnYUVhcm15bDV0eFFneVg3TlZoMjUwWm9yVkF2MGI5Ykc4YXdn?oc=5",
+   "source": "경향신문",
+   "published": "2026-12-06T20:48+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "20c5d2a65e63",
+   "title": "AI 부정행위 장비 광고, 텔레그램서 포착…유통 규모는 미확인",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15aXVURndFREFldEtFVkQzWWpiVkcwR0FXTFVjTEpOTDFTQnB1UTgwckoyQ0gyeUhYemdtY01taUVKTXBaRlNONmJ5NGhoTUQwa01aNjVvUnlGRjJoX0gtdg?oc=5",
+   "source": "제주교통복지신문",
+   "published": "2026-12-06T20:20+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "20c5d2a65e63"
+  },
+  {
+   "id": "735a17e4d18c",
+   "title": "2026년도 제2회 경북대학교 대경ORBIT공유대학사업단 전담직원(기간제) 채용 공고",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FdTNVeGNrZGMtR2xrdi1zb2pjUXpETDU2T29oYTFVeVNSTGJCaUQ0djk0Y0NwcE40MHh4TlhEVlNuVUhVZVc3VE56bE45OXZVa0drVzRRemV4c1N6Qm1QbnZoX2VfT1cwMEp0aldqdVpOZ2d5a3c?oc=5",
+   "source": "대한민국 정책브리핑",
+   "published": "2026-12-06T19:17+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · site:korea.kr 교육부 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "원격교육",
+    "정부·기관"
+   ],
+   "univs": [
+    "경북대"
+   ],
+   "group": "735a17e4d18c"
+  },
+  {
+   "id": "40330ea94353",
+   "title": "대구공공시설관리공단, 취약계층 위한 김장·연탄 나눔 봉사",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVzJtRW5SV1RoWFNuVlp3T1lQRVNsRUl5NjBXM0k5b2lIOHdwTTMwVFRjSVAwQl8yZmNDNkplb3FTa0JCRTJYTlBpVzhqaTB3VG1lM2tnOGlBRXRRNGtnWWVoOUpVUjdL?oc=5",
+   "source": "대경일보",
+   "published": "2026-12-06T18:54+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "40330ea94353"
+  },
+  {
+   "id": "3345c3e63229",
+   "title": "국방부, 학생들의 병역 일시 중지 절차 안내",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNHgtY3ZUT1RIeWt4cktsNmZUTElQSnJhUURwVTNEWmJUQ3JNejFHVlRHRWZjenp1NGgtd3lsYjBfVG9RRnYwZ1BubmdNejRKNC16NGJGTmI4RVdXOF85QjkxbzFvRGZCVFdaYmZHYm1pbUZhcURjU0JpN09aMnhyN0RvX2Z4eTFKS19sV1BXNDlDU096alZ1ZWp3TEwxWm9ZOXY0Ri16ZXdRcEVnVExoSUloWQ?oc=5",
+   "source": "Laodong.vn",
+   "published": "2026-12-06T18:04+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "3345c3e63229"
+  },
+  {
+   "id": "25a63660eca2",
+   "title": "소프트뱅크·라쿠텐·AI 메가벤처까지…영진전문대, 일본 취업자 1000명 돌파",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1URjRRNlZHc2FFRTBCQ2tQMWptdmwySWZ2eU5JbDFJOU80ZFQ3QXJDYVRMMWpFUTlLU2xPUHF1djFlNjdubktGaGwtNzlYOWxWeXZtVjFGSDUzVjZFdnpXS0NVdEdiVnJjOW53MUxVOA?oc=5",
+   "source": "서울신문",
+   "published": "2026-12-06T17:16+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "전문대학"
+   ],
+   "univs": [
+    "영진전문대"
+   ],
+   "group": "101e58454d5e"
+  },
+  {
+   "id": "a43d8445c77c",
+   "title": "대학생 생성형 AI 유료 구독, 내년 3월부터 정부·대학이 함께 낸다…교육부 '공동구독' 첫 지원",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xc0JaaHBaRTFvdjJFWHdydWRLN3BvNVZSbThwbWM5ZEYwYlFUa3NpYVN5NUFpV3dUVmgtSjBmUmJuWmQ4OGJEbl8yV1hwYVZCcC1WMm9qUzEtWVFNYWxfTg?oc=5",
+   "source": "전북미래교육신문",
+   "published": "2026-12-06T16:37+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국전문대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "802899e3db0e",
+   "title": "대구 대학생 AI 구독료 부담 줄어드나…정부·대학 400억원 투입",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02b3NwZkU0eGpaODA5b3dXckZXMUJheXVJeWJ4LURza2dGVzhKVTVnSVlrcEgtRnNLUzZaempGYUgyZVUtYVEyR19DTkFBZ19lY1JNcUkwVk14QQ?oc=5",
+   "source": "경북매일",
+   "published": "2026-12-06T16:04+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "802899e3db0e"
+  },
+  {
+   "id": "6253250afd4a",
+   "title": "내년 3월부터 대학생 유료 AI 부담 없이 쓴다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UR2VNbklxRDVFOVc2X3pKRXpvaThKN3BtaWVyeUFqemdkbkp1LUtfM2lsUFloTmpJTXk0RG5aa3dEZk1hQnlBdjl6VDBlUmYzdjRtQXRDQzJJOWpNNmdESVhjM0JQS2w4eHR0amp0clhrcU1F?oc=5",
+   "source": "부산일보",
+   "published": "2026-12-06T15:32+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육",
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "6253250afd4a"
+  },
+  {
+   "id": "1ed6de2f3f42",
+   "title": "석·박사 논문 납본은 대학이 맡아…디지털파일 제출",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DemdCQkRxLWJjdHRSOUlfSlpWTDFtV1Fla0JCX2RXbmotdGVIUDhMcVhrUWJrVk1ZNnFJQzB5ei15TmhoZ1lhMTdTT1gwQ3hXRzBjanRsRmp4ZXRLSUZpTUdFZURxdw?oc=5",
+   "source": "비건뉴스",
+   "published": "2026-12-06T15:26+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "1ed6de2f3f42"
+  },
+  {
+   "id": "ac3eb1164b4d",
+   "title": "이향숙 총장의 남은 2년···'이화 정신'과 학생 요구 절충 과제",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hLU9RZXNiSHJzc0FNVklTWjdZN0NtZ255Sk5YRnJnU1h4TnZQazJrZjZDMUt1N01LS1pENTRxS1ItbHQxTjNzTWpIR2t0LThxaEh2RmtqTGMxeHBVdC1VT09FNXlTU1lPMUEtSlFR0gFuQVVfeXFMTWEtT1Flc2JIcnNzQU1WSVNaN1k3Q21nbnlKTlhGcmdTWHhOdlBrMmtmNkMxS3U3TUtLWkQ1NHFLUi1sdDFOM3NNakhHa3QtOHFoSHZGa2pMYzF4cFV0LVVPT0U1eVNTWU8xQS1KUVE?oc=5",
+   "source": "이대학보",
+   "published": "2026-12-06T15:21+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "ac3eb1164b4d"
+  },
+  {
+   "id": "abe24ac92004",
+   "title": "전국 국·공립대 총장 인천에 모여…고등교육 현안 공동 논의",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YYmFYWHlOSHczWFRHYmNVQzRmcVdHN0xVVnJ1VjBrU3MwOFV1eFRoYUkydlYxbTNnby0zcWduejhKUXlHWVZZWFA2QnpJclAySk02RHZJZU5ONVB1WWVhQ00zZGJLaVA0amYwN1BNQQ?oc=5",
+   "source": "기호일보",
+   "published": "2026-12-06T14:55+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "공립대"
+   ],
+   "group": "36323b1f3286"
+  },
+  {
+   "id": "12e5cde9b6f0",
+   "title": "[슈코체크] 대학생 AI 공동구독에 200억…구독료 낮추고 교육 격차 좁힐까",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Eb1R0WUVBUGo0eVlDWDZ6WGRJUWhmX21ZRk14NU9tSnJvOGhtOFhOUFhZWUFsbzBkRnZMU3A5T3Q2WFRsUmwzUktzemtubm1KeTRucG5XaTkzc3BWeC0ybGRnd29PQQ?oc=5",
+   "source": "이슈에디코",
+   "published": "2026-12-06T14:53+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "b3cbf5244abf",
+   "title": "대학생 AI 구독료 없이 쓴다… 내년 3월부터 200억 원 규모 공동구독",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15bldsaW5Ld0dpbHlVYi1ONl9xOFlYajFIUmM5U09iZl9FZms2bnQ4QXgzMi12dXVGVE1OVmdUbFFDLTJibFo0aTB0b0J3Q0U?oc=5",
+   "source": "CCBS뉴스",
+   "published": "2026-12-06T14:46+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국전문대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "fa597208046e",
+   "title": "대학생 AI 공동구독, 내년 3월부터 지원",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vSUZtNmkwOC1oMV8tcEpUX3R5SC1fNk45a3l1d0ZkbFFVbE90RFlELUVfWXliT1d6aWE5cV9ZVEh5VTdWQXQ2TXh1U0RudnBRUHM4aHNabGVxbzJhMU1CWUJ5YUluaEFRTlE?oc=5",
+   "source": "뉴스앤넷",
+   "published": "2026-12-06T14:34+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편",
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "cc7abd0c4488",
+   "title": "한국IB교육학회 “수능 서·논술형 도입하고, 절대평가 전환해야”",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VUW1mRDYxTjlWWTZfNU9XZllsa1MtZ0tNV0xJZE9ucTI5SktXSTFJbHp3RlhINVJvUS1aUi1nWFdRNm5LMmNLUFA4eVc5SUtyc1F5U1k3cjB5WExOUUd6X3pLSUlsX1Zo?oc=5",
+   "source": "대구일보",
+   "published": "2026-12-06T14:24+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "cc7abd0c4488"
+  },
+  {
+   "id": "ecbc368ffaf0",
+   "title": "[기고]중소기업에서 첫 1년이 중요한 이유",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PY2pkdHNoZElmQjNWTmctLWw5NVBjdlNWTDNaaWdVeU1YY092M3E2VHVzSG5taGhUdXBXTVRILUtuLUR5bGZUWlVOMkdnanFaMFJsTkZ4alpBWU4wZXpmTkNnWnhRU3lGMG9xN0lkV3VHVFhk?oc=5",
+   "source": "부산일보",
+   "published": "2026-12-06T14:08+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국전문대학교육협의회",
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "ecbc368ffaf0"
+  },
+  {
+   "id": "d1ecce737857",
+   "title": "20대만 실질임금 뒷걸음…5년 새 1.6%↓",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaNjE5c1g0a2pPOE56ZjhMYldrVDlpeWVyZUllNkpjY3dpaEpNamJZQkdubUJrQmRWUkZWbFNsemtMYzNMTk5OQVRvWl9WdmVWcE05UGVBWnVJWFZIUWRN?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-12-06T13:41+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "d1ecce737857"
+  },
+  {
+   "id": "356a71a9b996",
+   "title": "교육부, 대학생 AI 공동구독 지원…내년 3월 국고 199억 원",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xZTBlR2ZpSHBHd0pQRjh3MS11YTZ3d0FvelU2MkNWSGxXTzYyNUdHZWVPQjZjejZaTmZzZUJldXFsZzNWSWt2RzcwX2pabGc5R25rcXB4a25zOGpSRWNwSnA5VEQ?oc=5",
+   "source": "위런치",
+   "published": "2026-12-06T13:19+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "fedf4920664b",
+   "title": "대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…정부·대학 공동구독 추진",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80VUtnR2ZFZVlNV0dXdFcyTlF0WElnTWhnT3RJODU1cmFWb19rcVdacGlCX0U2Z2NIYUgwQ1IxYWEySGdZWVEtSGVXQkRuemJSNHBFYi1nZzZxZ9IBWEFVX3lxTFBKa1Y5R0Zlay10Q2RsdHNlWGxJSy0tT3cxMUFWLUNVZWc1SU9tUHJ0dEYzQ2tKbU1Fc05xMXpOUjgyUG5CMC1nRnpLY2RjbGxBQ3hmNWVmZjE?oc=5",
+   "source": "아주경제",
+   "published": "2026-12-06T13:14+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국전문대학교육협의회",
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "c392eb0f1c4a",
+   "title": "내년 3월부터 대학생 생성형 AI 공동구독…미래대응기금 200억 투입",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wQzJXd1FZVEZQMGRVSWh2eDNMSUhjdk41dXEyZVl1UTZBank0dzliTjVMeUFfN2pXczV1MHB1ZjhFV0hYVVlCWGo2bnp3UQ?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-06T12:55+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "df569cab17be",
+   "title": "오석진 교육감, 교육교부금 개편 바로 알리기 나서",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zNGdyUlQ0OXU5UGIzVXNwVjZ1VEJjVS0xRVhvS1ZpaDR5YVpTWml0M2JORlNDMk13d2tfZVMxVVZfeEdqYW9qQTBHLVZRNlloLWx5anhmOS1yT3NueUp3cUQyYkNkLTBDSnhDbg?oc=5",
+   "source": "www.briefingcc.com",
+   "published": "2026-12-06T12:28+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "df569cab17be"
+  },
+  {
+   "id": "befbfda1e2a7",
+   "title": "영진전문대, 대구어린이세상과 유아교육 협력 강화",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56YkdfTXhlc0ktYXc3V20xZ0RmQWNRX0x3bVVycjh5UzZhcWJraWRFUGxrUWw2OGhLd2lsWnN3WjhSUGZXZ05ZMFdWWTNHSDFxaTNuYkZDLTk?oc=5",
+   "source": "경북신문",
+   "published": "2026-12-06T12:04+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "전문대학"
+   ],
+   "univs": [
+    "영진전문대"
+   ],
+   "group": "50a24e99de12"
+  },
+  {
+   "id": "cc1a3f6acf2d",
+   "title": "대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…교육부, 공동구독 사업에 200억원 투입",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OTjNxTTlrR3pKN3VpT09KSUxwX2diamR6MlNVV1RjaC1GV3U3bE82ZlRCMWJVY1g1UmdLRG8tTEp3c1VGNmhHZWFsWVg4ZHRhZFpGN0ZkQUM1WUtSSHZGYlFLODlXREE?oc=5",
+   "source": "인공지능신문",
+   "published": "2026-12-06T11:49+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국전문대학교육협의회",
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "b2c3c7731f0f",
+   "title": "김천대, 지역과 함께 키우는 미래 인재…대학 혁신 성과 공유",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ock9pTEl6OTNtbFdzaVVZUTN6Z3hrcVVicWtQWnRXRmg4N05nV3p6TjhnLUo3Ung2aXpVT19GQ3FzTWZtN0t3Wkw3MG5LdTFnTmZZdWhPZUJBR2NUVi1hcG5DenBES2lpMnc?oc=5",
+   "source": "경북도민일보",
+   "published": "2026-12-06T11:45+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습지원센터\""
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "김천대"
+   ],
+   "group": "b2c3c7731f0f"
+  },
+  {
+   "id": "516413567d8c",
+   "title": "한국교육학술정보원 정제영 원장, 한국정책학회 기관장 리더십 ‘최우수상’ 수상",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNc2FyTy1obHlVR1p1bDFyQ3d4RUxBWlJSTTRsY3UyRWtBVy12bDU5elpFUjBxRDVTVWRySl9ZWFZXbjljdDBtRHRuRFFkVGo4VUFIY2xnWWJiLTdSWVJiUWdPMDA?oc=5",
+   "source": "매일일보",
+   "published": "2026-12-06T11:44+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "516413567d8c"
+  },
+  {
+   "id": "88ee18324360",
+   "title": "대학생 AI 구독료 내년부터 정부·대학이 부담…200억원 투입",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMEs4bU1ZNHZEamhTaGgwS2s2aTZHbm15c3EyUnNic0NvdTVnLU5FMmtPUnBkeGFfd05FSGwwOHVFWk52TmthREpfRmtqQ21kSDhzTDV2US15Zw?oc=5",
+   "source": "경향신문",
+   "published": "2026-12-06T10:42+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
+  {
+   "id": "17368b5ef197",
+   "title": "대학생 AI 구독료 정부·대학이 부담…내년 3월 공동구독 지원",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tMFl0d0RtRzlOTjlDc3hCdF8xRzczZTdpTm9VYk9WQ1hsVEQwN2I1LUhwSEQzVnYwcmk1bnZmQVpuR2tqZW1MUHhhME1JQWhvRWJkNDI1U2pJZmhsRnRfY0lCLTJXeTVjY1AzWVVn?oc=5",
+   "source": "아시아투데이",
+   "published": "2026-12-06T10:24+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "4b4220ce8859"
+  },
   {
    "id": "e631b88be50c",
    "title": "'대학이 뭉쳐 공구' 대학생 AI 구독료 싸진다",
@@ -196,20 +718,21 @@
   {
    "id": "a3cbf13557c0",
    "title": "내년 3월부터 대학생 AI 유료 구독료 안 낸다… 국고 200억 원 투입",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uQkF0amd2d25iUXpqanJ5QVExdGpXMzZFQXk3MzdnYUdsN1dZYm1PRzFCYjUwMVlwQmRHanh2QVdLbTh6OEdxM3BJMkVucTRPSXR1X0JxYVJZNFgyRC1uWUdzdWtMUQ?oc=5",
+   "link": "https://news.unn.net/news/articleView.html?idxno=602072",
    "source": "한국대학신문",
    "published": "2026-12-06T09:00+09:00",
    "first_seen": "2026-12-06T10:24+09:00",
-   "summary": "",
+   "summary": "[한국대학신문 김의진 기자] 내년 3월부터 대학생들이 개인 구독료를 내지 않고도 유료 생성형 인공지능(AI)을 활용할 수 있게 된다. AI 공동구독 정부 사업에 참여하는 대학생과 석·박사과정 재학생이 대상이다. 정부와 대학이 구독료를 분담하고 지방 소규모 사립대 등 재정 여건이 어려운…",
    "via": [
-    "구글 뉴스 · 한국대학교육협의회"
+    "구글 뉴스 · 한국대학교육협의회",
+    "한국대학신문 RSS"
    ],
-   "direct": false,
+   "direct": true,
    "tags": [
     "AI·에듀테크"
    ],
    "univs": [],
-   "group": "a3cbf13557c0"
+   "group": "4b4220ce8859"
   },
   {
    "id": "a32dfc7d2055",
@@ -228,7 +751,7 @@
     "정부·기관"
    ],
    "univs": [],
-   "group": "a3cbf13557c0"
+   "group": "4b4220ce8859"
   },
   {
    "id": "e1fed9b428ec",
@@ -301,6 +824,22 @@
    ],
    "univs": [],
    "group": "2f923ccf0c66"
+  },
+  {
+   "id": "c8de7a11cbfd",
+   "title": "치위협, 방문 구강관리 입법·치위생 4년제 일원화 “총력”",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2TWZQMkhEYTloUk9pcFhUb1BRaXAxTmRqRzlrS0diZmYzbjFYQzBTaUt3ZEw1emUtNkZNWDRHZDhRekV5R0VPMXR6SG01Q0hUWVBWbHJ4VWFFdXJVd0NCSXJQdlBYU3RC?oc=5",
+   "source": "덴탈이슈",
+   "published": "2026-12-05T20:51+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "c8de7a11cbfd"
   },
   {
    "id": "9168f4baddf3",
@@ -6541,7 +7080,7 @@
    "univs": [
     "경북대"
    ],
-   "group": "99b74ca3b1da"
+   "group": "7e2b661b3181"
   },
   {
    "id": "ff78160e71de",
@@ -6995,6 +7534,27 @@
     "제주대"
    ],
    "group": "11995b3817bf"
+  },
+  {
+   "id": "7e2b661b3181",
+   "title": "2026년 제7회 경북대학교 지산학연협력기술연구소 대구ANCHOR사업 전담직원(기간제) 채용 공고",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHYWRyc1Q0YzY3QTN2ZUdGdF9wb0FiS0V1Z25fTEpwOElraFJvdkxVa3ZCVkI2aWxOTy0yUDNJZjRVQmI4aG82Qjc5bmdyeVViYW5KYjJnZXZGai0zTk9WUGc4Q2VvalFNaUFqbUFHOHVIOVhkOEE?oc=5",
+   "source": "대한민국 정책브리핑",
+   "published": "2026-12-01T17:00+09:00",
+   "first_seen": "2026-12-06T21:21+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · site:korea.kr 교육부 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "RISE·재정사업",
+    "정부·기관"
+   ],
+   "univs": [
+    "경북대"
+   ],
+   "group": "7e2b661b3181"
   },
   {
    "id": "675783d17fd7",
