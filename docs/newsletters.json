@@ -1,7 +1,306 @@
 {
- "updated": "2026-12-07T10:41+09:00",
+ "updated": "2026-12-07T23:02+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "12SpJLJGjQb9jFLLlmv_GaQmDizYmfyzT",
+   "md5": "4366f72236e06f1cbf2719bcf57c4bbd",
+   "modified": "2026-12-07T05:36:51.895Z",
+   "title": "2026년 대구대학교 대학혁신지원사업 성과사례 1호",
+   "univ": "대구대학교",
+   "link": "https://drive.google.com/file/d/12SpJLJGjQb9jFLLlmv_GaQmDizYmfyzT/view?usp=drivesdk",
+   "received": "2026-12-07T14:37+09:00",
+   "pages": 15,
+   "ocr_pages": 1,
+   "chars": 6676,
+   "score": {
+    "CTL": 0,
+    "AI": 1
+   },
+   "hits": {
+    "CTL": [],
+    "AI": [
+     {
+      "page": 3,
+      "text": "_ AI교육혁신처 AI교육혁신팀",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 4,
+      "text": "AI교육혁신처 AI교육혁신팀대구대학교 혁신사업팀대학혁신지원사업 성과사례 공유 ➊ 학령인구 감소와 급변하는 교육 환경 속에서, 대학 혁신의 시작점은 바로 각 전공  및 학과 현장에 있다.",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 4,
+      "text": "대구대학교 AI교육혁신처는 학과 주도의 자율적인 교육 혁신을  지원하고 전공 맞춤형 역량을 제고하기 위해 ‘DU-학과역량강화사업’을 핵심 사업으로 추진해오고 있다.",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 6,
+      "text": "AI교육혁신처는 앞으로도 각 학과가 고유의 강점을 바탕으로 학생들의 실질적인 전공 역량 향상을 이끌어낼 수  있도록 지속적인 예산 확보와 체계적인 성과관리를 통해 행정적·재정적 지원을 이어갈 계획이다.",
+      "words": [
+       "AI"
+      ]
+     }
+    ]
+   },
+   "other": [
+    "University Innovation 닝대학혁신지원사업",
+    "대구대학교 혁신사업팀대학혁신지원사업 a0",
+    "Cease” DAEGU // ia"
+   ],
+   "cfg": "b267ef88"
+  },
+  {
+   "id": "1NUMXzs87uD4uA5UfjSaezl0dxiiKfVmQ",
+   "md5": "765ebbda9196b3ddbd96f68763efc57b",
+   "modified": "2026-12-07T05:37:08.608Z",
+   "title": "2026 덕성여대 ICAN서포터즈 뉴스레터 모아봤DUK 제11호(11월)",
+   "univ": "",
+   "link": "https://drive.google.com/file/d/1NUMXzs87uD4uA5UfjSaezl0dxiiKfVmQ/view?usp=drivesdk",
+   "received": "2026-12-07T14:37+09:00",
+   "pages": 5,
+   "ocr_pages": 5,
+   "chars": 5853,
+   "score": {
+    "CTL": 0,
+    "AI": 1
+   },
+   "hits": {
+    "CTL": [],
+    "AI": [
+     {
+      "page": 2,
+      "text": "AI 활용 디자인부터설전 스피치 EIA",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 2,
+      "text": "<완성도를 바꾸는 PPT Clatel-AI 활용까지> SAO,",
+      "words": [
+       "AI"
+      ]
+     }
+    ]
+   },
+   "other": [
+    "2026 ICAN 서포터즈 뉴스레터 제 11호",
+    "ICANN ZEA 뉴스레터 팀이 전하는 덕성의 한 학기",
+    "11월 Sek 덕성 속 쌓아가는 경험"
+   ],
+   "cfg": "b267ef88"
+  },
+  {
+   "id": "1thjm452yIQV1EJDcdvuBo4KYm_eKdUmG",
+   "md5": "7f44eec2d48c2125e73807115e30dcf8",
+   "modified": "2026-12-07T05:36:35.301Z",
+   "title": "붙임. 대전보건대학교 혁신지원사업 뉴스레터 Vol. 8 (2026년 12월호)",
+   "univ": "대전보건대학교",
+   "link": "https://drive.google.com/file/d/1thjm452yIQV1EJDcdvuBo4KYm_eKdUmG/view?usp=drivesdk",
+   "received": "2026-12-07T14:37+09:00",
+   "pages": 10,
+   "ocr_pages": 10,
+   "chars": 5907,
+   "score": {
+    "CTL": 1,
+    "AI": 0
+   },
+   "hits": {
+    "CTL": [
+     {
+      "page": 2,
+      "text": "학생들이 제작한 프로젝트와 참작 작품, 연구결과물을 전시하고, 학생과 교수자가 학습 경태험과 우수 성과를 공유하며 교양교육의 가치",
+      "words": [
+       "교수자"
+      ]
+     }
+    ],
+    "AI": []
+   },
+   "other": [
+    "DECEMBER 2026",
+    "기대되는 내일과자신있는 내'얄 을 만나게하는곳 대전보건대학교",
+    "Hil MAGAZINE o.Q8"
+   ],
+   "cfg": "b267ef88"
+  },
+  {
+   "id": "1rXRpVYIiLFFnL9FXTm3Mm3-W-lcpyIjv",
+   "md5": "315bb3d1578f4a114c4d0fdaab0a63b0",
+   "modified": "2026-12-07T05:36:26.537Z",
+   "title": "[대구공업대학교] 2026학년도 전문대학 혁신지원사업 뉴스레터(Vol.1)",
+   "univ": "대구공업대학교",
+   "link": "https://drive.google.com/file/d/1rXRpVYIiLFFnL9FXTm3Mm3-W-lcpyIjv/view?usp=drivesdk",
+   "received": "2026-12-07T14:37+09:00",
+   "pages": 10,
+   "ocr_pages": 10,
+   "chars": 2909,
+   "score": {
+    "CTL": 0,
+    "AI": 4
+   },
+   "hits": {
+    "CTL": [],
+    "AI": [
+     {
+      "page": 2,
+      "text": "디지털 전환 시대, 치매선도대학: 씨로 도전하는 23 25 광역치매안심센터 인터뷰",
+      "words": [
+       "디지털 전환",
+       "디지털전환"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "©, ＊ 디지털 전환 시대, 씨로 도전하는 인생 Bt",
+      "words": [
+       "디지털 전환",
+       "디지털전환"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "^, ZI AI & = 소아 a 샘성형 AI 활용 Hla} 프로그램",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "대구공업대학교 시-ㅁ×융합인재양성센터는 재학생 OF 30 명을 대상으로 생섬형 AI 활용 비교과 프로그램 '시로 도전하는 인생 2막\"을 문영했다.",
+      "words": [
+       "AI"
+      ]
+     }
+    ]
+   },
+   "other": [
+    "대구공업대학교한혁신지원사업단",
+    "JOB FIRST!",
+    "취업 제일주의 인재양성"
+   ],
+   "cfg": "b267ef88"
+  },
+  {
+   "id": "1QCBRPkhyr3AEj0TsKhPPQU2j7UL-AT1m",
+   "md5": "55de8ed0ce29917191a888ad9586d458",
+   "modified": "2026-12-07T05:37:21.898Z",
+   "title": "충남대학교 글로컬대학사업단 소식지 글로컬레터 vol.02(배포)",
+   "univ": "충남대학교",
+   "link": "https://drive.google.com/file/d/1QCBRPkhyr3AEj0TsKhPPQU2j7UL-AT1m/view?usp=drivesdk",
+   "received": "2026-12-07T14:37+09:00",
+   "pages": 26,
+   "ocr_pages": 26,
+   "chars": 19985,
+   "score": {
+    "CTL": 2,
+    "AI": 3
+   },
+   "hits": {
+    "CTL": [
+     {
+      "page": 8,
+      "text": "2개팀“흘 산원도심 교육격차 해소 플랫폼 2개 팀 (py 소상공인 로컬 리브랜딩 프로젝트교육ㆍ튜터링 및 멘토링 지역경제ㆍ상권 활성화",
+      "words": [
+       "튜터링"
+      ]
+     },
+     {
+      "page": 25,
+      "text": "로 ek 루인조이 ㆍ(고수 및 학과) 242 멀티트랙 마이크로디그리 등 유연한 교육과정 설계 지원, AI 활용 교수법 도입,매= 들을 이부 /^ 교원 연계 공동강의 연구 추진 및 우수 트랙 정규 전공 전환지역과 산업이 원하는",
+      "words": [
+       "교수법"
+      ]
+     }
+    ],
+    "AI": [
+     {
+      "page": 3,
+      "text": "AI 거점대학, 5335 공유대학 등 3개 SOS SALE 203(0)년까지 5년간 지원이 이루어질 예정입니다.",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 4,
+      "text": "AI INNOVATION | 인공지능으로 확장하는 대학의 역량 04.",
+      "words": [
+       "AI",
+       "인공지능"
+      ]
+     },
+     {
+      "page": 4,
+      "text": "AI 거점대학 5극 3특 공유대학",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 4,
+      "text": "AI 교육연구 역량 강화 및 산업의 AI 전환 지원 지역대학 SSulS A> 및 취-창업 협력 확대",
+      "words": [
+       "AI"
+      ]
+     }
+    ]
+   },
+   "other": [
+    "ou 4b 글로컬대학사업단 VOL.",
+    "nace = GLOCA 2026.9.~ 11",
+    "[AGLOCAL SPECIAL 거점국립대 패키지 지원사업"
+   ],
+   "cfg": "b267ef88"
+  },
+  {
+   "id": "1YUimJOwXJeUF5gxrgot6VKsEQ-7Utik5",
+   "md5": "7711ccbcf43f676850cd922ee9201b84",
+   "modified": "2026-12-07T05:37:12.438Z",
+   "title": "2026 ICAN서포터즈 11월 월간레터",
+   "univ": "",
+   "link": "https://drive.google.com/file/d/1YUimJOwXJeUF5gxrgot6VKsEQ-7Utik5/view?usp=drivesdk",
+   "received": "2026-12-07T14:37+09:00",
+   "pages": 1,
+   "ocr_pages": 1,
+   "chars": 1042,
+   "score": {
+    "CTL": 0,
+    "AI": 1
+   },
+   "hits": {
+    "CTL": [],
+    "AI": [
+     {
+      "page": 1,
+      "text": "2) AI 기반 교수 ㆍ학습 지원",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 1,
+      "text": ":학생별 학습 참여도 ㆍ진도 ale 분석 Bett 1 AI EIS SS 2 대시보드를 SoH",
+      "words": [
+       "AI"
+      ]
+     }
+    ]
+   },
+   "other": [
+    "( 대학혁신지원사업",
+    "ICAN 서포터즈가 전하는 월간레터 디자인: 김다영",
+    "2주만 지나면 2학기도 마무리가 되어가네요."
+   ],
+   "cfg": "b267ef88"
+  },
   {
    "id": "1a6C-tmysShWan6_rZ-p8iWkLW8CAdowu",
    "md5": "b7d98a290d4ac52f6d7a29820b41adb3",
