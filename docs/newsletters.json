@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-09T13:30+09:00",
+ "updated": "2026-12-10T02:10+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "19jXZs9r5kQIG5aOoQHwzks8WOVd0iPDE",
+   "md5": "e4562e957bf4d7452e709e0c4fcf07c8",
+   "modified": "2026-12-09T06:36:34.051Z",
+   "title": "attach [인하공업전문대학] 2026학년도 전문대학 혁신지원사업 뉴스레터(가을호)",
+   "univ": "인하공업전문대학",
+   "link": "https://drive.google.com/file/d/19jXZs9r5kQIG5aOoQHwzks8WOVd0iPDE/view?usp=drivesdk",
+   "received": "2026-12-09T15:37+09:00",
+   "pages": 13,
+   "ocr_pages": 0,
+   "chars": 7782,
+   "score": {
+    "CTL": 1,
+    "AI": 0
+   },
+   "hits": {
+    "CTL": [
+     {
+      "page": 6,
+      "text": "또한수강후시험에응시하지않는사례를줄이기위해응시율관리기준을강화하고, 개설단계부터교수자에게운영기준을안내했다.",
+      "words": [
+       "교수자"
+      ]
+     }
+    ],
+    "AI": []
+   },
+   "other": [
+    "INHA TECH",
+    "NEWSLETTER 인하공업전문대학전문대학혁신지원사업뉴스레터",
+    "CAMPUS EDITION"
+   ],
+   "cfg": "b267ef88"
+  },
   {
    "id": "12SpJLJGjQb9jFLLlmv_GaQmDizYmfyzT",
    "md5": "4366f72236e06f1cbf2719bcf57c4bbd",
