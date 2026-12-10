@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-10T17:41+09:00",
+ "updated": "2026-12-11T03:46+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
    "ok": true,
-   "count": 16,
+   "count": 12,
    "total": 50
   },
   {
    "name": "교수신문 RSS",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "total": 50
   },
   {
    "name": "대학저널 RSS",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "total": 40
   },
   {
@@ -33,111 +33,252 @@
   },
   {
    "name": "구글 뉴스: \"교수학습센터\"",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: \"교수학습개발센터\"",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 전문대학 교수법",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 대학 교수법 워크숍",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: RISE 전문대학",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
-   "ok": true,
-   "count": 58
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
-   "ok": true,
-   "count": 64
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
-   "ok": true,
-   "count": 57
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 한국대학교육협의회",
-   "ok": true,
-   "count": 63
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
-   "ok": true,
-   "count": 51
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 전문대학 교육과정",
-   "ok": true,
-   "count": 65
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
-   "ok": true,
-   "count": 28
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: \"원격강좌\"",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 대학 원격수업",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: K-MOOC",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ],
  "items": [
+  {
+   "id": "c0b184cbb27e",
+   "title": "리즈워드, 세한대 행정직원에 AI 에이전트 교육",
+   "link": "http://www.dhnews.co.kr/news/view/1065603921550401",
+   "source": "대학저널",
+   "published": "2026-12-10T18:06+09:00",
+   "first_seen": "2026-12-11T03:46+09:00",
+   "summary": "[대학저널 임춘성 기자] AI 교육기업 리즈워드(대표 이인섭)는 지난달 24일과 26일 두 차례에 걸쳐 세한대학교 당진캠퍼스에서 행정직원을 대상으로 AI 에이전트 교육을 진행했다. 세한대학교 K-하이테크 플랫폼 사업단이 주관한 이번 교육의 과정명은 '직장인들의 성과를 높이는 AI 도구…",
+   "via": [
+    "대학저널 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "세한대"
+   ],
+   "group": "c0b184cbb27e"
+  },
+  {
+   "id": "a1da4d1333d0",
+   "title": "한양여대 대학일자리플러스센터, ‘2026 나의 진로설계 공모전’ 성료",
+   "link": "https://news.unn.net/news/articleView.html?idxno=602325",
+   "source": "한국대학신문",
+   "published": "2026-12-10T17:49+09:00",
+   "first_seen": "2026-12-11T03:46+09:00",
+   "summary": "[한국대학신문 김연주 기자] 한양여자대학교 대학일자리플러스센터는 지난달 27일 본관 7층 온라인세미나실에서 ‘2026 나의 진로설계 공모전(부제: MY JOB, MY WAY!)’ 최종 발표 심사와 시상식을 개최했다.전문대학 혁신지원사업의 일환으로 운영된 이번 공모전은 재학생의 자기주도적…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "RISE·재정사업",
+    "전문대학"
+   ],
+   "univs": [
+    "한양여대"
+   ],
+   "group": "a1da4d1333d0"
+  },
+  {
+   "id": "3e0485887df2",
+   "title": "동남보건대, 2026학년도 ‘디지털로 담아내는 나의 동남’ 교내 사진전 개최",
+   "link": "https://news.unn.net/news/articleView.html?idxno=602324",
+   "source": "한국대학신문",
+   "published": "2026-12-10T17:44+09:00",
+   "first_seen": "2026-12-11T03:46+09:00",
+   "summary": "[한국대학신문 김윤미 기자] 동남보건대학교(총장 김종완) 교양교육혁신센터는 전문대학 혁신지원사업의 일환으로 추진한 2026학년도 ‘디지털로 담아내는 나의 동남’ 사진전 수상작을 교내에 전시하고, 학생들이 바라본 대학생활의 다양한 모습과 이야기를 대학 구성원들과 공유하는 자리를 마련했다.…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "RISE·재정사업",
+    "전문대학"
+   ],
+   "univs": [
+    "동남보건대"
+   ],
+   "group": "3e0485887df2"
+  },
+  {
+   "id": "b100f0baa972",
+   "title": "수능·대학별 고사 부정행위 시 10년 응시 제한… ‘고등교육법’ 본회의 통과",
+   "link": "https://news.unn.net/news/articleView.html?idxno=602310",
+   "source": "한국대학신문",
+   "published": "2026-12-10T17:44+09:00",
+   "first_seen": "2026-12-11T03:46+09:00",
+   "summary": "[한국대학신문 김소현 기자] 대학수학능력시험(수능)과 대학별 고사에서 스마트기기를 활용하는 등 중대한 부정행위를 한 수험생은 앞으로 10년간 시험에 응시할 수 없게 된다. 중대한 부정행위자의 명단을 통합 관리하고 대학 입학을 제한하는 등 부정행위에 대한 제재도 한층 강화된다.교육부는 1…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "b100f0baa972"
+  },
+  {
+   "id": "8197128c47a5",
+   "title": "에듀테크의 장밋빛 약속, 교실엔 퇴보만 남았다…‘다시 연필을 들어야 할 때’다",
+   "link": "https://www.kyosu.net/news/articleView.html?idxno=213649",
+   "source": "교수신문",
+   "published": "2026-12-10T17:38+09:00",
+   "first_seen": "2026-12-11T03:46+09:00",
+   "summary": "[화제의 책_『다시 연필을 들어야 할 때』]",
+   "via": [
+    "교수신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "8197128c47a5"
+  },
+  {
+   "id": "c294abd2de10",
+   "title": "서일대, 학생·학부모 268명 참석 ‘AI와 진로’ 특강 개최",
+   "link": "https://news.unn.net/news/articleView.html?idxno=602291",
+   "source": "한국대학신문",
+   "published": "2026-12-10T17:36+09:00",
+   "first_seen": "2026-12-11T03:46+09:00",
+   "summary": "[한국대학신문 박인규 기자] 서일대학교(총장직무대행 최인호) 혁신지원사업단은 지난 11월 18일 서울 중랑구청 대강당에서 관내 학생·학부모와 함께하는 ‘AI와 진로’ 특강을 개최했다고 밝혔다. 교육부와 한국연구재단이 지원하는 ‘전문대학 혁신지원사업’을 통해 성인학습자 대상 AI 교육으로…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "RISE·재정사업",
+    "AI·에듀테크",
+    "정부·기관",
+    "전문대학"
+   ],
+   "univs": [
+    "서일대"
+   ],
+   "group": "536f906ffad9"
+  },
+  {
+   "id": "b279f31e26d1",
+   "title": "경운대, 한국항공우주산업과 산학공동 교육부터 인턴십까지… ‘IPS 전문인력’ 양성",
+   "link": "https://news.unn.net/news/articleView.html?idxno=602322",
+   "source": "한국대학신문",
+   "published": "2026-12-10T17:30+09:00",
+   "first_seen": "2026-12-11T03:46+09:00",
+   "summary": "[한국대학신문 이정환 기자] 경운대학교가 대한민국 대표 항공우주 및 방위산업 기업인 한국항공우주산업(KAI)과 협력해 K-방산의 후속지원(IPS) 분야 전문인력 양성에 나선다.경운대는 지난 8일 경기도 고양시 킨텍스에서 열린 ‘대한민국 국제지상군방위산업전(K-DEX 2026)’에서 KA…",
+   "via": [
+    "한국대학신문 RSS"
+   ],
+   "direct": true,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [
+    "경운대"
+   ],
+   "group": "b279f31e26d1"
+  },
   {
    "id": "0fa813070a8f",
    "title": "문경대학교 별암도서관, ‘별암다독왕’ 및 ‘부크로소피’ 시상식 개최",
