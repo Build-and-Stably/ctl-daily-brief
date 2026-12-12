@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:23+09:00",
+ "updated": "2026-12-13T03:44+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -10,7 +10,7 @@
   {
    "name": "교수신문 RSS",
    "ok": true,
-   "count": 36,
+   "count": 35,
    "total": 50
   },
   {
@@ -39,7 +39,7 @@
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
@@ -59,57 +59,57 @@
   {
    "name": "구글 뉴스: 대학 교수법 워크숍",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "name": "구글 뉴스: RISE 전문대학",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
    "ok": true,
-   "count": 60
+   "count": 64
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
    "ok": true,
-   "count": 59
+   "count": 63
   },
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
    "ok": true,
-   "count": 41
+   "count": 37
   },
   {
    "name": "구글 뉴스: 한국대학교육협의회",
    "ok": true,
-   "count": 96
+   "count": 95
   },
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
    "ok": true,
-   "count": 53
+   "count": 51
   },
   {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "name": "구글 뉴스: \"원격강좌\"",
@@ -119,7 +119,7 @@
   {
    "name": "구글 뉴스: 대학 원격수업",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "name": "구글 뉴스: K-MOOC",
@@ -129,7 +129,7 @@
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
@@ -138,6 +138,48 @@
   }
  ],
  "items": [
+  {
+   "id": "e03a70f5c4cc",
+   "title": "경북전문대 WE ANCHOR, Excel 기능 활용 2차 교육 성료…4회 운영",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SaEJpWkdNYzFiMVZEQ3hIUmVGelZqckhrbWQ2c09YaWxSMFVxODlhbHNZYnVNMlV1SFR4THVTbXI1Y2JPeXNHUElWQ0hmSU81OUJMZWs3TjJ3c1ZLTWVaMFR6ZnIwdElyZmw0dzdR?oc=5",
+   "source": "국제뉴스",
+   "published": "2026-12-12T22:57+09:00",
+   "first_seen": "2026-12-13T03:44+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "RISE·재정사업",
+    "전문대학"
+   ],
+   "univs": [
+    "경북전문대"
+   ],
+   "group": "08e6c6479da2"
+  },
+  {
+   "id": "9175af20f5d7",
+   "title": "경북전문대 '로컬 AI 잡스킬 아카데미' 운영…기업 분석부터 모의면접까지",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XUUZkZzR6aWo5eE5BSTdQdWUxMHBLWmhUbWdQTHg4TXpLMDVYTHhQZDJCdUdaSE5LME1aWjRpN0hxcWFXbUlfWmhlNU9hMFZNYlJxaTA0QUdhMVM1SER4TG1STTVBNW1qWmhwYnJ3?oc=5",
+   "source": "국제뉴스",
+   "published": "2026-12-12T22:39+09:00",
+   "first_seen": "2026-12-13T03:44+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "전문대학"
+   ],
+   "univs": [
+    "경북전문대"
+   ],
+   "group": "9175af20f5d7"
+  },
   {
    "id": "08e6c6479da2",
    "title": "경북전문대 WE ANCHOR 사업단, ‘AI/DX 부트 스쿨 Excel 기능 활용 2차’ 성료",
@@ -281,6 +323,26 @@
     "한국영상대"
    ],
    "group": "5ed431c482a0"
+  },
+  {
+   "id": "38f7050377e3",
+   "title": "영남이공대, 학생과 함께 정부재정지원사업 성과 점검 및 발전 방향 모색'",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBcF9hbVIxQVNHNkdGNUpoT0E3RUx4OVVMMkxabDBwM0hBREIyNDBEdVkzN3JXS0xGeUVPOERpX1luUERFWnUzNzNSQUI1RjJrRkJOeDQycUlRaXFiU0U4aV81X0XSAWhBVV95cUxOckkwOFlPcURJLWpTQnJTYlZUcF9BMmhTa2Rmd2pfRjZNNUNRWW5QWGZreVdwR1ZNNlJsZmtac0hORjNDVng1VEl0TUNjMWx6NzlwRmhFTmJlUzlVcEVOaVhIYXRXUUpBRw?oc=5",
+   "source": "Usline(유스라인)",
+   "published": "2026-12-11T21:27+09:00",
+   "first_seen": "2026-12-13T03:44+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [
+    "RISE·재정사업"
+   ],
+   "univs": [
+    "영남이공대"
+   ],
+   "group": "38f7050377e3"
   },
   {
    "id": "78320a1d4a7f",
@@ -926,7 +988,7 @@
    "univs": [
     "가톨릭대"
    ],
-   "group": "636857eafc86"
+   "group": "751b5277d195"
   },
   {
    "id": "9732953d088c",
@@ -2475,6 +2537,26 @@
    "group": "42722e6d6fd2"
   },
   {
+   "id": "8f149ba3245b",
+   "title": "AI 시대 시험도 달라졌다…대구보건대, 국가 시험 부정행위 대비",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OYlRPTkhLLTlmTUtzRzdPV0dRX0ZQWDBXUnV0ajZQd21ma0NDOFNKX05BcWw5amJkb2lBWEFpaVo1dzBKMnRVbmk1Z0V6anNDQ1ZiSTNYTUlzMWJya3lWU29udmxyNmdINGfSAW9BVV95cUxQRThiY1hmaVh6U1Z2Ql9xNGhyWG1hQlFzQ0NsRjNvU24yS2NxUzJfV1V1dzhWdWpVcVRJRU81Q0xuLW4yZ0tYMXUxV1BkOVhoSTh0STlHd3dlT242VEdPbHNzT1ZzTEN1b0Zuajh1Rzg?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-10T15:19+09:00",
+   "first_seen": "2026-12-13T03:44+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "대구보건대"
+   ],
+   "group": "4faa72e6454e"
+  },
+  {
    "id": "f9ed5850d0fb",
    "title": "대구보건대, 안경사 국가시험 대비 모의고사..AI 부정행위 예방 강화",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yUlZVZzU1Mjl6UWUwaU1HNG9fNTNVUFgtaEFacklDNkl5eGxBVFo4azZIM2ducWw2R05nV3ExMnJjU2JxRDNiMDdIOFREMGR1YUFXbk45NlR1TU5PcERrZEd5TElncmVpQ1N1Vk9yUmFHcm_SAXdBVV95cUxQdVNORzJUY1h2bkRxWWJmNmw3NXV2QW44UDNib3BqRnBnYkNTSzA1VXNrVHVwTzQ4aGpJNzA0WlpLdHpYMTBmNUZiX1Bobl9fMUEzNl9tV1RCUjNoTk9tMDctT2VIRTJGQ3lJMm9fRFFnbXlFTkRvSQ?oc=5",
@@ -2682,6 +2764,26 @@
    "group": "776461128758"
   },
   {
+   "id": "751b5277d195",
+   "title": "[가톨릭대]BDM 연계 첨단학과·소단위 교육과정으로 전공 선택 폭 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40ZjlZa2VtSDVSU2QwczBSRGpMaVM0V2IybVUxX3ZtdzduN1VlRWhucmZsS2c2OEtfMzBZSnFwWl9JbWlSZHNBU2FnelhhRDl0SjFlbUsyUzlPNUpJTC1oSF9zWUotQ0k?oc=5",
+   "source": "교수신문",
+   "published": "2026-12-10T15:10+09:00",
+   "first_seen": "2026-12-13T03:44+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "교육과정"
+   ],
+   "univs": [
+    "가톨릭대"
+   ],
+   "group": "751b5277d195"
+  },
+  {
    "id": "bc67f76e51fc",
    "title": "[교육소식]대덕대, '캡스톤디자인 창의융복합제' 개최 등",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3N0VkM050WXVlZWwyWGpBcm0tMjNnNzVwb1J1YWgtSHgxU1Zrb1lZRmVoRVNaNko1d0NRNHZucnVWWjNaeERNNEVYTTlQMmFjQWVkN1hRZWxxRG03NTR5aUFDanJoWDBLYXpWd0h0SWtTTXZIX3pNU9IBeEFVX3lxTFA3N0VkM050WXVlZWwyWGpBcm0tMjNnNzVwb1J1YWgtSHgxU1Zrb1lZRmVoRVNaNko1d0NRNHZucnVWWjNaeERNNEVYTTlQMmFjQWVkN1hRZWxxRG03NTR5aUFDanJoWDBLYXpWd0h0SWtTTXZIX3pNUw?oc=5",
@@ -2774,6 +2876,24 @@
     "백석대"
    ],
    "group": "3da0bf128763"
+  },
+  {
+   "id": "09048b85dfea",
+   "title": "대덕대, 대학·지역사회 상생협력 강화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tN0FpaC12WmtMV0d1UlNMOUpsV0M5ZE9yVEZ2RmZEa1hBTkNScmFfVmpVNTFGNC1KLUdVOHRoNjFDUS0xWVdaN185UXJid2pSNldfcFdBelZtdWJTNndYcG5hMVppTHRCTWMzUw?oc=5",
+   "source": "충청뉴스",
+   "published": "2026-12-10T14:58+09:00",
+   "first_seen": "2026-12-13T03:44+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "대덕대"
+   ],
+   "group": "09048b85dfea"
   },
   {
    "id": "5b776115bc00",
@@ -4192,6 +4312,22 @@
     "고신대"
    ],
    "group": "85efe1522b12"
+  },
+  {
+   "id": "ac1dff8e5add",
+   "title": "2028학년도 수능 개편 대비, 재수생 초기 학습 전략은",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YdS1PUWtpb0VpNUFJUHQ3bUdzR3BnMUlINHVXLTdyNmNKbUFnNXJpYk8xYW1aM25LUml2Szl5Y2MzSkZfZEk0Unc2T2tvWDUzeDVRZk45cVhBclRIczdlbFprbElZX00?oc=5",
+   "source": "E동아",
+   "published": "2026-12-09T14:35+09:00",
+   "first_seen": "2026-12-13T03:44+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "ac1dff8e5add"
   },
   {
    "id": "47b893e3c838",
@@ -6743,7 +6879,8 @@
    "first_seen": "2026-12-08T15:37+09:00",
    "summary": "[한국대학신문 임지연 기자] 경인여자대학교(총장 육동인)가 글로벌 교육혁신과 ESG 교육경영을 양대 축으로 지속가능한 미래 고등직업교육의 새로운 모델을 제시하고 있다. 3주기 전문대학 혁신지원사업을 기반으로 국제화 교육역량을 강화하고, 인천광역시 앵커사업과 연계해 외국인 유학생의 입학부…",
    "via": [
-    "한국대학신문 RSS"
+    "한국대학신문 RSS",
+    "구글 뉴스 · 전문대학 혁신지원사업"
    ],
    "direct": true,
    "tags": [
