@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:57+09:00",
+ "updated": "2026-12-12T19:23+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -10,7 +10,7 @@
   {
    "name": "교수신문 RSS",
    "ok": true,
-   "count": 20,
+   "count": 36,
    "total": 50
   },
   {
@@ -34,17 +34,17 @@
   {
    "name": "구글 뉴스: \"교수학습센터\"",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "구글 뉴스: \"교수학습개발센터\"",
@@ -54,7 +54,7 @@
   {
    "name": "구글 뉴스: 전문대학 교수법",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "name": "구글 뉴스: 대학 교수법 워크숍",
@@ -64,27 +64,27 @@
   {
    "name": "구글 뉴스: RISE 전문대학",
    "ok": true,
-   "count": 15
+   "count": 12
   },
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
    "ok": true,
-   "count": 62
+   "count": 60
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
    "ok": true,
-   "count": 63
+   "count": 59
   },
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
    "ok": true,
-   "count": 55
+   "count": 41
   },
   {
    "name": "구글 뉴스: 한국대학교육협의회",
    "ok": true,
-   "count": 93
+   "count": 96
   },
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
@@ -94,22 +94,22 @@
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
    "ok": true,
-   "count": 50
+   "count": 53
   },
   {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 28
+   "count": 31
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 23
+   "count": 28
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "name": "구글 뉴스: \"원격강좌\"",
@@ -119,12 +119,12 @@
   {
    "name": "구글 뉴스: 대학 원격수업",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "name": "구글 뉴스: K-MOOC",
    "ok": true,
-   "count": 5
+   "count": 7
   },
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
@@ -138,6 +138,88 @@
   }
  ],
  "items": [
+  {
+   "id": "08e6c6479da2",
+   "title": "경북전문대 WE ANCHOR 사업단, ‘AI/DX 부트 스쿨 Excel 기능 활용 2차’ 성료",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYcGY4bWhtbXktY2c0a2p3VTZKUlQwc1VkN2tNR3BJY0c1ck5iRWpnTjhVdTdLSXlTdng5eWhKQU5XbmVYeWpZdWw3U3FWcEVHeURsbDNR?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-12T17:31+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "RISE·재정사업",
+    "AI·에듀테크",
+    "전문대학"
+   ],
+   "univs": [
+    "경북전문대"
+   ],
+   "group": "08e6c6479da2"
+  },
+  {
+   "id": "7ecb14212e2d",
+   "title": "대전과기대, 전문대학 혁신지원사업·앵커사업 공동 산학협력 클러스터 및 가족회사 워크숍 성료",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUdzA1aFoyOGFQMEJmZDAzVUdNWmtLMXpLRWgxLTVhTnZSWTBiMUluU3NlV0dtZGdaU293VVB4cFcxWUQyWFhfeU1ZWUN4dDB3ZGljV1NPMXlTenQzTUh6NEkzeG5HUWV6?oc=5",
+   "source": "뉴스밴드",
+   "published": "2026-12-12T16:39+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [
+    "RISE·재정사업",
+    "전문대학"
+   ],
+   "univs": [
+    "대전과기대"
+   ],
+   "group": "bc804915294c"
+  },
+  {
+   "id": "97fbf5a74de3",
+   "title": "“AI 교육혁신, 대학 경계 넘는다”…전북과학대, 호남권 9개 대학 협력 이끌어",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDlPSE0wYTlickowTzF0Nmh5UllNM0RwTXVQdVF6WTFnRkRYeEIwak5MY0NEUWdxSWhzSUdMbnVXRDVwUEhaU2ZLekZnWDQtVmNiNG5vNFZxRzd1YmxCTHJ6cWdZT1AxRlRIS2RrVi1KOE1ZbDZjdDJ6bm1WY2EwT1NoVDlxNWc?oc=5",
+   "source": "전북도민일보",
+   "published": "2026-12-12T14:28+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업",
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "전북과학대"
+   ],
+   "group": "97fbf5a74de3"
+  },
+  {
+   "id": "3bcdeeef9541",
+   "title": "[AI 시대] AI 공부하기 좋은 무료 사이트 TOP 3",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIVjJ4THRROUd0eGNZTFcxdUpYNHBGVlJjd0YzSk9Eb1dMdEVHOEFXdktsZ0N4ZV9tWUx6Q1J6WlFhU016MFJ1dEpMUWtEWWs?oc=5",
+   "source": "코리아아트뉴스",
+   "published": "2026-12-12T08:46+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · K-MOOC"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "3bcdeeef9541"
+  },
   {
    "id": "4254b58c7564",
    "title": "대전시교육청, 연말 맞아 사회복지시설 3곳 위문 방문",
@@ -165,7 +247,8 @@
    "via": [
     "구글 뉴스 · \"교수학습센터\"",
     "구글 뉴스 · 전문대학 교수법",
-    "구글 뉴스 · 한국전문대학교육협의회"
+    "구글 뉴스 · 한국전문대학교육협의회",
+    "구글 뉴스 · 대학 교수법 워크숍"
    ],
    "direct": false,
    "tags": [
@@ -255,6 +338,22 @@
     "건국대"
    ],
    "group": "abafeb0ce8d2"
+  },
+  {
+   "id": "f02f4fb556f6",
+   "title": "수원시 팔달구, 'SOS팔달안전봉사단' 대상 심폐소생술 교육",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RZkRsbjR4dXdfMmtST196bFozY3Utd05QUTFrWkphbVNUdGJ3dnQ4Nk5fWG1GczExY0t5WGsxa2ptSy1pdHdwNExBYTlBNXh2TnVhbEI0a1M0cGF2RG1iWEo4N1RXOENKaDBXQTNn0gFyQVVfeXFMT3lsMnBZdEZySkowaTZ0YTRxSHRjQks3QTZBLXZ6VHA5VUlETmhEa3NvQTk3UzR1UExqSkdqdEtPWkc3UUVLVzlaSEs1Nnc5VFN6VU5malBqemM3X0ZSemFVNWhQb1NSNnBWeEVRZ2Q4RzB3?oc=5",
+   "source": "경인종합일보",
+   "published": "2026-12-11T17:40+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"원격교육\" 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "f02f4fb556f6"
   },
   {
    "id": "03e58f1c7fb9",
@@ -470,6 +569,24 @@
    "tags": [],
    "univs": [],
    "group": "4c7fd373963a"
+  },
+  {
+   "id": "28ef99a7f539",
+   "title": "동국대 WISE캠퍼스, 경주시·경인회와 지역인재 취업 활성화 맞손",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SN0VzbGtxc0p6UHZqbWlZLXlRV2FOODMyTHNEbzQ2LTl0OVJJaXFzeUlFbXZwelBCR1VjQWxrd2JxX1V6UXlrZ01RRFAwUC0zU2licDd0U1BETjZnUDZXdGVCR0xtZ2JBV3BlMw?oc=5",
+   "source": "프라임경제",
+   "published": "2026-12-11T16:49+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "동국대"
+   ],
+   "group": "6443db7f8df2"
   },
   {
    "id": "b8c1ee5c2931",
@@ -812,6 +929,27 @@
    "group": "636857eafc86"
   },
   {
+   "id": "9732953d088c",
+   "title": "동국대 문과대학/글로벌인문융합대학원 AI/웹콘텐츠 기업 2곳과 인재 양성 협력.. '현장실습 학점인정 연계'",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1ZWJPUXVtTUowWUUyLWF5eE0wZ3dMR1UwVjRNcnZmdGdjZ1NxQ2NYcjZBOWM3cFRfZ2NoUWJPT18tamFrMXctSXA4dmVtMnlSWG9SZkd0OGo4NklnZWhhSVllZTA0ODl3d2RCSg?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-12-11T14:24+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"원격교육\" 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "동국대",
+    "문과대"
+   ],
+   "group": "9732953d088c"
+  },
+  {
    "id": "3d93d4668104",
    "title": "동의과학대학교 백일훈·김강훈 교수,전문대 교직원 대상 ‘바이브 코딩’ 공동 특강",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUdOd2JrNXhyanZVZ0RKNkwyVHFmRHpxNmYtYlBROXF5dlhfbEYyMWpYbWplcW1QOF9fNVBxV3JqNTFUeXJieHdwQzBwR29xUjFhRW1ib3RGWWM5c28zOEpWRUt4M0dZVV9BSGlNUFRwck5xR2wzSXpfSU96V0R3SUFVYk0zQWRWVnVkaWtR?oc=5",
@@ -850,6 +988,42 @@
    ],
    "univs": [],
    "group": "e22ea6204a44"
+  },
+  {
+   "id": "6959cc0cdc2c",
+   "title": "문경시 공직자 AI 활용법 강의",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1raS1XeWtoaWdaaHJwU21nM0sxeHVlbk5HdmVXSEs5MGtxQ2RmblQtX0ZORjNTcXVsNC1HWkdxdGFUUE9mejg3T1BTakFBZ3d3NFN6aUZ1VdIBU0FVX3lxTFB1SWFscUhuMEk3aFlDbzJUU2N6Ui1hbnFpb21IMGUyUU1NQzhta2tHQXBKd04tMl9PMDd2QzQ0VlJxTldmZEE5azV1NEFiMXVtVWJF?oc=5",
+   "source": "KPI뉴스",
+   "published": "2026-12-11T13:13+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "6959cc0cdc2c"
+  },
+  {
+   "id": "78f18f1440a8",
+   "title": "계명문화대 응급구조학과 전원 응급구조사 국시 합격",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FbUxYRTJDaDROd0NJRl9hRS1YUHgzVDBIdGJLcERNQjd3LWN3blJSeHo2SUt3VGI1NWVkZU16YmtVT3Z0N2FIcFU4eUNZVzNBSGNaQldPONIBU0FVX3lxTE1kUUo0WEVTSGJJNXdFdERWTDRyb2x1VmlNU0VsMVlaWlp5WUJDdVVzVEhITzFmRGs0Mmpibm5yeDQzanY4Q1RFNXRLX2w1aHM2RlJN?oc=5",
+   "source": "KPI뉴스",
+   "published": "2026-12-11T13:08+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "계명문화대"
+   ],
+   "group": "78f18f1440a8"
   },
   {
    "id": "a148d6c50a2b",
@@ -1063,7 +1237,7 @@
    "univs": [
     "부산대"
    ],
-   "group": "85383d3f3e22"
+   "group": "c24e5b7c52e8"
   },
   {
    "id": "f78875cbb2c0",
@@ -1181,6 +1355,24 @@
    "group": "d6432562c287"
   },
   {
+   "id": "c24e5b7c52e8",
+   "title": "부산대 장애학생지원센터, 2026년 성과공유회 개최 및 부울경 4개 대학과 업무협약 체결",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02RlE5SFI4MmNUNEkyUDNOZFlyaS1NaXVFWTlTRzhBRGZrNGhUNWtRWl94N29nMUdLclNHM0NrTG5iRXNRWHFCb3kxWG80Zmp0SXBKLVhrYmJVQmwxSEp5dFBiV1VKa0FCR2hkdA?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-12-11T10:27+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "부산대"
+   ],
+   "group": "c24e5b7c52e8"
+  },
+  {
    "id": "e5e684abefe7",
    "title": "학술정보원, KERIS ‘오픈액세스 대학도서관 홈페이지 콘텐츠 개발 공모전’ 장려상 수상",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUjlDYWNNVFZOZ2x5UHo0RGxUTzZsekdKNTlKNFdBdndSd1BHQ1ptbFM2eEMwcUNzNWZqVmgxdXdvenZIYVpyaUdJU3I5a3M5ZG5CT0QxNHI2cmZDdTZEaFh6WnhKWkVkLVFMaG1td2NuY3Jrb19HRFhldU9ZdkdhQVp2cw?oc=5",
@@ -1289,6 +1481,26 @@
    "group": "e216421bc5b3"
   },
   {
+   "id": "cd6e50466e9d",
+   "title": "[AI트렌드] 서초구, 서울대와 손잡고 겨울방학 AI·과학 체험캠프 운영 外",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51em9yNzJkTXNNbXdmZ2loS25UTjI3T2xiUGg3U3p3Qk44bXl1X08wRXNfVHE2REg0M3lpU19MM09FOTdpYjlWU2FBaXhJTnhaQVUtS3hRSGEzamh0VUYweWhkUWNJMlI2WmpIRQ?oc=5",
+   "source": "베이비뉴스",
+   "published": "2026-12-11T02:19+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"원격교육\" 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "서울대"
+   ],
+   "group": "cd6e50466e9d"
+  },
+  {
    "id": "6383ac6b7a5d",
    "title": "모든 전공에 AI 접목… AI융합연구원 설립해 산학협력 생태계 확대",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzBsaVZLclQxcWtJUWUtWG1HeDBmcll4NFFLOEZuNm5zX1hPU1JTMXdUWmtIUG1pMWtEa3hhcUJVVVdWZER5Q2V5R1JVU2c1NERKSllibDZ5NlFaWmJ4Q253ZGM4V2NKT1A2NTRMWWc0MlkxZzVPeXRMZ0lKbjFKdTI0bDlZX0tTVS1yZXVn?oc=5",
@@ -1341,6 +1553,25 @@
     "강릉영동대"
    ],
    "group": "ef06055786ec"
+  },
+  {
+   "id": "2f08b9777ca3",
+   "title": "안양대 아리교양대학, 교양교육 혁신모델 시범사업 1차년도 성과워크숍:시사앤피플",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ESTd2YW41ZmNyald3eThCd21KZ2xqVWJvRDJIaEo5NUZFc3lFVnFIS2JiZVgtN2JpOEpyR0xIQ29XSWlLV2RsUdIBZEFVX3lxTE9VZmpZQ2txcTNib0pYTHJ1aHZJRUxWMUk2TzFSRFlDLXdyUWtIVU5uNlFPTm1USXVINmZpbWdUMVUyT2VOXzd0RExFS1VsRXRtVTRHWkJhU2lySEJ2WEo4bHJ5bjY?oc=5",
+   "source": "시사앤피플",
+   "published": "2026-12-10T21:27+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "안양대",
+    "아리교양대"
+   ],
+   "group": "65cf68642289"
   },
   {
    "id": "50ca1be18ee9",
@@ -2429,6 +2660,26 @@
     "실용대"
    ],
    "group": "06914ab590a9"
+  },
+  {
+   "id": "776461128758",
+   "title": "[광주여대] 모집단위 광역화AI-K웰니스 융복합 교육으로 미래 여성인재 양성",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSkFacW82N0RWRGZmOWR6NFFtZ05oU1g5SE5sN2Y0Q2xXQVhzZkhvek1oUVh3RThfYWFjNzZLMEUyNExia2lQLVBNRldlOHhfMm4zbURVRnNnOGpqWXVzUEFqZktqVlU?oc=5",
+   "source": "교수신문",
+   "published": "2026-12-10T15:10+09:00",
+   "first_seen": "2026-12-12T19:23+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "광주여대"
+   ],
+   "group": "776461128758"
   },
   {
    "id": "bc67f76e51fc",
@@ -3566,7 +3817,8 @@
    "first_seen": "2026-12-10T02:10+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 대학 원격수업"
+    "구글 뉴스 · 대학 원격수업",
+    "구글 뉴스 · \"원격교육\" 대학"
    ],
    "direct": false,
    "tags": [],
