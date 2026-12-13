@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:21+09:00",
+ "updated": "2026-12-14T03:12+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -10,7 +10,7 @@
   {
    "name": "교수신문 RSS",
    "ok": true,
-   "count": 35,
+   "count": 34,
    "total": 50
   },
   {
@@ -39,7 +39,7 @@
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
@@ -49,17 +49,17 @@
   {
    "name": "구글 뉴스: \"교수학습개발센터\"",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "name": "구글 뉴스: 전문대학 교수법",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "name": "구글 뉴스: 대학 교수법 워크숍",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "name": "구글 뉴스: RISE 전문대학",
@@ -74,7 +74,7 @@
   {
    "name": "구글 뉴스: 전문대 AI 교육",
    "ok": true,
-   "count": 51
+   "count": 50
   },
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
@@ -84,7 +84,7 @@
   {
    "name": "구글 뉴스: 한국대학교육협의회",
    "ok": true,
-   "count": 92
+   "count": 96
   },
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
@@ -94,22 +94,22 @@
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
    "ok": true,
-   "count": 51
+   "count": 53
   },
   {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 33
+   "count": 30
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 29
+   "count": 32
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "name": "구글 뉴스: \"원격강좌\"",
@@ -119,7 +119,7 @@
   {
    "name": "구글 뉴스: 대학 원격수업",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "name": "구글 뉴스: K-MOOC",
@@ -129,7 +129,7 @@
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
@@ -138,6 +138,24 @@
   }
  ],
  "items": [
+  {
+   "id": "1a6a34e53ab5",
+   "title": "상명대 천안캠퍼스, 교육에서 취업까지 바꾼다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OdklmbkRNZ2Z2RTdINTlCQ0NzaGdJbHRjVVhOdVM4aVBOa3BjOGx3ZUI4U0NuNlEzY01Ubkxzam1nalpPb1FJLVp2em5lQ0xDdF82YU81cGoweXNqQUdCV3dwSHpaWks4QTNNc2Fn0gFuQVVfeXFMTk52SWZuRE1nZnZFN0g1OUJDQ3NoZ0lsdGNVWE51UzhpUE5rcGM4bHdlQjhTQ242UTNjTVRuTHNqbWdqWk9vUUktWnZ6bmVDTEN0XzZhTzVwajB5c2pBR0JXd3BIelpaSzhBM01zYWc?oc=5",
+   "source": "중부매일",
+   "published": "2026-12-13T17:34+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "상명대"
+   ],
+   "group": "1a6a34e53ab5"
+  },
   {
    "id": "17c0ecde3305",
    "title": "인제대, 캄보디아 국립의대 교육병원 개원 힘 보탠다",
@@ -234,6 +252,24 @@
     "경희대"
    ],
    "group": "74f682c2247a"
+  },
+  {
+   "id": "1ddb5e1e79d0",
+   "title": "AI 에이전트·로봇 기술 고교서 배운다…KOSA, 교과개편 지원",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOenA5OVBqdENNdUhWMmVnTG9jYXRtaTlGeWoxTmdhSHBacG5lSWZIZi1NV2lvMjRCUVZ6WjEwMWJoaEhPY3kzT0dXOVpENkVBdkh6Q3dpNmxVTHZSQmthcmRxY0ZkTFBLYjZMZ3lfRjZRbTNFcXBNMlVxdUtUU29jVQ?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-13T09:07+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "1ddb5e1e79d0"
   },
   {
    "id": "11ef4401d79c",
@@ -380,6 +416,22 @@
     "전북과학대"
    ],
    "group": "97fbf5a74de3"
+  },
+  {
+   "id": "6917c8c91f79",
+   "title": "“융합을 가르칠 교수는 누가 기르는가”",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82OEx4V0xMdDJNX19BcEFpZTBsZHhQQS1qY0Yta2dOZUdYWkUzMDlsYUpZdk1meEdkWGhpQ3dZenVNaU51WXhWV3RWeklSb2xXUTlkNWI3amwtc2RJb3E1SjUxM0Q2ZWM?oc=5",
+   "source": "대학지성 In&Out",
+   "published": "2026-12-12T10:28+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습개발센터\""
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "6917c8c91f79"
   },
   {
    "id": "3bcdeeef9541",
@@ -1168,7 +1220,25 @@
    "univs": [
     "동의과학대"
    ],
-   "group": "3d93d4668104"
+   "group": "2dd488981325"
+  },
+  {
+   "id": "209bffd5a884",
+   "title": "동의과학대 백일훈·김강훈 교수, ‘교직원을 위한 바이브 코딩’ 특강 진행",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxb1V4dWNtSS1YbFY1aTRBd1Nfcmo4OHEtb2Fwb1VDbFdlM2Z5ZWN4cXlJYVNVemRhQTlyaU9pX0FOcFVOaHJOZ2xpTHBrRk9JLW93TjJrNE1PczBrN2N6bVlGcG5Sb0tPaGY5UXZZTlhqRXht?oc=5",
+   "source": "부산일보",
+   "published": "2026-12-11T13:57+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "동의과학대"
+   ],
+   "group": "2dd488981325"
   },
   {
    "id": "e22ea6204a44",
@@ -1663,6 +1733,26 @@
     "동의과학대"
    ],
    "group": "2dd488981325"
+  },
+  {
+   "id": "4b2f70988ec7",
+   "title": "폴리텍대학, 800개 작품 중 뽑힌 8팀, '캡스톤 프로젝트 작품대회' 본선 격돌",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM0d1VVRDRDZsWE9Qd2M3VjNKMW1kZmpVaEhGcFdMS01fcjBUYW5KbGRPRnpHcm9DSnpsM2tpb29ScFpPOXN1WmlLQVQ4N2ItOVJkNGU1aUc2QnZZSTZvN3c5N0RPY2NCQ2xkYUxpQkZPZDNrZkxueUZfWllUaUlRbDlJcF9hTTJqXy1kb2ZJUWJkT1JmQVZmOTdjLU0wV3FITV9NbC16TXN0Z0xXNVBKYUFya01vMmdMekRzajlPV0pSS3hCNVBsNnRNS3NNVTh5YTZWTzFqMUFBeE1HcHFuR0x4U0xTcm9RaEM0RGloVQ?oc=5",
+   "source": "대한민국 정책브리핑",
+   "published": "2026-12-11T09:21+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · site:korea.kr 교육부 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [
+    "폴리텍대"
+   ],
+   "group": "4b2f70988ec7"
   },
   {
    "id": "1e48bd35e77e",
@@ -2984,7 +3074,8 @@
    "first_seen": "2026-12-11T18:56+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 전공자율선택 대학"
+    "구글 뉴스 · 전공자율선택 대학",
+    "구글 뉴스 · 대학 교육과정 개편"
    ],
    "direct": false,
    "tags": [
@@ -3032,6 +3123,27 @@
     "삼육대"
    ],
    "group": "e1fc3d24b7cb"
+  },
+  {
+   "id": "66b2741466d6",
+   "title": "[아주대] AI컴퓨터공학부 등 첨단학과 개편…제출 서류, 온라인 업로드로 변경",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYVmdlMjJGZ2NtT1dpaFg4OEtESVFRMGdvOUhDc2VHNXVTbDdaNHAyX2tTUkU3dVFSSVdpa2x1cnlyVU5jMlIwMFJrVkgtdkpqTkMyeS1LMlc0c3RhdkhJMU9hUjZZLWs?oc=5",
+   "source": "교수신문",
+   "published": "2026-12-10T15:08+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [
+    "교육과정",
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "아주대"
+   ],
+   "group": "66b2741466d6"
   },
   {
    "id": "3da0bf128763",
@@ -3292,6 +3404,22 @@
     "동명대"
    ],
    "group": "c419f89d61aa"
+  },
+  {
+   "id": "6fbd49309377",
+   "title": "수련 종료일 미리 안 정한다…美병원, 0~4단계 입증해야 홀로서기",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vZXJhLUtVYmMxbENvb0l6VzQ2ZC1GWmwwMUpkbU9uUl9qQU4xZzZBbS16NklnRFgyS1ZuZVFFd2dpUV96RGRUMG1Fb1NOck54ZHdOUFpGSlA1R3k1U0pzWnhPWkQ4cVIwdndyOFpR?oc=5",
+   "source": "간호사신문",
+   "published": "2026-12-10T13:18+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "6fbd49309377"
   },
   {
    "id": "7217e77389c4",
@@ -4342,6 +4470,22 @@
     "선문대"
    ],
    "group": "e68112c17ae1"
+  },
+  {
+   "id": "9494fe74b606",
+   "title": "천안비상에듀학원(지경수 대표원장), 2028학년도 개편 수능 대비 선행 학습체계 구축",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HbkxTdUVFLUd1bzdfaFNPU0tLSWY4MjFTM3lzUWhSX3dlLTE1MFJWbGFRVkFJbDV6Yk9oeWxRbTFiQUt0emRDeTJMT0JnbmVWOHFHdjB6M01TZw?oc=5",
+   "source": "위클리피플 인물지식가이드저널",
+   "published": "2026-12-09T15:57+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "9494fe74b606"
   },
   {
    "id": "329d004db8e8",
@@ -6046,7 +6190,7 @@
    "univs": [
     "인하공업전문대"
    ],
-   "group": "77ce0021784e"
+   "group": "2a8775bfd3ca"
   },
   {
    "id": "4d363c831fb8",
@@ -7108,6 +7252,26 @@
    "tags": [],
    "univs": [],
    "group": "0af7713250e8"
+  },
+  {
+   "id": "2a8775bfd3ca",
+   "title": "[ICK 혁신 대학을 가다/숭의여자대학교] 대학 혁신의 새로운 도약, AI와 학생성공으로 미래를 열다",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhNzRFZTNheDRwYW93UXVNQ09RQVQ1NHRuM1VHQTg5Xzl1LWVTXzBDYmNMZ2JBYlZLc3g5SU9ZQ0FkR2VMWjV6VXJzb3pOSW44N1IzdzQyU01CeVd0cGFXck9tZTQtZw?oc=5",
+   "source": "한국대학신문",
+   "published": "2026-12-08T13:37+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "숭의여자대"
+   ],
+   "group": "2a8775bfd3ca"
   },
   {
    "id": "cdfafbc2d292",
@@ -9028,6 +9192,24 @@
     "한양대"
    ],
    "group": "e8a7113fd265"
+  },
+  {
+   "id": "e8b441b7cb07",
+   "title": "‘AI 부정행위’ ‘학력 부풀리기’ 해서라도…‘간판’에 목매는 이유",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6cGo0aFZKVEhTR01RWXVndmMtTzB5Z3Y4MUZwSUFFbkxDVEpHb291c3RHOEU0blplbXZReWZwRXVWSkhXaEEycl9GZFRVdm85amtoUG9COU5yUQ?oc=5",
+   "source": "농민신문",
+   "published": "2026-12-07T16:24+09:00",
+   "first_seen": "2026-12-14T03:12+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"원격교육\" 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "e8b441b7cb07"
   },
   {
    "id": "08dd4030e075",
