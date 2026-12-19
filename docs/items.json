@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:17+09:00",
+ "updated": "2026-12-19T18:31+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -34,22 +34,22 @@
   {
    "name": "구글 뉴스: \"교수학습센터\"",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
    "ok": true,
-   "count": 12
+   "count": 10
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
    "ok": true,
-   "count": 2
+   "count": 4
   },
   {
    "name": "구글 뉴스: \"교수학습개발센터\"",
    "ok": true,
-   "count": 11
+   "count": 8
   },
   {
    "name": "구글 뉴스: 전문대학 교수법",
@@ -58,23 +58,23 @@
   },
   {
    "name": "구글 뉴스: 대학 교수법 워크숍",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "구글 뉴스: RISE 전문대학",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
    "ok": true,
-   "count": 54
+   "count": 56
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
-   "ok": true,
-   "count": 60
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
@@ -84,12 +84,12 @@
   {
    "name": "구글 뉴스: 한국대학교육협의회",
    "ok": true,
-   "count": 56
+   "count": 57
   },
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
    "ok": true,
-   "count": 50
+   "count": 53
   },
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
@@ -99,7 +99,7 @@
   {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 61
+   "count": 66
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
@@ -109,7 +109,7 @@
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "name": "구글 뉴스: \"원격강좌\"",
@@ -118,18 +118,18 @@
   },
   {
    "name": "구글 뉴스: 대학 원격수업",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "구글 뉴스: K-MOOC",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
@@ -138,6 +138,57 @@
   }
  ],
  "items": [
+  {
+   "id": "30bb6c9acc3c",
+   "title": "[기획③] 상상이 가능한 도시, 전남광주…반도체 그 이상을 열어갈 도시",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNYk1wRW04MFdXVm5yd3pLbXptaGowekU1MnJHaUFybFFmTVRVOWFOYU4zV1hWdnZBWHdZWjJ2LWFGa0pnUEdGSFR3MmVyYVJteE5NVC1WQkVRY2ZuaUMxbUpTb0N6aXA4Z0kyQVp3?oc=5",
+   "source": "뉴스후플러스",
+   "published": "2026-12-19T15:00+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편",
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "30bb6c9acc3c"
+  },
+  {
+   "id": "953e6f13eefa",
+   "title": "원자력 안전규제 현안, 내년부터 대학 강의실로",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tTTlLb3l1VXphajVIb3V0RUo5TjFiMDY4U1ZqRFg1djQyamJkbV90bU5DanRDNENtTXlPOVE0b3ZsZ0lqS0JKcElqSkkyUFh6VHhKY3ZRUmh0TjRJNmItV0NIT2Q?oc=5",
+   "source": "에너지안전신문",
+   "published": "2026-12-19T12:12+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "953e6f13eefa"
+  },
+  {
+   "id": "7b3a3971a7d2",
+   "title": "선린대학교 '2026 한·러 우정콘서트' 개최…포항시민 등 200여 명 참석",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lbk12STk0RlZKcHo3c1d2MjhSUTZnQTZXTWF0N3FqckxkdHlhRi04dUs2S0l4M2thLVoycG9GRWQxOE5wYTBxRDFvVXRLeWU5UzJxRDRJcFdXOUJCaUNTWnNzTU1MUFExWE44RHdn?oc=5",
+   "source": "국제뉴스",
+   "published": "2026-12-19T10:46+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "선린대"
+   ],
+   "group": "8809894df5c0"
+  },
   {
    "id": "c46604891056",
    "title": "(최인식 AI경영이야기) 서울대·고려대만 대한민국 대학인가…AI 시대에도 지방대생의 목소리는 외면하는가",
@@ -216,6 +267,22 @@
     "사이버한국외대"
    ],
    "group": "efb4d7b07c01"
+  },
+  {
+   "id": "928192a6b915",
+   "title": "안산시진로체험지원센터, 학교 연계 맞춤형 진로교육 강화:경인투데이뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB6OEZvTFFQVDFER3FLLWJMYzVMOERBVkdUSzNkRmU3bWQtT1ZyWHNVc1I5TFFRYkhhY0pINmI4WFR4eEXSAV9BVV95cUxPOXZxQ05sNVQ1eHJuTElqdGZCMVkyN053VDdjbVJNdEN3S0Y0c0RNVlI4Vm03R2lPZXA3MHVIYkw5OGFEY1plR3RXTXNnT1ktaDNIZEJkT0I3MWhuVzhoTQ?oc=5",
+   "source": "경인투데이뉴스",
+   "published": "2026-12-18T21:15+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "928192a6b915"
   },
   {
    "id": "8809894df5c0",
@@ -592,6 +659,22 @@
    "group": "e11d9a71c462"
   },
   {
+   "id": "e1bfb208ecdf",
+   "title": "전 분야 마이데이터 단계적 확대 추진, 교육 마이데이터 관계기관 간담회 개최(5.30.)",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QY3JpeHhGa1ZsUzRMVFV4VVA5cC01WGlxVHNnNnFQSDJKTlVsMzBGTDh1OFd2SzNpVm5LS1I3SXVtUW1MNUpJZkVFNjUwQnpWd0NaR3ctb0s4dVRiZDc2R21yNDVSU3lpYzduX1ByTG5oQVVNLVFuZ0dPbw?oc=5",
+   "source": "서울Pn",
+   "published": "2026-12-18T16:30+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "e1bfb208ecdf"
+  },
+  {
    "id": "6c9ebc18c18b",
    "title": "2027 전문대 전문기술석사 36개교 73개 과정 '5년 만에 6배'.. 이제는 '내실'에 초점",
    "link": "https://www.veritas-a.com/news/articleView.html?idxno=644061",
@@ -869,6 +952,22 @@
    "group": "1af7f22330f2"
   },
   {
+   "id": "b2685301f438",
+   "title": "[백석학원 50년, 사명을 잇다] ② “신학교는 하나님의 것”…15년 일군 학교를 내놓다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yRUZvU0VmTmZtWDdlY0NQaFJfaVZ5eFhvbjlDQ3laWVZWZ2xsS0V5Tjh1cnpoenpXV3V0eXI5SXd1bm9CTmFSQXQ2bmY2bjlCQWN1T1dENG1mUUo2Ykw5dG1DNzFjeDFEbVI3ONIBcEFVX3lxTFAzc0ZjMll6dzVDWVpROXZVd3VvNHVkMzMtQ3RYZkpGZTJCU0xLN1JKME8zUDZKSlp4d19KYjJiT2VFT2gzQVM0Zm5IU0NfeHRNcVN4UVZLTUVUV04ybFc4UHAyd09Ma1dyRXdGbTAxWjY?oc=5",
+   "source": "데일리굿뉴스",
+   "published": "2026-12-18T15:24+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "b2685301f438"
+  },
+  {
    "id": "4bb8ea6f9a87",
    "title": "서울대 전공설계지원센터 제3회 Academic Advising Forum 개최..'AI 시대 전공 지도의 역할 논의'",
    "link": "https://www.veritas-a.com/news/articleView.html?idxno=644057",
@@ -1078,6 +1177,26 @@
    "tags": [],
    "univs": [],
    "group": "acfed84d22fc"
+  },
+  {
+   "id": "0d9a206febdf",
+   "title": "충북대, AI튜터로 자기주도학습의 길을 열다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuTHZxUWdhNXlHNkZZcFlsczVYeFBLR1RWNEtkZmY0ajljVlY2RllxYmdMdURISVE3VE1rN2lwRkJmVTZDUGU4NHBwMVktNlpuQnZhQ1BmdTVqemg3NjJOLWFzZ1lBd1E1OEhZ?oc=5",
+   "source": "청주일보",
+   "published": "2026-12-18T15:10+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습혁신센터\""
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "충북대"
+   ],
+   "group": "0d9a206febdf"
   },
   {
    "id": "3a857b97c85f",
@@ -1862,6 +1981,24 @@
    "group": "8d1a35e7a122"
   },
   {
+   "id": "4f2f02f7f717",
+   "title": "2017년 세계적 수준의 전문대학 육성사업(WCC) 평가 결과 발표",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdTlzZXZ1WU5ZSHFISVZYVVVtMDdwRjJGb3V3U2J3WS1KcEhPLThDbXMySDl1OXJkckxzZ3BWWmYxRXdrT3NmUFQ4WGhqLV9fRU1FOV9QVXNBQVd6bkhzZUFIcnpteEpjM0Q0emY1NTYwZjdUd3BmMFE5N19fU0JfdXpKZmdQY242MmdZ?oc=5",
+   "source": "서울Pn",
+   "published": "2026-12-18T09:31+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [
+    "전문대학"
+   ],
+   "univs": [],
+   "group": "4f2f02f7f717"
+  },
+  {
    "id": "fbafc16f015a",
    "title": "AI·반도체부터 디자인·건축까지…영진전문대, 대기업·해외취업 두각",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CS2VMejhXNmo3MzU5WHFLb2hhS0VTX2pQYmVWYjFqRVY3cVk2QlRqYnFnMTd4ZlJqajZJd3lXb2lHZ0JyY1ltZGtQV2FtVEN3?oc=5",
@@ -2338,6 +2475,24 @@
     "한세대"
    ],
    "group": "5279f1903d39"
+  },
+  {
+   "id": "20b0e8ec8de8",
+   "title": "안산대, 한국애견연맹과 반려동물 분야 전문인력 양성 협약 체결",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lU2pNVzRsd2xNd0ZRM3B2eFNDSUxHSmpOSG0yekZzVHpFaVFRM1MzZlVHaU82MU5fX2pzZ1BqV203a1JFWTBINEQ0TGtKdWpINVpvVFFrSzN4NXJOUDVyZDhUZXFYUQ?oc=5",
+   "source": "한국대학신문",
+   "published": "2026-12-17T17:19+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "안산대"
+   ],
+   "group": "20b0e8ec8de8"
   },
   {
    "id": "1f6e5267970b",
@@ -6658,7 +6813,9 @@
    "via": [
     "한국대학신문 RSS",
     "구글 뉴스 · 전문대 AI 교육",
-    "구글 뉴스 · 한국전문대학교육협의회"
+    "구글 뉴스 · 한국전문대학교육협의회",
+    "구글 뉴스 · 한국대학교육협의회",
+    "구글 뉴스 · 전문대학 교육과정"
    ],
    "direct": true,
    "tags": [
@@ -7464,6 +7621,26 @@
    "group": "fed0c218ab97"
   },
   {
+   "id": "004b1cdec1f5",
+   "title": "자유전공부터 AI 교수법까지…노원 4개 대학이 꺼낸 '교육혁신 해법'",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QNVFsbjVSaFdWOHNyWWctemNleG45c2VYU2xjSjY1YkV6WDc2THcyRDFQTkxHYWZlZ0dkVVlpTVN2c2w0OXpBOHVrQjgtaXk1elZvYjl6TE4zOGtJNVlxWHBfeUFZQjVqdWfSAW9BVV95cUxQWjZtOUMwVl9KcUNvOGM0MG5wZW5lMjdURGdaemQ5YU16V0FjWWNQSXdIQk52QXNaMVV0VEpEdUJPQnM5UFQ1WkY2VGpTVUhtTWMxUmpzMXo0dzA2akpUQ1k4VTVtQXNWdlJwRGRtaE0?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-15T16:17+09:00",
+   "first_seen": "2026-12-19T18:31+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습센터\""
+   ],
+   "direct": false,
+   "tags": [
+    "교수학습",
+    "교육과정",
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "004b1cdec1f5"
+  },
+  {
    "id": "252e271f2fc7",
    "title": "국립순천대, 4개 대학 공동 포럼서 ‘학생 중심 교육혁신 사례’ 공유",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPWFh3S1hobVZxWU1XWGZDdXdlZVYyQnYwdzZnS29pVjAycFktUV9ROTYzQ2RERkZGcjNKQlNjQlBMc1RuS19Xa3A3S1FwT0FE?oc=5",
@@ -7648,7 +7825,8 @@
    "summary": "[한국대학신문 김의진 기자] 조희대 대법원장 탄핵소추안이 국회를 통과한 것과 관련해 전국 전문대학 총학생회에서도 사법부 독립과 삼권분립이 훼손될 수 있다는 우려의 목소리가 높아지고 있다. 전문대 학생들은 국회가 재판 절차를 문제 삼아 대법원장을 탄핵소추한 것은 법관의 독립적인 판단을 위…",
    "via": [
     "한국대학신문 RSS",
-    "구글 뉴스 · 전문대 AI 교육"
+    "구글 뉴스 · 전문대 AI 교육",
+    "구글 뉴스 · 전문대학 교육과정"
    ],
    "direct": true,
    "tags": [
