@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:31+09:00",
+ "updated": "2026-12-20T07:42+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -54,57 +54,57 @@
   {
    "name": "구글 뉴스: 전문대학 교수법",
    "ok": true,
-   "count": 8
+   "count": 5
   },
   {
    "name": "구글 뉴스: 대학 교수법 워크숍",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   },
   {
    "name": "구글 뉴스: RISE 전문대학",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 3
   },
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
    "ok": true,
-   "count": 56
+   "count": 52
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "구글 뉴스: 한국전문대학교육협의회",
-   "ok": true,
-   "count": 27
-  },
-  {
-   "name": "구글 뉴스: 한국대학교육협의회",
-   "ok": true,
-   "count": 57
-  },
-  {
-   "name": "구글 뉴스: 한국교육학술정보원 대학",
-   "ok": true,
-   "count": 53
-  },
-  {
-   "name": "구글 뉴스: 대학 교육과정 개편",
    "ok": true,
    "count": 61
   },
   {
+   "name": "구글 뉴스: 한국전문대학교육협의회",
+   "ok": true,
+   "count": 28
+  },
+  {
+   "name": "구글 뉴스: 한국대학교육협의회",
+   "ok": true,
+   "count": 60
+  },
+  {
+   "name": "구글 뉴스: 한국교육학술정보원 대학",
+   "ok": true,
+   "count": 51
+  },
+  {
+   "name": "구글 뉴스: 대학 교육과정 개편",
+   "ok": true,
+   "count": 65
+  },
+  {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 66
+   "count": 63
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
@@ -118,18 +118,18 @@
   },
   {
    "name": "구글 뉴스: 대학 원격수업",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 18
   },
   {
    "name": "구글 뉴스: K-MOOC",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
@@ -138,6 +138,66 @@
   }
  ],
  "items": [
+  {
+   "id": "d2e096c8c098",
+   "title": "영진전문대, 대기업·해외취업 성과로 주문식교육 경쟁력 입증",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxaldSWkg0UFlpc1lZTDVvRnRuZ0tMSUdTQlYzMDVPbzgxY043VjM3Ymt5MTZ4UTY2QmszLTF3S1ZnT2gyWUtVSnZOVmMxMTFhaDJ1eVdsVXE?oc=5",
+   "source": "경북신문",
+   "published": "2026-12-19T21:04+09:00",
+   "first_seen": "2026-12-20T07:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육",
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [
+    "전문대학"
+   ],
+   "univs": [
+    "영진전문대"
+   ],
+   "group": "be6874e60c70"
+  },
+  {
+   "id": "c51cfbbd394e",
+   "title": "경북전문대, 영주세무서 직원 대상 생성형 AI 실무교육 진행",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05WDI2eXFqeTJTRWZmaWVFbU0xaEpJZ0NVTXBSaThKeS13elFJdDNZNjJ0UFY3WEZmTjc0UlY5V2dMeHNGT0hHLU5zcXEyOTBTSDllMFJn?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-19T18:20+09:00",
+   "first_seen": "2026-12-20T07:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "전문대학"
+   ],
+   "univs": [
+    "경북전문대"
+   ],
+   "group": "c639ed986ca4"
+  },
+  {
+   "id": "3226553dd258",
+   "title": "의성초, AI·디지털 연구학교 공모전서 3개 상…교사 제작 웹앱이 통했다!",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmLW5NMDMtTUFDQ2l0ZlVJaEZidGYtYVJoM19VT3NnZVllTFFEU0VzeUNyMkpoRnhQWkZxTGoxT185OGhtUzFTREhZd09sb3FDVzNF?oc=5",
+   "source": "유스연합",
+   "published": "2026-12-19T15:14+09:00",
+   "first_seen": "2026-12-20T07:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "3226553dd258"
+  },
   {
    "id": "30bb6c9acc3c",
    "title": "[기획③] 상상이 가능한 도시, 전남광주…반도체 그 이상을 열어갈 도시",
@@ -154,6 +214,26 @@
    "tags": [],
    "univs": [],
    "group": "30bb6c9acc3c"
+  },
+  {
+   "id": "91a435703fae",
+   "title": "강원대·부산대·경북대 등 지방 국립대 30곳 등록금 전액 지원…4년간 1700만원 절감",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OWmNEWHBtYXphalQtcVVjTXVHRFJnT1Jja09lZHI0QlpweDhJSk9EM0kySFQ5dEs2WG1BTmJ4aldyLWhHQlJuNkNmMXlwZnpuVmZLMF9fd1JiUnV5ejhjSWVFQzBRa1FJVWNUZ0lCaw?oc=5",
+   "source": "강릉뉴스",
+   "published": "2026-12-19T14:57+09:00",
+   "first_seen": "2026-12-20T07:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "강원대",
+    "부산대",
+    "경북대"
+   ],
+   "group": "91a435703fae"
   },
   {
    "id": "953e6f13eefa",
@@ -188,6 +268,43 @@
     "선린대"
    ],
    "group": "8809894df5c0"
+  },
+  {
+   "id": "3bd2dbc8068d",
+   "title": "대학 강의 문자통역, 속기와 음성인식은 어떻게 다를까",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03UXM3bXliNUsxV2JwaU1HaDc5S2tYRnFabFpiSlE5SmRvT3Rfc09ZY19OODdTMkN2NDdRZnd0ZXZVc3JPVDU1SlhUUk1XYzFEWTVQeV9EZG04bWc4UXd3VUM3WGFMZw?oc=5",
+   "source": "비건뉴스",
+   "published": "2026-12-19T10:34+09:00",
+   "first_seen": "2026-12-20T07:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 원격수업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "3bd2dbc8068d"
+  },
+  {
+   "id": "b1fdd0d3ac72",
+   "title": "영진전문대, '교직원·재학생 AI 아이디어 경진대회' 통합 시상식 개최",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42azFOUExLdzhVRFRoM09uYlBBWXMxM1pKVEszb0FtMXVkZFRQV3Z5ajFQUkUxTmRvSG5kX3AzX21nNVZXZDFnUXV3QzY3X3MzZ1hISW9HLXdXTEtsS1Viczhtb3RtQQ?oc=5",
+   "source": "포커스데일리",
+   "published": "2026-12-19T09:21+09:00",
+   "first_seen": "2026-12-20T07:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크",
+    "전문대학"
+   ],
+   "univs": [
+    "영진전문대"
+   ],
+   "group": "010a2c463c47"
   },
   {
    "id": "c46604891056",
@@ -301,6 +418,24 @@
     "선린대"
    ],
    "group": "8809894df5c0"
+  },
+  {
+   "id": "5c3d75555085",
+   "title": "일반대학에서도 온라인 수업만으로 학사학위 취득",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5LXc4T015T1NmNXVuSzQ2YS1ESmJXTkVLZFFYc0tOZUpTMjlISTlwRVdYSFdQcEtyQzI4ZXZBQmV4em5hRzg1M2JJUENTXzVsMXlENTh4Sy1qZlc3Yjg1UFlJeGZDOENzbVBDVlhNSmpaeGotV1E2ekpzZw?oc=5",
+   "source": "서울Pn",
+   "published": "2026-12-18T20:13+09:00",
+   "first_seen": "2026-12-20T07:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 원격수업"
+   ],
+   "direct": false,
+   "tags": [
+    "원격교육"
+   ],
+   "univs": [],
+   "group": "5c3d75555085"
   },
   {
    "id": "c53234564c14",
@@ -8809,6 +8944,24 @@
     "강원대"
    ],
    "group": "4f4e5ecca10a"
+  },
+  {
+   "id": "faf172b969c0",
+   "title": "유학생에서 제주도민으로…등대 밝히는 제주관광대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kU0xSeHVsTUxjRWJyamJ4NVFiSFVZcVpQY2JNSW5WSm55TkF6LVU3Um04MHBGZ1ZHZTg5OEVZeWRmLUh2UUtzUFJlU0FPdTByN3ZYdHVTbXdSZjRBVWEta3BrUXpCanp6bG1j?oc=5",
+   "source": "제주의소리",
+   "published": "2026-12-15T08:25+09:00",
+   "first_seen": "2026-12-20T07:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · RISE 전문대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "제주관광대"
+   ],
+   "group": "faf172b969c0"
   },
   {
    "id": "98e4d92c377d",
