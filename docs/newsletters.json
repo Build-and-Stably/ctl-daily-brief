@@ -1,7 +1,122 @@
 {
- "updated": "2026-12-24T08:55+09:00",
+ "updated": "2026-12-24T19:48+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "1aanraslknkoRZeOEIt9QRMYVbIi0_buW",
+   "md5": "6d9968ff8dcb0a71c723a2ccfbeba568",
+   "modified": "2026-12-24T04:40:11.307Z",
+   "title": "2026년 전문대학 혁신지원사업 뉴스레터 Vol.2(12월 호)",
+   "univ": "전문대학",
+   "link": "https://drive.google.com/file/d/1aanraslknkoRZeOEIt9QRMYVbIi0_buW/view?usp=drivesdk",
+   "received": "2026-12-24T13:41+09:00",
+   "pages": 11,
+   "ocr_pages": 11,
+   "chars": 4154,
+   "score": {
+    "CTL": 3,
+    "AI": 3
+   },
+   "hits": {
+    "CTL": [
+     {
+      "page": 4,
+      "text": "=< 교수학습혁신센터",
+      "words": [
+       "교수학습",
+       "교수학습혁신센터"
+      ]
+     },
+     {
+      "page": 4,
+      "text": "교수학습혁신센터",
+      "words": [
+       "교수학습",
+       "교수학습혁신센터"
+      ]
+     },
+     {
+      "page": 4,
+      "text": "시흥시 연계적성 진단 비교과 프로그램 씨교수법워크숍 e-MU 재학생 군 167 전문가 특강 시흥시 진로박람회",
+      "words": [
+       "교수법"
+      ]
+     },
+     {
+      "page": 5,
+      "text": "교수학습혁신센터 취:창업지원팀 고교-전문대 건축소방안전학과",
+      "words": [
+       "교수학습",
+       "교수학습혁신센터"
+      ]
+     }
+    ],
+    "AI": [
+     {
+      "page": 3,
+      "text": "2차년도 성과창출 혁신 거버넌스 AI-DX 교육혁신",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "GT-ESG 모델 확산 및 혁신지원사업 프로그램 운영 지역거점 중고교 진로탐색 프로그램 추진 AI 창업-드론 아이디어 경진대회 진행",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 4,
+      "text": "AI 기반 개별 맞춤 학과 적성 진단 검사 Zl _ NotebookLM & Gemini 기반 구축, e-MU 재학생을 대상으로 군 및 민간 16 관내 청소년(중:고교생)들이 올바른 진로행 및 맞춤형 진단 결과 분석 및 본인의 역 생성형 AB 활용한 수업 자료 제작, AI 전문가 초빙 세미나를 진행하여 SAAS 설계를 위한 다양한 컨텐츠 체험을 통하량에 따른 전공 설계 방향 제시 HOMERS …",
+      "words": [
+       "AI",
+       "생성형",
+       "Gemini"
+      ]
+     },
+     {
+      "page": 9,
+      "text": "“pac i, 2.22 alee AI 창업-드론 아이디어 경진대회경기과학기술대학교와 한국공학대간 업무협약을 통해 교",
+      "words": [
+       "AI"
+      ]
+     }
+    ]
+   },
+   "other": [
+    "©) 고육부 14062) 2327 = ACK) vecseemene Gy 정기과학기술대학교",
+    "경기과학기술대학교혁신지원사업단뉴스레터 Vol.2",
+    "될 경기과학기술대학교"
+   ],
+   "cfg": "b267ef88"
+  },
+  {
+   "id": "1wpB2M2GMf1l_UlQo1UhxmILz2b5YHwnC",
+   "md5": "ede5dbbc55becbf341cd49fe070bd88d",
+   "modified": "2026-12-24T04:40:31.469Z",
+   "title": "뉴스레터 10월(vol.2)",
+   "univ": "",
+   "link": "https://drive.google.com/file/d/1wpB2M2GMf1l_UlQo1UhxmILz2b5YHwnC/view?usp=drivesdk",
+   "received": "2026-12-24T13:41+09:00",
+   "pages": 3,
+   "ocr_pages": 3,
+   "chars": 979,
+   "score": {
+    "CTL": 0,
+    "AI": 0
+   },
+   "hits": {
+    "CTL": [],
+    "AI": []
+   },
+   "other": [
+    "INNOVATION",
+    "NEWSLETTER",
+    "강릉영동대학교 혁신지원사업 뉴스레터"
+   ],
+   "cfg": "b267ef88"
+  },
   {
    "id": "1psaJZbOQcPA4bexg7y-sU8oa8VN30cmK",
    "md5": "a8eace000ca27e87dde1c77b5ae19ef4",
