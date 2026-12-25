@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:57+09:00",
+ "updated": "2026-12-26T08:39+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -44,7 +44,7 @@
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "name": "구글 뉴스: \"교수학습개발센터\"",
@@ -69,32 +69,32 @@
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
    "ok": true,
-   "count": 49
+   "count": 53
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
    "ok": true,
-   "count": 41
+   "count": 42
   },
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
    "ok": true,
-   "count": 53
+   "count": 49
   },
   {
    "name": "구글 뉴스: 한국대학교육협의회",
    "ok": true,
-   "count": 74
+   "count": 76
   },
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
    "ok": true,
-   "count": 63
+   "count": 65
   },
   {
    "name": "구글 뉴스: 전문대학 교육과정",
@@ -104,7 +104,7 @@
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
@@ -114,30 +114,174 @@
   {
    "name": "구글 뉴스: \"원격강좌\"",
    "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "name": "구글 뉴스: 대학 원격수업",
    "ok": true,
-   "count": 16
+   "count": 18
   },
   {
    "name": "구글 뉴스: K-MOOC",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
    "ok": true,
-   "count": 70
+   "count": 60
   }
  ],
  "items": [
+  {
+   "id": "17a0cb264daf",
+   "title": "거제 ‘함께 할 거제’ 팀, 신산업 진로교육으로 교육부 장관상",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HakxTbkdpVUx6MHZDWXBXX1dzTXIyS2VFY3NOQ1NsM0ExdEhCM0JVdktTSW5MUmdCUVlOOXprZVY1aTBiU3JQVnpLWi1TWlIxemVvdTlFeUNHOVhMWWUzZnNneGFLeGVwMXhN?oc=5",
+   "source": "새거제신문",
+   "published": "2026-12-26T08:22+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습지원센터\""
+   ],
+   "direct": false,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "17a0cb264daf"
+  },
+  {
+   "id": "145259c35437",
+   "title": "[교과서 속 서울대 면접 ④] 수능 빠진 진로선택 8과목, 서울대 과학면접 반영 최대 50%… 이수 조합부터 맞춰야",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qaTlMaFRZdXFQemVLTTFpdW5uWGV4VU9nbUdMaTIxVkJhSFJlaEROX2ljSVpYd0RLNnY0MVpoZEp5UktFUmYzQzRiM2pRRjY3b1ItTzRtajhneFZSYmQtY3o4WmNIQQ?oc=5",
+   "source": "교육을 비추다",
+   "published": "2026-12-26T03:32+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "서울대"
+   ],
+   "group": "145259c35437"
+  },
+  {
+   "id": "5ce7b0087125",
+   "title": "“사냥꾼 전쟁 끌려가자 곰이 사람 사냥”…러시아서 ‘곰 습격’ 급증",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50MWs4WlRaX3gwSG1EMVkwaU9PZTZNazY4WU9Nd2JqR2VWRkpLYjJndzVfNExkNE9BdUxDVFlpQkRYX3o1Q3U1Q2VQQkNYb3RwdWtzUXI5SUk3aUc3?oc=5",
+   "source": "서플 뉴스",
+   "published": "2026-12-25T23:40+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 원격수업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "5ce7b0087125"
+  },
+  {
+   "id": "895559bd3787",
+   "title": "KOICA ODA 일반 자격시험 합격 수기",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LbTNKWWkwamFlQ1pyWnJtWXM1dVBlSkhMb2puZ3lWN1FEb0pTVlRScXF2UGIzVW10TFE3Q0UzTXRTclNITTJwNnBub2E?oc=5",
+   "source": "브런치",
+   "published": "2026-12-25T22:32+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · K-MOOC"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "895559bd3787"
+  },
+  {
+   "id": "59114ac0e220",
+   "title": "2027학년도 대학 등록금 인상 한도 2.84%…직전 대비 0.35%p ↓",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMHN6TV9xbnhCdm1telF2M3hjMEFwRGxmM0tIV0I4T05lalIydUdBaXUyZDRlLTBucElydHFBZ3R0dGNwTlpJSjJqUkdfbHRKWFcwVzYxLVhENUdfamk1TjRUR2Nwb1FER2VLSU9aTFIxM2V5NU00cTRNTjJTRTJlejctSG01S0JOb1E?oc=5",
+   "source": "대한민국 정책브리핑",
+   "published": "2026-12-25T21:54+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · site:korea.kr 교육부 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "59114ac0e220"
+  },
+  {
+   "id": "911303ec5c33",
+   "title": "국립목포해양대, 학생 중심 교수·학습 혁신 모색",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5bm1tTEd5Vm5wVmJxaTctc2U1VnAxRXBIMGxzbTg2LWRNcWZCLW1JUVc5c0hGRVpaemE2NDRWMnQ0bG1SX3BHVUFNWXVyN1hlX0xPMHMxdE9rcS1hQ1JDckQ2NEwwZDEyR0VVUQ?oc=5",
+   "source": "호남교육신문",
+   "published": "2026-12-25T21:49+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"교수학습지원센터\""
+   ],
+   "direct": false,
+   "tags": [
+    "교수학습"
+   ],
+   "univs": [
+    "국립목포해양대"
+   ],
+   "group": "911303ec5c33"
+  },
+  {
+   "id": "918b09940a62",
+   "title": "[공공 AX 사업] 12월 25일 공공 AI·디지털 사업 공고 37건… 최대 '부산대학교 AI 허브 센터(AIHC) 구축 사업' 119억4,564만원",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1c2h0SHRsZ1AwQ3pzR1c1QnprVG5ObkVRdU9XcGx0X2syOGt5clF6MmIxQmRaSnZGc2JoNUZpSDJuLWpHOWtBRS1MSUFYblBlSF9iSHBtdEdyellq?oc=5",
+   "source": "CEO Economy",
+   "published": "2026-12-25T20:33+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · K-MOOC"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "부산대"
+   ],
+   "group": "918b09940a62"
+  },
+  {
+   "id": "b02fabd5eac4",
+   "title": "뉴욕타임스에 AI 기사를 쓰려고 나를 속인 옛 제자, 그는 핵심을 놓쳤다",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yaUVmcXNJclJNbFZ5bnZRQ2VkQ29VMHpQYlExTEtEYjdaejMtOGZHTGpuZmVTWkh5cTBpSkY3cVN4ZWNZdDA3dGM3VQ?oc=5",
+   "source": "GeekNews",
+   "published": "2026-12-25T17:38+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 원격수업"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "b02fabd5eac4"
+  },
   {
    "id": "4462646a9dfb",
    "title": "“이름은 비슷한데 이수구분이 다르다면”…전공필수·선택 확인법",
@@ -945,6 +1089,22 @@
     "대전과학기술대"
    ],
    "group": "eb3363b4adab"
+  },
+  {
+   "id": "1e1af7cd57c2",
+   "title": "[오늘 뭐했니?] 카카오·카카오게임즈",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95U3V4M0dUbmJmeUpLVlhyNUc5elhUZUJOY0tNU3NncG41dnFUdmlEWFR4SkJ4a2lRWHJfUUx1bVBZT19EZ3loMnZnMGRSNXN1d1MwWUlyT2VTbzdORzdZZ1prSjJXT3BvSXFrYVoxamVXODJwT2c?oc=5",
+   "source": "파이낸셜리뷰",
+   "published": "2026-12-24T15:33+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "1e1af7cd57c2"
   },
   {
    "id": "3ba5621df681",
@@ -1866,6 +2026,24 @@
    "group": "124c17d8eb77"
   },
   {
+   "id": "ed7272670837",
+   "title": "카카오, 학생과 난민 위한 AI 에이전트 개발…대학과 지역사회 문제 풀기 나서",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zZWd2VUhpQmVXTVR6a25KT3YwYzVZVTV4ampRV2dySEhsYjZUSXp6UmhrRDFJbDNKM3BEN0cxSjZXWFF1d0c3OTZtaEhhWk1GTFVOMVEyVzdqaGhVT1JHZXBranVJeGxXZkZIaVpFMnFLV2pJ?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-24T10:02+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "aa097eab6f07"
+  },
+  {
    "id": "4d69b085c071",
    "title": "내년 등록금 인상률 2.84%로 제한… 최근 5년 중 최저",
    "link": "https://news.unn.net/news/articleView.html?idxno=603233",
@@ -2701,7 +2879,7 @@
    "univs": [
     "동국대"
    ],
-   "group": "5076eb40adbe"
+   "group": "10da98445b04"
   },
   {
    "id": "59e75eb5e34c",
@@ -4255,6 +4433,24 @@
    "group": "bc19bfc89117"
   },
   {
+   "id": "10da98445b04",
+   "title": "동국대, 씨엔티테크와 스타트업 창업·투자 실무역량 강화 나서",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZbVlhT0Z3b2w0cmR5ZWM1YkU2dHBwNmU5WG9XUzF2LXR2VmUwMUFleC1qTnN1ejZ1R1NzSW5CenJsbmdBNjJOcnlCRGtNNWVqbzBtWHllejI5YjdkT0d1ODVJdHJzNnFNNDRXLWhn0gFwQVVfeXFMTmJyUm9LaDZ1d2RCUjRXdko0cW5BQ205T1ZFQlNIUlRCNl9uZ3I0ekpHRWZjSFhYNUZTODBpWmZKN2QxNzMtVVhleHM2clpEdmtSaVJwSVl1d3BZalBXU25DWnhZUGdUMkRnQnZ1Zm1LcA?oc=5",
+   "source": "대학IN",
+   "published": "2026-12-23T10:56+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "동국대"
+   ],
+   "group": "10da98445b04"
+  },
+  {
    "id": "39aa93ef4468",
    "title": "경남 공공기관 이전 ‘초라한 성적표’…174곳 중 고작 6곳",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ILXF3YkQzZGhCQUd4SWt6QXJKcnB2djZPTHJWWm9JR0hrSmp3ejBaMDZZQ0RraG1TdjFLX3ltY2Z5dlpoRUl2T3VyVE1hZEVvWmRic0tjVHpoQjM0UW16NFJiSkpNbEhOeWJv?oc=5",
@@ -4736,6 +4932,22 @@
    "group": "3f63af97d8f1"
   },
   {
+   "id": "43221df5ec89",
+   "title": "'평일엔 회사원, 주말엔 야구 심판' 제주서 서울까지 5주를 오갔다! KBO 심판학교서 무엇을 얻었나 [인터뷰]",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Bd3BZeEhwaTVITm5uWDNaay1Lb0hVYXlZczNjSjBya0JueG11UE1WN1p1d2dqTmdrWFU5a29aMTNvak5XYWpCWjJEQ2otem1hdGhiUXptandoaFgxTi1nVzdEazZRQXhBMmd6ZjhmUUtJTmdyOVE?oc=5",
+   "source": "스타뉴스",
+   "published": "2026-12-23T07:21+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대 AI 교육"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "43221df5ec89"
+  },
+  {
    "id": "88cb086fc70b",
    "title": "제주한라대학교 RISE사업단, 글로벌 체류형 스포츠·교육 융합 런케이션 프로그램‘축구 꿈나무를 위한 Kick & Learn’운영",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cGxlUWtNcE1SeUpCTmxsVGdMb1hUcW9tWE5BWUotZVM2MkxUVUhIMzN2UjVSM0pJdU5VU3d0U0dabUFpTDNXcGRtblpGaTRYVU04Z01DRWNWVG94Mk1CN2FQMGUxLXVJZFJacg?oc=5",
@@ -5185,6 +5397,25 @@
    "group": "16151696c64f"
   },
   {
+   "id": "a356b34f7ad1",
+   "title": "경남 고성군, 드론 단과대학 유치 추진…순천향대와 간담회",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qeEhNNS1kdUE3S2FZWU1NajAzN1VuZVhuVzViRklzdWhTUGNPSDZuRlV0dzUycW1YUzhZQnltdzFUN0pLR21abkdjLS15ME14cGF2SmVFaXl4aWPSAWBBVV95cUxOZi1hb1VEb3ZRaTJTbGcwa2pmSmV2UWUyNlBmMDUxY3V4dmgwRkdPSTRsUnZ4WC1MeFF0azBqbHIzRzlxN2JXd09aMXZQWUdDT0kyY3BoRkJSSUhwX28yemw?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-22T17:06+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "단과대",
+    "순천향대"
+   ],
+   "group": "a356b34f7ad1"
+  },
+  {
    "id": "dbc4fac49acf",
    "title": "한림대, 지역 교육 관계자 AI 실습 교육…‘한림 AI수업: 길벗’ 마무리",
    "link": "https://news.unn.net/news/articleView.html?idxno=603114",
@@ -5556,7 +5787,8 @@
    "first_seen": "2026-12-22T19:38+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 대학 교육과정 개편"
+    "구글 뉴스 · 대학 교육과정 개편",
+    "구글 뉴스 · 전공자율선택 대학"
    ],
    "direct": false,
    "tags": [
@@ -5665,6 +5897,24 @@
     "인하대"
    ],
    "group": "f414ea98c4c6"
+  },
+  {
+   "id": "25cce1c69bb0",
+   "title": "광운대, 자율전공학부 모집 계열 상관없이 전공 택해",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtN3hHRnlqLWtxTWJDRnVrQkFCVTVNWEFmdk85ZjViS1F4ZUMyUVlxUTN3LTUtLTBhOFpJRFVjcHZNaF9rX1c4Z0FNR0ZkU0lka3BxQzVRcndrUQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-22T15:24+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "광운대"
+   ],
+   "group": "25cce1c69bb0"
   },
   {
    "id": "e02fd1efa124",
@@ -6540,7 +6790,8 @@
    "first_seen": "2026-12-22T19:38+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 전문대학 교육과정"
+    "구글 뉴스 · 전문대학 교육과정",
+    "구글 뉴스 · 전문대 AI 교육"
    ],
    "direct": false,
    "tags": [],
@@ -6833,6 +7084,24 @@
    "group": "94b3c3da25e5"
   },
   {
+   "id": "4c8e611772df",
+   "title": "울산대, 도시와 산업을 교육의 장으로…미래 융합인재 키운다",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MR0dFbnBtc1V1ODV5U29nTFZ5bGVHNTFycUJJN0VHTHFaMEpIcl95VjBJRTNrbF8xNzRQM1lVdVVqRlVQY3VWWXozako3WjNTRXFoU3NrWXBzTENGU0NuR9IBeEFVX3lxTE1Jc09BamFzdzFON1otc182UFZWU3hvM2ZBRGc1LW4tYkVpYzc5d3drLWZvMTFMaEI3bmhBTVBjaWoydzNRWDhvSHpiazdrOFlpS195VWk2bENGWC1vbGd4ZGhjVmcybjdMNV83d0dzRHM3bXJzZzBxXw?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-22T09:22+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "울산대"
+   ],
+   "group": "4c8e611772df"
+  },
+  {
    "id": "6fdc86a89283",
    "title": "[부산대학가] 동의과학대, 인도·인도네시아·키르기스스탄 대학과 국제교육 협력 등",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JV1J2SWlOeDNObTlzSWNtNGdSWUVQbHZoVzZIWUQtUjdzRzQyUFlkVlVZNUxoVUlqbEt5bkczMlgtNk05djJZZUVhM2JEaTliRVV3X2EtWVJva2pHVk5rN0RIbTN6WUltMnc?oc=5",
@@ -7011,6 +7280,24 @@
    ],
    "univs": [],
    "group": "485a5b2c5646"
+  },
+  {
+   "id": "0368ed2f5a54",
+   "title": "삼성, 동남아 AI·반도체 교육 확대…인재 경쟁 가열",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaG5WV0tOdzFqMjJPMzMyb3R0bnBIZF9zRVFWdE5TTE5pOHVVbHFKekJaTEd5SUtjVjR6Mkktc3l4TjJEcEFGT1pkeEM4REdNMXFLdE45cDBNZ2ZHNkFqNWhhZ1NGV0c1ZThRa2o1RlNGMFVWbEhjRU04MjlIdmY3R2VB?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-22T05:27+09:00",
+   "first_seen": "2026-12-26T08:39+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 교육과정"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [],
+   "group": "0368ed2f5a54"
   },
   {
    "id": "c8d6f5ddb4a3",
@@ -8891,7 +9178,8 @@
    "summary": "",
    "via": [
     "구글 뉴스 · 한국전문대학교육협의회",
-    "구글 뉴스 · 전문대학 교육과정"
+    "구글 뉴스 · 전문대학 교육과정",
+    "구글 뉴스 · 전문대 AI 교육"
    ],
    "direct": false,
    "tags": [],
