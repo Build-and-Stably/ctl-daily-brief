@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:29+09:00",
+ "updated": "2026-12-27T08:17+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -34,12 +34,12 @@
   {
    "name": "구글 뉴스: \"교수학습센터\"",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
@@ -69,7 +69,7 @@
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
    "ok": true,
-   "count": 60
+   "count": 58
   },
   {
    "name": "구글 뉴스: 전문대 AI 교육",
@@ -79,17 +79,17 @@
   {
    "name": "구글 뉴스: 한국전문대학교육협의회",
    "ok": true,
-   "count": 49
+   "count": 51
   },
   {
    "name": "구글 뉴스: 한국대학교육협의회",
    "ok": true,
-   "count": 80
+   "count": 81
   },
   {
    "name": "구글 뉴스: 한국교육학술정보원 대학",
    "ok": true,
-   "count": 24
+   "count": 27
   },
   {
    "name": "구글 뉴스: 대학 교육과정 개편",
@@ -99,12 +99,12 @@
   {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 72
+   "count": 66
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
@@ -119,12 +119,12 @@
   {
    "name": "구글 뉴스: 대학 원격수업",
    "ok": true,
-   "count": 18
+   "count": 21
   },
   {
    "name": "구글 뉴스: K-MOOC",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
@@ -134,10 +134,27 @@
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
    "ok": true,
-   "count": 62
+   "count": 60
   }
  ],
  "items": [
+  {
+   "id": "76385bde40e0",
+   "title": "고등학교도 문·이과 나누고 대학엔 학점제…北도 '교육 개혁'",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pQUNla0ROWHNobEplSUZsWktod2x5S2lJTTdadWhWaUNBT0Y1VnJ4TWd6VGhHZ1lrbE9HeTVPc3hXMzVZMmg5b1BuUFJGYW5u?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-27T06:00+09:00",
+   "first_seen": "2026-12-27T08:17+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 교육과정 개편",
+    "구글 뉴스 · \"원격교육\" 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "76385bde40e0"
+  },
   {
    "id": "b3da5b23f93f",
    "title": "교육부, 전국 380개 대학에 해외 IP 접속 제한 긴급 권고…연휴 노린 랜섬웨어·웹셸 주의",
@@ -228,6 +245,24 @@
    "group": "135fc51d2c7c"
   },
   {
+   "id": "c2d14efcbc62",
+   "title": "대학 겨냥 랜섬웨어 공격 잇따라…교육부, 380개 대학에 보안 권고",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12Y0lXQ0haeFlZcjFpb25tZHNUc3dYcEZKOE11c0Q2Y0FDMmdDMDlHeWFnRl9CYnIxLTlqUmR2ZlJpckhzWjE1Y0FwR1NmQ2hvTWZ4cjctM1VMZGJwRHR1dDl6Q3BKRnJJcF9fWjlB?oc=5",
+   "source": "www.sejongmedia.com",
+   "published": "2026-12-26T17:48+09:00",
+   "first_seen": "2026-12-27T08:17+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "정부·기관"
+   ],
+   "univs": [],
+   "group": "9b5cfb2b55a8"
+  },
+  {
    "id": "c551f48204fa",
    "title": "영남이공대, 싱가포르 복지 현장 방문",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5M3E2dE1IaUxnV0VNWTE3WEMwb25KREdoR0Rfck1SdllIZEZVcTE1S1FGcjVZREVjTThncEZqRGthZ3lua1V1WkNfZmJNamNFazdnMk1yVG1Xdw?oc=5",
@@ -294,6 +329,24 @@
    "tags": [],
    "univs": [],
    "group": "b805bfdf5616"
+  },
+  {
+   "id": "30ae298c257a",
+   "title": "문경대 사회복지과, 1학년 대상 미술치료 자격증 과정",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kSDh2YU5yWG9TeXdLZWpVMzVnYnVjQ09jMGx4WDdoMGRRaTZLZ2RfUWw1NlVrcWFoZUxoaWhjZDdHWW5LYWU1bTNGdHZzZ0Vmc3d1Wlh3WDdld25kN0lKeEhtbkduSUxyYW1BRFJ1SU4?oc=5",
+   "source": "세명일보",
+   "published": "2026-12-26T16:20+09:00",
+   "first_seen": "2026-12-27T08:17+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "문경대"
+   ],
+   "group": "30ae298c257a"
   },
   {
    "id": "4e4cc26408d8",
@@ -438,6 +491,22 @@
    ],
    "univs": [],
    "group": "17a0cb264daf"
+  },
+  {
+   "id": "b6f3d01bddab",
+   "title": "중국 장시성, 해외 중국어 교사와 교육 봉사자 연수 따로 편성",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNaHRLQTBUM3VvakthTnRpejZ1UTJZa0l1Szl2eWgyNDRxc1dXQVVqTzdCUmJER21YNzRBeVU2TVZOZGVnZEExVFR1RzB1Xy1kaFpV?oc=5",
+   "source": "유스연합",
+   "published": "2026-12-26T05:38+09:00",
+   "first_seen": "2026-12-27T08:17+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 원격수업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "b6f3d01bddab"
   },
   {
    "id": "145259c35437",
@@ -4384,6 +4453,22 @@
    "group": "bc19bfc89117"
   },
   {
+   "id": "991162921410",
+   "title": "한은·농협·수협은 지방으로, 국책은행은 서울에…고무줄 잣대 논란",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NclJEcmZOT1o3alZUTzBDQUt1Q3oyZTRKdVZkM2xRdWxsbnNsaHZ2TUN4UmxYTUktNHE1VnFQMjdEYldITV9ELWxBZVByaHRhcndEVjJnVjhvd0t2V3o1ZWlKREg?oc=5",
+   "source": "포쓰저널",
+   "published": "2026-12-23T12:24+09:00",
+   "first_seen": "2026-12-27T08:17+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국전문대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "991162921410"
+  },
+  {
    "id": "1827c19d6bc4",
    "title": "'제2차 공공기관 지방이전 계획'…한은·금융위→세종, 3대 국책은행·금감원 ‘서울 잔류’",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15NGQ5dG1udmp1UmVzdFhqMnI4X2xTd3VBNmZleUkwQW5LVWtCSV9sYzBrUWRzUlVEd1AxNmhmM21GcnVzOHdTUzhzNXp3eWJhWE1YdFA2dXdpcXpvaEljQkJEYU1pSmUtNEhnUw?oc=5",
@@ -4821,6 +4906,23 @@
    "tags": [],
    "univs": [],
    "group": "39aa93ef4468"
+  },
+  {
+   "id": "25a52919b023",
+   "title": "버티는 한국은행, 세종시로 이전키로… 정부 발표",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iTjVjaERxN0pXeHVaLXRmVkdzY0ZTMkVBWkZaWTlGSkFvV0s1TTEzUlVPSDdZNUl5bG1XVXpNTGUyMUdqbEtyRDByUndmdV9McGNQakhWRVlUM2RFY2NfVHNzc3dBbzA?oc=5",
+   "source": "세종의소리",
+   "published": "2026-12-23T10:38+09:00",
+   "first_seen": "2026-12-27T08:17+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국전문대학교육협의회",
+    "구글 뉴스 · 한국대학교육협의회"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "25a52919b023"
   },
   {
    "id": "34b9509850bb",
