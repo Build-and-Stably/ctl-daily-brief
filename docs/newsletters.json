@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-28T08:26+09:00",
+ "updated": "2026-12-28T21:06+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "1WTunBJqebwVdnUNWtywpbZzgbf_im90E",
+   "md5": "549adf2c48c43e6ab39e010c81218840",
+   "modified": "2026-12-28T05:18:46.379Z",
+   "title": "2026학년도 마산대학교 혁신사업단 뉴스레터 제9호(11월)",
+   "univ": "마산대학교",
+   "link": "https://drive.google.com/file/d/1WTunBJqebwVdnUNWtywpbZzgbf_im90E/view?usp=drivesdk",
+   "received": "2026-12-28T14:19+09:00",
+   "pages": 21,
+   "ocr_pages": 2,
+   "chars": 9771,
+   "score": {
+    "CTL": 5,
+    "AI": 6
+   },
+   "hits": {
+    "CTL": [
+     {
+      "page": 5,
+      "text": "[①교육혁신] - 혁신 교수법 적용 및 교육 품질 관리 체계 고도화교수학습지원센터 [장진영 담당자 055-230-1494 ji3816@masan.ac.kr] 마산대학교 교수학습지원센터는 지난 11월 4일과 6일",
+      "words": [
+       "교수학습",
+       "교수법",
+       "교수학습지원센터"
+      ]
+     },
+     {
+      "page": 5,
+      "text": "이번 프로그램은 학생들의 자기주도적 학습 역량을 강화하고 학업 성취에 대한 동기를 높이는 계기가 되었습니다.",
+      "words": [
+       "학습역량"
+      ]
+     },
+     {
+      "page": 5,
+      "text": "마산대학교는 앞으로도 학생 개개인의 학습 특성을 고려한  맞춤형 학습지원 프로그램을 운영하여 재학생의 학습 역량  강화와 성공적인 대학생활을 지원하겠습니다.",
+      "words": [
+       "학습역량"
+      ]
+     },
+     {
+      "page": 6,
+      "text": "[①교육혁신] - 혁신 교수법 적용 및 교육 품질 관리 체계 고도화교수학습지원센터 [장진영 담당자 055-230-1494 ji3816@masan.ac.kr] 마산대학교 교수학습지원센터는 지난 11월 19일과 20일 BLC  강의실에서 재학생을 대상으로 ‘공부의 기술, AI로 다시 쓰다 –  나만의 AI 학습 파트너 만들기’ 특강을 개최하였습니다.",
+      "words": [
+       "교수학습",
+       "교수법",
+       "교수학습지원센터"
+      ]
+     }
+    ],
+    "AI": [
+     {
+      "page": 2,
+      "text": "AI·DX센터 ‘AID-CORE’ 개소",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 2,
+      "text": "공부의 기술, AI로 다시쓰다",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 2,
+      "text": "휴먼케어 AI 기반 안광학 실무역량 강화 과정 운영",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 2,
+      "text": "AI와 메이커 기술로 아이디어를 현실로!",
+      "words": [
+       "AI"
+      ]
+     }
+    ]
+   },
+   "other": [
+    "성장의 순간들이 모여",
+    "MASAN UNIVERSITY NEWSLETTER ISSUE NO.",
+    "NRF) 한국연구재단 inh ma oe al ire 111” 혁신사업단"
+   ],
+   "cfg": "b267ef88"
+  },
   {
    "id": "1aanraslknkoRZeOEIt9QRMYVbIi0_buW",
    "md5": "6d9968ff8dcb0a71c723a2ccfbeba568",
