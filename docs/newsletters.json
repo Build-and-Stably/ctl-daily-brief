@@ -1,7 +1,94 @@
 {
- "updated": "2026-12-28T21:06+09:00",
+ "updated": "2026-12-29T11:44+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "15Dou1AuDuJam-n5ZCgj0nCdLL1KNPxdx",
+   "md5": "53067d1126ea78cc1c5fb89284c27b65",
+   "modified": "2026-12-29T01:29:58.948Z",
+   "title": "[대동대학교] 2026년 전문대학 혁신지원사업 뉴스레터(Vol.3)",
+   "univ": "대동대학교",
+   "link": "https://drive.google.com/file/d/15Dou1AuDuJam-n5ZCgj0nCdLL1KNPxdx/view?usp=drivesdk",
+   "received": "2026-12-29T10:30+09:00",
+   "pages": 8,
+   "ocr_pages": 8,
+   "chars": 4502,
+   "score": {
+    "CTL": 3,
+    "AI": 3
+   },
+   "hits": {
+    "CTL": [
+     {
+      "page": 2,
+      "text": "씨| 활용 학습법 특강 운영",
+      "words": [
+       "학습법"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "@ / 활용 학습법 특강 운영",
+      "words": [
+       "학습법"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "대동대학교 교수학습혁신센터는 재학생들의 AI 활용",
+      "words": [
+       "교수학습",
+       "교수학습혁신센터"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "학습법 특강을 진행했다.",
+      "words": [
+       "학습법"
+      ]
+     }
+    ],
+    "AI": [
+     {
+      "page": 3,
+      "text": "대동대학교 교수학습혁신센터는 재학생들의 AI 활용",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "역량 강화와 디지털 학습 환경 조성을 위해 ‘AI 활용",
+      "words": [
+       "AI"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "활용 프로그램으로는 AI 에이전트의 개념과 ChatGPT,제미나이, 노트북Ｌ\\/ 등 주요 | 도구의 활용법을위주로 진행되었다.",
+      "words": [
+       "AI",
+       "ChatGPT",
+       "제미나이"
+      ]
+     },
+     {
+      "page": 3,
+      "text": "아울러 앞으로도 다양한 AI 교육프로그램을 통해 재학생들의 디지털 리터러시와",
+      "words": [
+       "AI"
+      ]
+     }
+    ]
+   },
+   "other": [
+    "원사업학혁신지원전문대학혁",
+    "En E=rusct=1 aid © O1",
+    "\"학생 맞춤형 NEWM-PIA 기반 미래 교육 시스템 실현\""
+   ],
+   "cfg": "b267ef88"
+  },
   {
    "id": "1WTunBJqebwVdnUNWtywpbZzgbf_im90E",
    "md5": "549adf2c48c43e6ab39e010c81218840",
