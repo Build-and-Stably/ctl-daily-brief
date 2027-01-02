@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:01+09:00",
+ "updated": "2027-01-02T19:42+09:00",
  "status": [
   {
    "name": "한국대학신문 RSS",
@@ -34,17 +34,17 @@
   {
    "name": "구글 뉴스: \"교수학습센터\"",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "name": "구글 뉴스: \"교수학습지원센터\"",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "name": "구글 뉴스: \"교수학습혁신센터\"",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "name": "구글 뉴스: \"교수학습개발센터\"",
@@ -53,13 +53,13 @@
   },
   {
    "name": "구글 뉴스: 전문대학 교수법",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2
   },
   {
    "name": "구글 뉴스: 대학 교수법 워크숍",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "name": "구글 뉴스: RISE 전문대학",
@@ -68,76 +68,147 @@
   },
   {
    "name": "구글 뉴스: 전문대학 혁신지원사업",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "구글 뉴스: 전문대 AI 교육",
-   "ok": true,
-   "count": 66
-  },
-  {
-   "name": "구글 뉴스: 한국전문대학교육협의회",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "구글 뉴스: 한국대학교육협의회",
-   "ok": true,
-   "count": 56
-  },
-  {
-   "name": "구글 뉴스: 한국교육학술정보원 대학",
-   "ok": true,
-   "count": 10
-  },
-  {
-   "name": "구글 뉴스: 대학 교육과정 개편",
    "ok": true,
    "count": 64
   },
   {
+   "name": "구글 뉴스: 전문대 AI 교육",
+   "ok": true,
+   "count": 65
+  },
+  {
+   "name": "구글 뉴스: 한국전문대학교육협의회",
+   "ok": true,
+   "count": 43
+  },
+  {
+   "name": "구글 뉴스: 한국대학교육협의회",
+   "ok": true,
+   "count": 57
+  },
+  {
+   "name": "구글 뉴스: 한국교육학술정보원 대학",
+   "ok": true,
+   "count": 9
+  },
+  {
+   "name": "구글 뉴스: 대학 교육과정 개편",
+   "ok": true,
+   "count": 66
+  },
+  {
    "name": "구글 뉴스: 전문대학 교육과정",
    "ok": true,
-   "count": 62
+   "count": 65
   },
   {
    "name": "구글 뉴스: 전공자율선택 대학",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "name": "구글 뉴스: \"원격교육\" 대학",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   {
    "name": "구글 뉴스: \"원격강좌\"",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "name": "구글 뉴스: 대학 원격수업",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "name": "구글 뉴스: K-MOOC",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 11
   },
   {
    "name": "구글 뉴스: 공유대학 온라인 강좌",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 16
   },
   {
    "name": "구글 뉴스: site:korea.kr 교육부 대학",
    "ok": true,
-   "count": 68
+   "count": 67
   }
  ],
  "items": [
+  {
+   "id": "2933972f1cf3",
+   "title": "서경대학교, RISS 유출 대응 안내 이어 해외 의심 IP 접속 제한",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WZE81QVhwOS1qMThWSUpMdE5sTDZzOVZYaUl1TkVUVnFlNVd0M3dTV1EybjFpRVFrNjJyMkh3OUlSTlk3SjA5SVhIUjRjbFZQUjV2RW9LRWZTQjFabUVEWU9CSTJ5eGlEZ21v?oc=5",
+   "source": "내외경제TV",
+   "published": "2027-01-02T16:26+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국교육학술정보원 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "서경대"
+   ],
+   "group": "2933972f1cf3"
+  },
+  {
+   "id": "fb0bcbed805b",
+   "title": "[미래 직업 칼럼] 글로벌 원격대학원 교수",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE04b1NmXzlFazNERkRISjA4cHpGVXFDRWdZdkJtdWRuMVUyRFpaTFU3dWFkeGZvUl9mRXpzZV93?oc=5",
+   "source": "강건문화뉴스",
+   "published": "2027-01-02T12:27+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"원격교육\" 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "fb0bcbed805b"
+  },
+  {
+   "id": "a0d4a8f5c25e",
+   "title": "K-MOOC 이수증 학습 기간, 강좌 운영일과 총 주차 확인",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1NURVenpsb0ZqUVVUQjNyY3B1Znk3RGRqUi13RlZEc0ZjUzRaNG1YUTNmbmJDcVNGakUyT3VGMzRhbmZJbnc3R0VlUjNzTVdsQ2lRMnF3WDY3TjVZVzNGTGlCSHMtQQ?oc=5",
+   "source": "비건뉴스",
+   "published": "2027-01-02T11:11+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · K-MOOC"
+   ],
+   "direct": false,
+   "tags": [
+    "원격교육"
+   ],
+   "univs": [],
+   "group": "a0d4a8f5c25e"
+  },
+  {
+   "id": "b5135863930c",
+   "title": "전공자율선택제 2년, 전공 선택의 자유를 넘어 학생 성공으로",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TS01RaDM3U2pzclpLalAyUDFiallnV05Zb3RudkVrVTdyWXdlekdCTWRCYzQ1b01xbURldXJBMWhVcW4ydVRtemltUzBDd1pwbUhLdzBFTV9CZDRJUm8xYnNWTUN1dERNUEJWcQ?oc=5",
+   "source": "대학지성 In&Out",
+   "published": "2027-01-02T10:37+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 한국대학교육협의회",
+    "구글 뉴스 · 전공자율선택 대학"
+   ],
+   "direct": false,
+   "tags": [
+    "교육과정"
+   ],
+   "univs": [],
+   "group": "b5135863930c"
+  },
   {
    "id": "0bd456c23a82",
    "title": "대전 대학들 외국인 유학생 지속↑…총장들 유치 최일선",
@@ -1029,6 +1100,24 @@
    "group": "b38716176c05"
   },
   {
+   "id": "60d9ad07cbaa",
+   "title": "영문학 교수에서 화가로…세종대 김순복 명예교수 에세이 출간",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XUmswTDAtcWhlUDZmVTBzTXI1T1N1aTJoN1VMTDlsRDdlWkNheVRUQ3FEaGktOVhENVg3dzdUY0ZrN1JaX3M5UGJIM1JYbHlYWFpiRHNxeGZ6ZTJnOHc5N0t3?oc=5",
+   "source": "미주중앙일보",
+   "published": "2026-12-31T16:45+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · \"원격교육\" 대학"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "세종대"
+   ],
+   "group": "571ef5519b43"
+  },
+  {
    "id": "731b35bbd353",
    "title": "사이버한국외대, KF 글로벌 e-스쿨 말하기 대회 마쳐···태국 부라파대 마키타 캥랭 최우수상",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mbDRTZEdBbDVLUk9KcG1mY010elZUbkJxTXY0enJSTG5QSWpDbVFlRVhMRmk4dUZsajR1VWVBOW1KUVVCRGhacnJuajlYOUprdXhsRG16MUNoVTlOUjNTdnNwVjQzaGtoWFU5Q29ZbUfSAXRBVV95cUxPWkNaUzMwV0dET29leTdqMHJDVUNIaG5qblZvaWotNTRMOExfV3JmNEo4WXU1UXFlcTA4U0gtZWlrTzlJYTNIYUN6SXltUElfTDBBalotQ3Bza0NKYVJQRHA5SmxZNkFIN2lxSFpFVTVqVVNsVQ?oc=5",
@@ -1153,7 +1242,8 @@
    "first_seen": "2027-01-02T10:01+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 전공자율선택 대학"
+    "구글 뉴스 · 전공자율선택 대학",
+    "구글 뉴스 · 전문대학 혁신지원사업"
    ],
    "direct": false,
    "tags": [],
@@ -1161,6 +1251,26 @@
     "대구보건대"
    ],
    "group": "aea8be7bf6c6"
+  },
+  {
+   "id": "2c62b03a7102",
+   "title": "안산대 인천기독병원과 동반성장 비전 선포.. 국가재정지원사업 성과 공유 '교육/의료 상생협력'",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTandjd29DSUJYZUNVNDVJZDZ0UVB3N3FsS2w4VVR2NndLRVVnc25naHkwVGRIbzVibmFFUFdUaEVoSWZDVUFWM0J4STBxenBxM09oclBwdXJNZ2lvMEFaTk54UlNRMmo2eEJmeg?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-12-31T15:58+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [
+    "RISE·재정사업"
+   ],
+   "univs": [
+    "안산대"
+   ],
+   "group": "2c62b03a7102"
   },
   {
    "id": "8255147eddd7",
@@ -1255,7 +1365,7 @@
    "direct": false,
    "tags": [],
    "univs": [],
-   "group": "ecdb1289e0cb"
+   "group": "571ef5519b43"
   },
   {
    "id": "e4d4b6b59856",
@@ -1602,6 +1712,24 @@
    "group": "3d3316643091"
   },
   {
+   "id": "dab00d3df678",
+   "title": "대전과기대, U300 창업경진대회 대비 실전 교육 창업캠프 운영",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aLUdNWE51YW1kVm5Od04xbTZEMW43a1lnMnBFdEJlNFBuNW1Lalp5QmxUNDVKRnpPNGFCVWFZLXhwdzRUTUlXMHhpQzV1eDRkdmJGbmwwcmJ5cmhJWW5jWFdETFJmWGNkdDN2ag?oc=5",
+   "source": "충청뉴스",
+   "published": "2026-12-31T13:30+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "대전과기대"
+   ],
+   "group": "dab00d3df678"
+  },
+  {
    "id": "4a7cd912784d",
    "title": "[아듀! 2026] K교육계 주요 화두...“교권 회복·AI 사고력·지역소멸” 해결이 과제",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YVmt0Y1lJa1B2YXZuZmpUYVQ4aEtKSVpFbTdVMkI5eFZDV2F2amtrT1JNYkZsajNzNmxSZWN6TTY4SmRMTWtUUVNSTFVLZE5DYXQ3YXpDRzRrTEc3V0J1Mmp4bkxTU0hxeHRDLUdndm_SAXRBVV95cUxOZGt5LXF3alVkTXVTY1BmbTF2dEhyeElDYlFoMV9WbVUzM1NZeTdSZ081b0FrR2JpU3g1a1hjZVh6TEY2d0NQN0FFRVpLc1daMU5YbHJ4a012OHQzNE1iY29LU0JjSUVWZlNhNlZUWXpSNWxYNA?oc=5",
@@ -1640,6 +1768,44 @@
    "group": "3888bcbfac4d"
   },
   {
+   "id": "d334372efabb",
+   "title": "세종대 김순복 명예교수 자전적 에세이 '어느 여교수의 사계절 그리고 다시 봄' 출간.. '39년 대학 생활과 퇴임 후 화가의 길 담아'",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFTzkwR1pGTHNSeW9Cd3RubFJGOFV4RzB4NTkwVzZQOHF0Smk5UkFVYXRIMFcwM05TZVNaaEVCUk8yTnhFbVpzc3I2eTRMZEhjV2I3RzVvNEpITnRNZGZHYmFFakNNeTdMZFlhZA?oc=5",
+   "source": "베리타스알파",
+   "published": "2026-12-31T12:27+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 원격수업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "세종대"
+   ],
+   "group": "571ef5519b43"
+  },
+  {
+   "id": "82f7b69f9e1f",
+   "title": "서울사이버대 AI서비스마케팅학과, \"사교육 없이 수업만으로 자격 취득 도전\"...SNS광고마케터 1급 특강 열어",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55UUlyakpndjZhRFpYMmFnRm5RUFNZM19zaUdtRE0wNG1iVkZUZ19IX0FnZERrTnU0VjliQWJVUENGUlY4ZERyTkp1dExsbzJGR2FhUENzUWJCY3owQm9EUDFkY3hXaWVVSnJPX2doT1B3YzU1MTJmamFEcGs?oc=5",
+   "source": "비욘드포스트",
+   "published": "2026-12-31T12:22+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 대학 원격수업"
+   ],
+   "direct": false,
+   "tags": [
+    "AI·에듀테크"
+   ],
+   "univs": [
+    "서울사이버대"
+   ],
+   "group": "82f7b69f9e1f"
+  },
+  {
    "id": "5899d1528144",
    "title": "대구과학대, 8개 학과 74명 해외 파견… 영국·일본 등 6개 국가·지역",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VMWZTV2EwSjBfT3hvQ285UHppMWpOZFFGdVR0QVFoaHl2Wi1iRjZSQS1xZmxHVHRDdU5zdFdkTmN3enY5OGc4SEIxelZFWmNBaFhRemVXek96UHkySW5DblNjYWtGR00?oc=5",
@@ -1648,14 +1814,15 @@
    "first_seen": "2026-12-31T20:25+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 전문대학 교육과정"
+    "구글 뉴스 · 전문대학 교육과정",
+    "구글 뉴스 · 전문대학 혁신지원사업"
    ],
    "direct": false,
    "tags": [],
    "univs": [
     "대구과학대"
    ],
-   "group": "2ae4224e23b3"
+   "group": "71caca77fbe7"
   },
   {
    "id": "a3633cca0722",
@@ -1779,7 +1946,7 @@
    "univs": [
     "대구과학대"
    ],
-   "group": "2ae4224e23b3"
+   "group": "71caca77fbe7"
   },
   {
    "id": "cdb28d335266",
@@ -1817,6 +1984,42 @@
     "세종대"
    ],
    "group": "571ef5519b43"
+  },
+  {
+   "id": "71caca77fbe7",
+   "title": "대구과학대, 재학생 글로벌 역량 강화…8개 학과 74명 6개 국가 해외 파견",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2UDd1WjhISWdqZ0xTVHE0eXo0UzF3Nm5uU1FSVVoycWVWTDZ4NlR3c281SFJOaVFZeUF0V3N4QTZUOC1WSFBnNEFZN29qTll1NUZRLTJHVWdsNWZBV21JUUZlYkYtZw?oc=5",
+   "source": "한국대학신문",
+   "published": "2026-12-31T11:12+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "대구과학대"
+   ],
+   "group": "71caca77fbe7"
+  },
+  {
+   "id": "963e6f707d21",
+   "title": "경인여대, 몽골서 동계 해외봉사…현지 대학생과 문화교류",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lRmd2YXJlVEtYTU1qcE9wR1hvUVdLNkR1MGxUQnVTbm5rek9Eb09QZkIyLTlyOG42ZjFfVnpBVnQxZFMxZXJDSHI0VUpjeU45ejNwenBUTnhDQmp5aFpJVHUyZi1OUHFX?oc=5",
+   "source": "한국NGO신문",
+   "published": "2026-12-31T11:09+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [
+    "경인여대"
+   ],
+   "group": "0dcd67250bda"
   },
   {
    "id": "76adb4caaa0a",
@@ -1973,7 +2176,8 @@
    "first_seen": "2027-01-01T20:38+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 한국대학교육협의회"
+    "구글 뉴스 · 한국대학교육협의회",
+    "구글 뉴스 · 한국전문대학교육협의회"
    ],
    "direct": false,
    "tags": [],
@@ -2138,7 +2342,8 @@
    "first_seen": "2026-12-31T09:48+09:00",
    "summary": "[한국대학신문 김윤미 기자] 경인여자대학교(총장 육동인)가 몽골에서 2026학년도 동계 해외봉사의 첫 여정을 성공적으로 마무리하며 글로벌 인재 양성을 위한 힘찬 발걸음을 내디뎠다.전문대학 혁신지원사업의 일환으로 추진된 이번 몽골 해외봉사에는 재학생 28명과 인솔교수인 간호학과 우수희 교…",
    "via": [
-    "한국대학신문 RSS"
+    "한국대학신문 RSS",
+    "구글 뉴스 · 전문대학 혁신지원사업"
    ],
    "direct": true,
    "tags": [
@@ -2278,7 +2483,8 @@
    "first_seen": "2026-12-31T09:48+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 한국대학교육협의회"
+    "구글 뉴스 · 한국대학교육협의회",
+    "구글 뉴스 · 전문대학 교육과정"
    ],
    "direct": false,
    "tags": [],
@@ -2322,6 +2528,22 @@
    "group": "17a32130dfc4"
   },
   {
+   "id": "407b1d6a8055",
+   "title": "대졸 취업률 72.5%의 역설…직장인은 줄었는데 취업률은 올랐다",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPbHotYmN0QV9GdUZXUVNxaHJuOEtFSGdOU25RaEpBQnZ6LVh1Nk5vSTAyRmZhOXdUZ21ncmpSZzNzVXpFczdrOHFmOGJjVWhaTjFCT2FRZzlhcUtNQjhqWGFLMDNvTFBXYmdGb1lReUQyMm9pZzBEaE9laFdPaWRpdGpCTWJfN0pKOXB0OVdOOWp6ZTlIcC03VlNjUUk2X3o2NUxHaDh6ak5wcVB6M0ZsdTRUZ1d0S3NYRDI4aHNWZG1xSy1BTnlySk95MHhCNGZVTC1Ca05SSHNhTGMwa3NGRE5nR0FfN1BxYzFyeVlqaGJDWXZLWjE3bjdrN2Qwc2F6Qlh4dWVUX2NQZ1I2LTJ1dnp4Nm4yRnJJcExDeWU4T3RaQ3ZUVUxqNHhsX1UzU0N6N3UtU0xnSTFYc2MwS1Y1eTl3?oc=5",
+   "source": "스포트라이트유",
+   "published": "2026-12-30T21:33+09:00",
+   "first_seen": "2027-01-02T19:42+09:00",
+   "summary": "",
+   "via": [
+    "구글 뉴스 · 전문대학 혁신지원사업"
+   ],
+   "direct": false,
+   "tags": [],
+   "univs": [],
+   "group": "407b1d6a8055"
+  },
+  {
    "id": "bc47fe4ddbf0",
    "title": "우송정보대, 미국 임상간호실습·호주 호텔 조리 취업 성과 글로벌 현장학습 결실",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoZnU1WUU1OHpKSG9rZkkteXYzNjNlTUNrZ2xzSExReE8yOThib0FEZnhHVHU4TnhUbGFqQ0htTEZZRHBXTlNaazhWU0hCUTJWVmQ5VkpkZmFPTjhhTnpyUS1wX04tLVMx?oc=5",
@@ -2330,7 +2552,8 @@
    "first_seen": "2026-12-31T09:48+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 한국전문대학교육협의회"
+    "구글 뉴스 · 한국전문대학교육협의회",
+    "구글 뉴스 · 전문대학 교육과정"
    ],
    "direct": false,
    "tags": [],
@@ -2349,7 +2572,8 @@
    "summary": "[한국대학신문 박효빈 기자] 경북전문대학교(총장 최재혁) 치위생학과가 제54회 치과위생사 국가시험에서 응시자 전원 합격이라는 성과를 거뒀다고 밝혔다. 특히 전국 평균 합격률이 81.1%인 가운데 100% 합격률을 달성하며 전국 평균을 크게 웃도는 우수한 성과를 기록했다.이번 성과는 학생…",
    "via": [
     "구글 뉴스 · 전문대 AI 교육",
-    "한국대학신문 RSS"
+    "한국대학신문 RSS",
+    "구글 뉴스 · 전문대학 교육과정"
    ],
    "direct": true,
    "tags": [
@@ -5700,7 +5924,8 @@
    "summary": "",
    "via": [
     "구글 뉴스 · 전문대 AI 교육",
-    "구글 뉴스 · 한국전문대학교육협의회"
+    "구글 뉴스 · 한국전문대학교육협의회",
+    "구글 뉴스 · 전문대학 혁신지원사업"
    ],
    "direct": false,
    "tags": [
@@ -5736,7 +5961,8 @@
    "first_seen": "2027-01-01T10:06+09:00",
    "summary": "",
    "via": [
-    "구글 뉴스 · 한국대학교육협의회"
+    "구글 뉴스 · 한국대학교육협의회",
+    "구글 뉴스 · 한국전문대학교육협의회"
    ],
    "direct": false,
    "tags": [
